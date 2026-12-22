@@ -1,19 +1,10 @@
-# ReliefWeb jobs mirror — fetched 2026-12-15T15:50:33+00:00
-Open postings only (date.closing >= 2026-12-15). Unique jobs: 776.
+# ReliefWeb jobs mirror — fetched 2026-12-22T02:55:52+00:00
+Open postings only (date.closing >= 2026-12-22). Unique jobs: 838.
 
-## Term set `migration` — "migration" — totalCount 64
+## Term set `migration` — "migration" — totalCount 78
 
 | Closing | Created | Title | Organisation | Location | Experience | URL |
 |---|---|---|---|---|---|---|
-| 2026-12-15 | 2026-12-04 | Project Assistant (G3) - 2 Positions | International Organization for Migration | Belgium | 0-2 years | https://reliefweb.int/node/4241434 |
-| 2026-12-15 | 2026-12-02 | National Migration Health Project Officer (MERLA) | International Organization for Migration | Philippines | 0-2 years | https://reliefweb.int/node/4240826 |
-| 2026-12-17 | 2026-12-04 | 24066 Mental Health and Psychosocial Support (MHPSS) Officer (P) | International Organization for Migration | Gambia | 0-2 years | https://reliefweb.int/node/4241425 |
-| 2026-12-17 | 2026-12-04 | 24067 Reintegration Officer (P) | International Organization for Migration | Gambia | 0-2 years | https://reliefweb.int/node/4241421 |
-| 2026-12-18 | 2026-05-18 | Internship at USCRI El Salvador | Habesha Project | El Salvador | 0-2 years | https://reliefweb.int/node/4212302 |
-| 2026-12-18 | 2026-05-12 | Internship at USCRI México | Habesha Project | Mexico | 0-2 years | https://reliefweb.int/node/4211513 |
-| 2026-12-20 | 2026-12-10 | Migration Governance and Coordination Mechanism | International Organization for Migration | Philippines | 5-9 years | https://reliefweb.int/node/4242062 |
-| 2026-12-21 | 2026-12-07 | REDSS - Editorial Development, Design and Publication | Danish Refugee Council | Kenya | 5-9 years | https://reliefweb.int/node/4241646 |
-| 2026-12-21 | 2026-12-07 | Consultancy - A cross-country assessment of the implementation of health and vulnerability screening | Médecins du Monde - Belgique | — | 5-9 years | https://reliefweb.int/node/4241615 |
 | 2026-12-22 | 2026-12-09 | 24359 Associate Monitoring and Evaluation Officer (P) | International Organization for Migration | Tonga | 0-2 years | https://reliefweb.int/node/4241855 |
 | 2026-12-22 | 2026-12-08 | Coordinator, Supply Chain Strategic Partnerships | International Federation of Red Cross and Red Crescent Societies | Switzerland | 5-9 years | https://reliefweb.int/node/4241735 |
 | 2026-12-23 | 2026-12-03 | Climbing Beyond Barriers Internship - Yoga and Sport with Refugees | Yoga and Sports with Refugees | Greece | 0-2 years | https://reliefweb.int/node/4241109 |
@@ -23,13 +14,25 @@ Open postings only (date.closing >= 2026-12-15). Unique jobs: 776.
 | 2026-12-25 | 2026-12-10 | National Legal Consultant (Consultant A) | International Organization for Migration | Solomon Islands | 3-4 years | https://reliefweb.int/node/4242281 |
 | 2026-12-25 | 2026-12-07 | Child Protection Specialist | Global Path Research and Analytics | Ethiopia | 5-9 years | https://reliefweb.int/node/4241657 |
 | 2026-12-25 | 2026-12-07 | Lead researcher Child Domestic Servitude in Ethiopia | Global Path Research and Analytics | Ethiopia | 5-9 years | https://reliefweb.int/node/4241656 |
+| 2026-12-25 | 2026-11-11 | Vivier – Chargé(e) de suivi | Seefar | — | 3-4 years | https://reliefweb.int/node/4237990 |
+| 2026-12-25 | 2026-11-11 | Vivier – Conseiller(ère) | Seefar | — | 3-4 years | https://reliefweb.int/node/4237989 |
+| 2026-12-25 | 2026-11-11 | Vivier – Chargé(e) des réseaux sociaux | Seefar | — | 3-4 years | https://reliefweb.int/node/4237988 |
 | 2026-12-25 | 2026-11-07 | Liberia-Based Sectoral and Technical Experts and Trainers | STOOS CONSULTING | Liberia | 5-9 years | https://reliefweb.int/node/4237382 |
 | 2026-12-25 | 2026-11-07 | Haiti-Based Sectoral and Technical Experts and Trainers | STOOS CONSULTING | Haiti | 5-9 years | https://reliefweb.int/node/4237381 |
 | 2026-12-25 | 2026-11-07 | Cambodia-Based Sectoral and Technical Experts and Trainers | STOOS CONSULTING | Cambodia | 5-9 years | https://reliefweb.int/node/4237380 |
 | 2026-12-25 | 2026-11-07 | Myanmar-Based Sectoral and Technical Experts and Trainers | STOOS CONSULTING | Myanmar | 5-9 years | https://reliefweb.int/node/4237379 |
+| 2026-12-25 | 2026-11-06 | Monitoring Officer - Roster | Seefar | — | 3-4 years | https://reliefweb.int/node/4237218 |
+| 2026-12-25 | 2026-11-06 | Counsellor - Roster | Seefar | — | 3-4 years | https://reliefweb.int/node/4237217 |
+| 2026-12-25 | 2026-11-06 | Social Media Officer – Roster | Seefar | — | 3-4 years | https://reliefweb.int/node/4237216 |
+| 2026-12-26 | 2026-12-16 | Programme Assistant | UN Human Settlements Program | Sierra Leone | 3-4 years | https://reliefweb.int/node/4242950 |
+| 2026-12-26 | 2026-12-16 | GIS and Programme Assistant | UN Human Settlements Program | Sierra Leone | 3-4 years | https://reliefweb.int/node/4242948 |
 | 2026-12-26 | 2026-11-25 | Senior HR Officer | Terre des hommes | Jordan | 5-9 years | https://reliefweb.int/node/4240031 |
 | 2026-12-27 | 2026-12-02 | Surge Humanitarian Advisor (Generalist) | Palladium International | United Kingdom of Great Britain and Northern Ireland | 5-9 years | https://reliefweb.int/node/4240962 |
 | 2026-12-29 | 2026-09-29 | Medical Coordinator (F/M) - Afghanistan | Médecins du Monde | Afghanistan | 3-4 years | https://reliefweb.int/node/4231785 |
+| 2026-12-31 | 2026-12-18 | 24061 Head of Programmes (P) | International Organization for Migration | Burundi | 5-9 years | https://reliefweb.int/node/4243456 |
+| 2026-12-31 | 2026-12-18 | 24276 Programme Officer (Migration, Environment, and Climate Change) (P) | International Organization for Migration | Madagascar | 5-9 years | https://reliefweb.int/node/4243455 |
+| 2026-12-31 | 2026-12-18 | 24459 Senior Programme Coordinator (Identity and Border Management (IBM)) (P) | International Organization for Migration | Fiji | 5-9 years | https://reliefweb.int/node/4243424 |
+| 2026-12-31 | 2026-12-15 | Midline Evaluation Misereor Youth Development and Livelihoods Kismayu | American Friends Service Committee | Kenya, Somalia | 5-9 years | https://reliefweb.int/node/4242795 |
 | 2026-12-31 | 2026-11-24 | Coordinateur administratif (F/H) - République Démocratique du Congo | Médecins du Monde | Democratic Republic of the Congo | 3-4 years | https://reliefweb.int/node/4239776 |
 | 2026-12-31 | 2026-11-17 | BODMANDO'S CALL FOR REMOTE EVALUATION CONSULTANTS | Bodmando Consulting Group | — | 5-9 years | https://reliefweb.int/node/4238704 |
 | 2026-12-31 | 2026-11-05 | Terre des Hommes - External Evaluation of Decentralized Organizational Model | Terre des hommes | — | 5-9 years | https://reliefweb.int/node/4233580 |
@@ -39,20 +42,30 @@ Open postings only (date.closing >= 2026-12-15). Unique jobs: 776.
 | 2026-12-31 | 2026-10-19 | Helios+ Center Assistant | International Rescue Committee | Greece | 3-4 years | https://reliefweb.int/node/4234716 |
 | 2026-12-31 | 2026-10-02 | Training Officer, Cultural Orientation | International Rescue Committee | United States of America | 5-9 years | https://reliefweb.int/node/4232444 |
 | 2026-12-31 | 2022-09-13 | Female Early Childhood Volunteer Athens, Greece | Glocal Roots | Athens, Greece | 0-2 years | https://reliefweb.int/node/3885633 |
+| 2027-01-01 | 2026-12-17 | Senior Project Associate | International Organization for Migration | Philippines | 3-4 years | https://reliefweb.int/node/4243203 |
+| 2027-01-03 | 2026-12-22 | 24547 Senior Programme Coordinator (Transition and Recovery) (P) | International Organization for Migration | Somalia | 5-9 years | https://reliefweb.int/node/4243913 |
 | 2027-01-03 | 2026-12-04 | Grants & reporting officer (jpo) mali | Terre des hommes | Mali | 0-2 years | https://reliefweb.int/node/4241408 |
+| 2027-01-04 | 2026-12-17 | Human trafficking into cyber-scam centres in South East Asia: An assessment of online recruitment targeting Ethiopians. | International Organization for Migration | — | 5-9 years | https://reliefweb.int/node/4243278 |
+| 2027-01-06 | 2026-12-17 | Education Specialist Colombia | Norwegian Refugee Council | Colombia | 5-9 years | https://reliefweb.int/node/4243357 |
+| 2027-01-06 | 2026-12-17 | Grants and Partnerships Manager Colombia | Norwegian Refugee Council | Colombia | 5-9 years | https://reliefweb.int/node/4243335 |
 | 2027-01-08 | 2026-12-09 | Protection Specialist - Lebanon | Terre des hommes | Lebanon | 5-9 years | https://reliefweb.int/node/4241971 |
 | 2027-01-08 | 2026-12-09 | Business Development Manager | Consilient | — | 3-4 years | https://reliefweb.int/node/4241849 |
 | 2027-01-09 | 2026-12-10 | Country Director Ukraine | Terre des hommes | Ukraine | 5-9 years | https://reliefweb.int/node/4242153 |
 | 2027-01-10 | 2026-12-14 | Disaster Risk Management Delegate, Mali | Danish Red Cross | Mali | 5-9 years | https://reliefweb.int/node/4242571 |
+| 2027-01-14 | 2026-12-15 | Support Services Coordinator - Egypt | Terre des hommes | Egypt | 10+ years | https://reliefweb.int/node/4242849 |
+| 2027-01-14 | 2026-12-15 | Coordinateur(trice) des Services Support BURUNDI | Terre des hommes | Burundi | 5-9 years | https://reliefweb.int/node/4242787 |
 | 2027-01-14 | 2026-12-04 | ESC Volunteering- Bike Space and Logistics | Open Cultural Center | Greece | 0-2 years | https://reliefweb.int/node/4241354 |
+| 2027-01-15 | 2026-12-18 | Country Director - Ethiopia | Danish Refugee Council | Ethiopia | 5-9 years | https://reliefweb.int/node/4243514 |
+| 2027-01-15 | 2026-12-15 | Application Support Specialist, Digital Workplace Platforms | International Rescue Committee | Kenya | 0-2 years | https://reliefweb.int/node/4242866 |
 | 2027-01-15 | 2026-10-16 | Logistics coordinator (F/M) - Syria | Médecins du Monde | Syrian Arab Republic | 3-4 years | https://reliefweb.int/node/4234282 |
+| 2027-01-16 | 2026-12-16 | Change & Adoption Manager – Microsoft 365 | International Rescue Committee | United States of America | 3-4 years | https://reliefweb.int/node/4243001 |
 | 2027-01-24 | 2026-12-15 | ICS Administrator – Endpoint Management | CBM Global Disability Inclusion | Bangladesh, Indonesia, Lao People's Democratic Republic (the), Nepal, Philippines | 5-9 years | https://reliefweb.int/node/4242847 |
 | 2027-01-26 | 2026-10-26 | Medical coordinator (F/M) - Sudan | Médecins du Monde | Sudan | 3-4 years | https://reliefweb.int/node/4235576 |
 | 2027-01-27 | 2026-10-27 | Coordinateur de site et du consortium Fonds Humanitaire (F/H) - République Centrafricaine | Médecins du Monde | Central African Republic | 3-4 years | https://reliefweb.int/node/4235785 |
 | 2027-01-27 | 2026-10-27 | Coordinateur administratif adjoint MdM (F/H) - Consortium Fonds Humanitaire | Médecins du Monde | Central African Republic | 3-4 years | https://reliefweb.int/node/4235783 |
 | 2027-01-29 | 2026-10-29 | Grants and compliance coordinator (F/M) - Yemen | Médecins du Monde | Yemen | 3-4 years | https://reliefweb.int/node/4236262 |
-| 2027-01-29 | 2026-10-29 | Deputy general coordinator in charge of programs (F/M) - Yemen | Médecins du Monde | Yemen | 3-4 years | https://reliefweb.int/node/4236257 |
 | 2027-01-30 | 2026-11-26 | Chief of Party - USDA Food for Peace Non-Emergency Program - El Salvador | Lutheran World Relief | El Salvador | 10+ years | https://reliefweb.int/node/4240029 |
+| 2027-01-31 | 2026-12-16 | COATnet 2027 Action-oriented Research “Capitalising on Grassroots Knowledge and Data: Emerging Trends, Forms and Experiences of Human Trafficking ” | Caritas | — | 5-9 years | https://reliefweb.int/node/4243055 |
 | 2027-01-31 | 2026-12-01 | Workday Integrations and Security Analyst | International Rescue Committee | Pakistan | 3-4 years | https://reliefweb.int/node/4240565 |
 | 2027-01-31 | 2026-11-26 | MERL Director - USDA Food for Peace Non-Emergency Program - El Salvador | Lutheran World Relief | El Salvador | 5-9 years | https://reliefweb.int/node/4240030 |
 | 2027-01-31 | 2026-11-13 | Grants, Partnerships and Communication Coordinator | International Rescue Committee | Colombia | 5-9 years | https://reliefweb.int/node/4238187 |
@@ -68,137 +81,19 @@ Open postings only (date.closing >= 2026-12-15). Unique jobs: 776.
 | 2027-02-28 | 2026-12-01 | Business Analyst, High Value Fundraising | International Rescue Committee | United States of America | 3-4 years | https://reliefweb.int/node/4240799 |
 | 2027-03-07 | 2026-12-08 | Coordinateur général (chef de mission) (F/H) - République Centrafricaine | Médecins du Monde | Central African Republic | 5-9 years | https://reliefweb.int/node/4241804 |
 | 2027-03-13 | 2026-12-14 | Chargé de financements bailleurs (F/H) - République Centrafricaine | Médecins du Monde | Central African Republic | 3-4 years | https://reliefweb.int/node/4242635 |
+| 2027-03-15 | 2026-12-15 | Finance coordinator (F/M) - Nigeria | Médecins du Monde | Nigeria | 3-4 years | https://reliefweb.int/node/4242804 |
 | 2027-11-02 | 2026-10-18 | Project Development Consultant (Fiji Nationals Only) | International Organization for Migration | Fiji | 3-4 years | https://reliefweb.int/node/4234537 |
 
-## Term set `migration-data` — "migration data OR migration statistics" — totalCount 528
+## Term set `migration-data` — "migration data OR migration statistics" — totalCount 564
 
 | Closing | Created | Title | Organisation | Location | Experience | URL |
 |---|---|---|---|---|---|---|
-| 2026-12-15 | 2026-12-10 | Legal Worker | Ataa Humanitarian Relief Association | Syrian Arab Republic | 0-2 years | https://reliefweb.int/node/4242107 |
-| 2026-12-15 | 2026-12-10 | Field Mobilizer - SNFI | Ataa Humanitarian Relief Association | Syrian Arab Republic | 0-2 years | https://reliefweb.int/node/4242106 |
-| 2026-12-15 | 2026-12-10 | Field Project Manager - SNFI | Ataa Humanitarian Relief Association | Syrian Arab Republic | 3-4 years | https://reliefweb.int/node/4242105 |
-| 2026-12-15 | 2026-12-09 | Oficial de Monitoreo, Evaluación, Rendición de Cuentas y Aprendizaje (Punto Focal Consorcio). | RET International | Venezuela (Bolivarian Republic of) | 3-4 years | https://reliefweb.int/node/4241969 |
-| 2026-12-15 | 2026-12-07 | Development Officer | International Detention Coalition | Germany, Netherlands, United Kingdom of Great Britain and Northern Ireland | 3-4 years | https://reliefweb.int/node/4241592 |
-| 2026-12-15 | 2026-12-07 | Project Lead / SBCC and Edutainment Specialist (Consultant) | Magenta FZE | — | 5-9 years | https://reliefweb.int/node/4241557 |
-| 2026-12-15 | 2026-12-07 | Archival Research Internship | UN Relief and Works Agency for Palestine Refugees in the Near East | Jordan | 0-2 years | https://reliefweb.int/node/4241544 |
-| 2026-12-15 | 2026-12-07 | P&O Physiotherapist - Khan Shaykhon & Al Hbit , IDLIB – SYRIA ( Urgent recruitment ) | National Syrian Project for Prosthetic Limbs | Syrian Arab Republic | 3-4 years | https://reliefweb.int/node/4241542 |
-| 2026-12-15 | 2026-12-04 | Project Assistant (G3) - 2 Positions | International Organization for Migration | Belgium | 0-2 years | https://reliefweb.int/node/4241434 |
-| 2026-12-15 | 2026-12-04 | Infrastructure Lead | UN High Commissioner for Refugees | — | 5-9 years | https://reliefweb.int/node/4241430 |
-| 2026-12-15 | 2026-12-04 | Stakeholder Mapping and Identification of Potential Health Sector Engagement (only open for consultants located in Nepal) | German Doctors e.V. | Nepal | 5-9 years | https://reliefweb.int/node/4241377 |
-| 2026-12-15 | 2026-12-04 | RCPCH Nepal - International Clinical Mentor (neonatal / paediatric nurse volunteer) | Royal College of Paediatrics and Child Health | Nepal | 3-4 years | https://reliefweb.int/node/4241283 |
-| 2026-12-15 | 2026-12-02 | National Migration Health Project Officer (MERLA) | International Organization for Migration | Philippines | 0-2 years | https://reliefweb.int/node/4240826 |
-| 2026-12-15 | 2026-12-01 | Prosthetics and Orthotics Project Officer, Dadaab | Humanity & Inclusion | Kenya | 3-4 years | https://reliefweb.int/node/4240725 |
-| 2026-12-15 | 2026-11-30 | Finance Officer (Payments & Treasury) | Medecins du Monde - Turkey / Dunya Doktorlari Dernegi | Syrian Arab Republic | 3-4 years | https://reliefweb.int/node/4240495 |
-| 2026-12-15 | 2026-11-30 | Finance Officer (Acounting) | Medecins du Monde - Turkey / Dunya Doktorlari Dernegi | Syrian Arab Republic | 5-9 years | https://reliefweb.int/node/4240494 |
-| 2026-12-15 | 2026-11-30 | Country Head Of Finance | Medecins du Monde - Turkey / Dunya Doktorlari Dernegi | Syrian Arab Republic | 5-9 years | https://reliefweb.int/node/4240493 |
-| 2026-12-15 | 2026-11-25 | Program Coordinator | Islamic Relief | Syrian Arab Republic | 5-9 years | https://reliefweb.int/node/4239982 |
-| 2026-12-15 | 2026-11-25 | Director, Innovation and Continuous Analytics & Assurance (Internal Audit) | World Vision | Burundi, Ethiopia, Kenya, Rwanda, Uganda, United Republic of Tanzania | 10+ years | https://reliefweb.int/node/4239944 |
-| 2026-12-15 | 2026-11-24 | Regional Accountant - ECA | Tearfund | — | 5-9 years | https://reliefweb.int/node/4239677 |
-| 2026-12-15 | 2026-11-19 | Lead Evaluator for Baseline Assessment of Multi-Year Grants for Human Rights Organisations | Fund for Global Human Rights | — | 3-4 years | https://reliefweb.int/node/4239067 |
-| 2026-12-15 | 2026-10-22 | ICT Strategy & Digital Transformation Consultancy | Afghanaid | Afghanistan | 0-2 years | https://reliefweb.int/node/4235124 |
-| 2026-12-15 | 2026-10-15 | Case Coordination Caseworker | International Rescue Committee | United States of America | 0-2 years | https://reliefweb.int/node/4234305 |
-| 2026-12-15 | 2026-10-09 | Project Director (Kenya Nationals Only) - Re-advertised | JSI | Kenya | 10+ years | https://reliefweb.int/node/4233241 |
-| 2026-12-15 | 2025-10-17 | Tunisia M&E and Research Field Manager | STOOS CONSULTING | Tunisia | 3-4 years | https://reliefweb.int/node/4181604 |
-| 2026-12-15 | 2025-01-02 | Social Science Researcher - Volunteer | International Women's Initiative | — | 3-4 years | https://reliefweb.int/node/4122264 |
-| 2026-12-16 | 2026-12-11 | Procurement Officer, IT Major Enterprise Renewals | International Rescue Committee | Germany, Kenya, Pakistan | 3-4 years | https://reliefweb.int/node/4241815 |
-| 2026-12-16 | 2026-12-11 | Global Fund Grant Finance Manager | World Vision | Central African Republic | 5-9 years | https://reliefweb.int/node/4242353 |
-| 2026-12-16 | 2026-12-10 | Admin Assistant -Moyale | Peace Winds Japan | Kenya | 0-2 years | https://reliefweb.int/node/4242182 |
-| 2026-12-16 | 2026-12-10 | Field Assistant (2 Positions) | Peace Winds Japan | Kenya | 0-2 years | https://reliefweb.int/node/4242181 |
-| 2026-12-16 | 2026-12-09 | FSL & Nutrition Programme Quality Specialist (Roving) | MENTOR Initiative | South Sudan | 5-9 years | https://reliefweb.int/node/4242018 |
-| 2026-12-16 | 2026-12-03 | Country Director | Norwegian People's Aid | Syrian Arab Republic | 5-9 years | https://reliefweb.int/node/4241152 |
-| 2026-12-16 | 2026-12-03 | Consultancy - Endline Study | Dr. Denis Mukwege Foundation | — | 5-9 years | https://reliefweb.int/node/4241117 |
-| 2026-12-16 | 2026-12-02 | Logistics Assistant – Office Operations and Travel | Deutsche Gesellschaft für Internationale Zusammenarbeit (GIZ) GmbH | Syrian Arab Republic | 3-4 years | https://reliefweb.int/node/4240908 |
-| 2026-12-16 | 2026-12-01 | Program Coordinator - Yemen | INTERSOS | Yemen | 5-9 years | https://reliefweb.int/node/4240697 |
-| 2026-12-16 | 2026-11-30 | Inclusive Leadership Senior Officer | Caritas | Holy See | 5-9 years | https://reliefweb.int/node/4240542 |
-| 2026-12-16 | 2026-11-26 | Project Manager - Ukraine | INTERSOS | Ukraine | 3-4 years | https://reliefweb.int/node/4240143 |
-| 2026-12-16 | 2026-11-16 | Senior Grant Manager – Ebola Response | International Rescue Committee | Democratic Republic of the Congo | 3-4 years | https://reliefweb.int/node/4238470 |
-| 2026-12-16 | 2026-11-12 | Senior Innovation Associate | Spark Microgrants | Ghana, Malawi, Rwanda, Uganda | 5-9 years | https://reliefweb.int/node/4238129 |
-| 2026-12-16 | 2026-10-16 | Caseworker | International Rescue Committee | United States of America | 0-2 years | https://reliefweb.int/node/4234380 |
-| 2026-12-16 | 2026-10-06 | Malawi Farmer Behavior & Extension Design Lead | One Acre Fund | Malawi | 5-9 years | https://reliefweb.int/node/4232833 |
-| 2026-12-16 | 2026-09-22 | Tupande Export Logistics Senior Specialist | One Acre Fund | Kenya | 5-9 years | https://reliefweb.int/node/4230931 |
-| 2026-12-16 | 2026-09-21 | Malawi Extension Lead | One Acre Fund | Malawi | 5-9 years | https://reliefweb.int/node/4230643 |
-| 2026-12-16 | 2026-09-17 | Malawi Extension Lead | One Acre Fund | Malawi | 5-9 years | https://reliefweb.int/node/4230256 |
-| 2026-12-17 | 2026-12-14 | Community Outreach Worker_ Borno State | INTERSOS | Nigeria | 3-4 years | https://reliefweb.int/node/4242638 |
-| 2026-12-17 | 2026-12-14 | Protection Information Management Officer _Borno State | INTERSOS | Nigeria | 3-4 years | https://reliefweb.int/node/4242632 |
-| 2026-12-17 | 2026-12-14 | Protection Monitors Team Leader_Borno State | INTERSOS | Nigeria | 3-4 years | https://reliefweb.int/node/4242589 |
-| 2026-12-17 | 2026-12-14 | Senior Civil Engineer | RedR Australia | Fiji | 10+ years | https://reliefweb.int/node/4242288 |
-| 2026-12-17 | 2026-12-14 | Social Worker_ Borno State | INTERSOS | Nigeria | 3-4 years | https://reliefweb.int/node/4242561 |
-| 2026-12-17 | 2026-12-14 | Community-based Protection Officer | INTERSOS | Nigeria | 3-4 years | https://reliefweb.int/node/4242501 |
-| 2026-12-17 | 2026-12-10 | Protection & Gender Based Violence Officer - Nakivale Refugee Settlement (Uganda) | HEKS/EPER | Uganda | 3-4 years | https://reliefweb.int/node/4242230 |
-| 2026-12-17 | 2026-12-10 | Multi- purpose Cash Assistance (MPCA) Officer - Nakivale Refugee Settlement (Uganda) | HEKS/EPER | Uganda | 3-4 years | https://reliefweb.int/node/4242224 |
-| 2026-12-17 | 2026-12-09 | PROJECT ACCOUNTANT | The Day After | Syrian Arab Republic | 3-4 years | https://reliefweb.int/node/4242051 |
-| 2026-12-17 | 2026-12-09 | PROJECT COORDINATOR - WASL PROJECT | The Day After | Syrian Arab Republic | 5-9 years | https://reliefweb.int/node/4242048 |
-| 2026-12-17 | 2026-12-08 | Lake Chad Emergency Project Manager (national contract) | Lutheran World Federation | Chad | 3-4 years | https://reliefweb.int/node/4241714 |
-| 2026-12-17 | 2026-12-07 | National Resource Development Advisor, South Asia and Pacific | World Vision | Bangladesh, Cambodia, Indonesia, Lao People's Democratic Republic (the), Mongolia, Nepal, Papua New Guinea, Philippines, Solomon Islands, Sri Lanka, Thailand, Timor-Leste, Viet Nam | 5-9 years | https://reliefweb.int/node/4241545 |
-| 2026-12-17 | 2026-12-04 | 24066 Mental Health and Psychosocial Support (MHPSS) Officer (P) | International Organization for Migration | Gambia | 0-2 years | https://reliefweb.int/node/4241425 |
-| 2026-12-17 | 2026-12-04 | 24067 Reintegration Officer (P) | International Organization for Migration | Gambia | 0-2 years | https://reliefweb.int/node/4241421 |
-| 2026-12-17 | 2026-12-03 | Finance Coordinator | Nonviolent Peaceforce | Sudan | 3-4 years | https://reliefweb.int/node/4241220 |
-| 2026-12-17 | 2026-12-03 | Senior Policy Advisor | Development Aid | Indonesia | 5-9 years | https://reliefweb.int/node/4241211 |
-| 2026-12-17 | 2026-12-03 | Funding and Programme Coordination Manager | ForAfrika | Sudan | 5-9 years | https://reliefweb.int/node/4241158 |
-| 2026-12-17 | 2026-11-27 | Responsable des activités épidémiologiques F/H - Pool d'Urgence MSF OCP | Médecins Sans Frontières | — | 3-4 years | https://reliefweb.int/node/4240355 |
-| 2026-12-17 | 2026-11-20 | Tupande Contract Management Specialist (Fixed-Term) | One Acre Fund | Kenya | 3-4 years | https://reliefweb.int/node/4239236 |
-| 2026-12-17 | 2026-11-18 | Midwife Activity Manager - Ebola Emergency Pool - Mandatory French proficiency | Médecins Sans Frontières | Democratic Republic of the Congo | 3-4 years | https://reliefweb.int/node/4238859 |
-| 2026-12-17 | 2026-11-18 | Mental Health Activity Manager - Ebola Emergency Pool - Mandatory French proficiency | Médecins Sans Frontières | Democratic Republic of the Congo | 3-4 years | https://reliefweb.int/node/4238858 |
-| 2026-12-17 | 2026-11-17 | Safeguarding and Human Resources Investigator- Africa Region | Prosper Global | — | 5-9 years | https://reliefweb.int/node/4238739 |
-| 2026-12-17 | 2026-11-17 | Retention Marketing Manager | International Rescue Committee | Republic of Korea | 5-9 years | https://reliefweb.int/node/4238626 |
-| 2026-12-17 | 2026-11-17 | Senior Accounting Specialist | IDinsight | India | 5-9 years | https://reliefweb.int/node/4238594 |
-| 2026-12-17 | 2026-11-16 | Program Quality and Design Coordinator | Global Support and Development | United States of America | 10+ years | https://reliefweb.int/node/4238505 |
-| 2026-12-17 | 2026-11-16 | Program Quality Evaluator | Global Support and Development | United States of America | 10+ years | https://reliefweb.int/node/4238503 |
-| 2026-12-17 | 2026-10-19 | MOZAMBIQUE - DEPUTY COUNTRY DIRECTOR FOR PROGRAMS (M/F) - CABO DELGADO | Solidarités International | Mozambique | 3-4 years | https://reliefweb.int/node/4234654 |
-| 2026-12-17 | 2026-09-22 | Tupande Transport and Dispatch Senior Supervisor | One Acre Fund | Kenya | 0-2 years | https://reliefweb.int/node/4230894 |
-| 2026-12-18 | 2026-12-14 | PSS/Case management Team Leader_ Borno State | INTERSOS | Nigeria | 3-4 years | https://reliefweb.int/node/4242655 |
-| 2026-12-18 | 2026-12-14 | Psychologist_ Borno State | INTERSOS | Nigeria | 3-4 years | https://reliefweb.int/node/4242645 |
-| 2026-12-18 | 2026-12-10 | Program Manager, New Water Access | Water for Good | Central African Republic | 5-9 years | https://reliefweb.int/node/4242234 |
-| 2026-12-18 | 2026-12-10 | National Protection Officer | Nonviolent Peaceforce | Philippines | 3-4 years | https://reliefweb.int/node/4242125 |
-| 2026-12-18 | 2026-12-08 | Field Officer – Laboratory Application | Mission for Essential Drugs and Supplies | Kenya | 0-2 years | https://reliefweb.int/node/4241792 |
-| 2026-12-18 | 2026-12-08 | Medical Equipment and Devices Supervisor | Mission for Essential Drugs and Supplies | Kenya | 5-9 years | https://reliefweb.int/node/4241789 |
-| 2026-12-18 | 2026-12-04 | Senior Vice President, Programming Quality & Technical Support | Feed the Children | United States of America | 10+ years | https://reliefweb.int/node/4241415 |
-| 2026-12-18 | 2026-12-04 | Pedagogical Manager | Médecins Sans Frontières | Kenya | 3-4 years | https://reliefweb.int/node/4241403 |
-| 2026-12-18 | 2026-12-04 | CDDU - SYRIA - Program Coordinator | La Chaîne de l'Espoir | Syrian Arab Republic | 3-4 years | https://reliefweb.int/node/4241374 |
-| 2026-12-18 | 2026-12-03 | Deputy Safety Advisor (Kenya nationals only) | International NGO Safety Organisation | Kenya | 3-4 years | https://reliefweb.int/node/4241244 |
-| 2026-12-18 | 2026-12-03 | Finance Manager -DRC | International NGO Safety Organisation | Democratic Republic of the Congo | 5-9 years | https://reliefweb.int/node/4241222 |
-| 2026-12-18 | 2026-12-01 | Monitoring, Evaluation and Research Specialist | Société de Développement International | Malawi | 10+ years | https://reliefweb.int/node/4240820 |
-| 2026-12-18 | 2026-12-01 | International Trade Facilitation Expert | Société de Développement International | Malawi | 10+ years | https://reliefweb.int/node/4240817 |
-| 2026-12-18 | 2026-12-01 | Team Leader | Société de Développement International | Malawi | 10+ years | https://reliefweb.int/node/4240816 |
-| 2026-12-18 | 2026-12-01 | Senior Investigator | DT Global | Australia | 5-9 years | https://reliefweb.int/node/4240626 |
-| 2026-12-18 | 2026-12-01 | SEP Commodity & Distributions Manager | World Relief | Chad, Sudan | 10+ years | https://reliefweb.int/node/4240620 |
-| 2026-12-18 | 2026-11-30 | KNOWLEDGE MANAGEMENT OFFICER | 11.11.11; African Agricultural Technology Foundation | Kenya | 5-9 years | https://reliefweb.int/node/4240529 |
-| 2026-12-18 | 2026-11-27 | HR SPECIALIST/ HOMERE REFERENT | Médecins Sans Frontières | Côte d'Ivoire | 3-4 years | https://reliefweb.int/node/4240361 |
-| 2026-12-18 | 2026-11-18 | Global Donor Engagement Officer | International Rescue Committee | United States of America | 3-4 years | https://reliefweb.int/node/4238959 |
-| 2026-12-18 | 2026-11-18 | Protection Specialist | International Rescue Committee | Chad | 5-9 years | https://reliefweb.int/node/4238857 |
-| 2026-12-18 | 2026-11-17 | Emergency Health Manager | Medair | Switzerland | 5-9 years | https://reliefweb.int/node/4238738 |
-| 2026-12-18 | 2026-11-17 | Recruitment Partner | Medair | Switzerland | 5-9 years | https://reliefweb.int/node/4238736 |
-| 2026-12-18 | 2026-10-19 | Administrative Assistant, Global Board Engagement | International Rescue Committee | United States of America | 3-4 years | https://reliefweb.int/node/4234682 |
-| 2026-12-18 | 2026-10-13 | Staff Auditor | Habitat for Humanity | United States of America | 3-4 years | https://reliefweb.int/node/4233708 |
-| 2026-12-18 | 2026-05-18 | Internship at USCRI El Salvador | Habesha Project | El Salvador | 0-2 years | https://reliefweb.int/node/4212302 |
-| 2026-12-18 | 2026-05-12 | Internship at USCRI México | Habesha Project | Mexico | 0-2 years | https://reliefweb.int/node/4211513 |
-| 2026-12-19 | 2026-12-13 | Para Vet - Deir ez-Zor, Al-Mayadin, Al-Bukamal, Tabni & Al-Kasra | IYD International Humanitarian Relief Association | Syrian Arab Republic | 3-4 years | https://reliefweb.int/node/4242488 |
-| 2026-12-19 | 2026-12-13 | Media and Communication Officer | Hand in Hand for Aid and Development | Syrian Arab Republic | 3-4 years | https://reliefweb.int/node/4242467 |
-| 2026-12-19 | 2026-12-10 | Re-advertsiment: Orphans and Child Welfare Coordinator | International Association for Relief and Development | Syrian Arab Republic | 3-4 years | https://reliefweb.int/node/4242100 |
-| 2026-12-19 | 2026-12-07 | WASH Sector Sub-National Co-Coordinator Syria Aleppo | Norwegian Refugee Council | Syrian Arab Republic | 5-9 years | https://reliefweb.int/node/4241559 |
-| 2026-12-19 | 2026-12-07 | Sub-National Shelter (NFI Sector ) Co-Coordinator Syria Homs | Norwegian Refugee Council | Syrian Arab Republic | 5-9 years | https://reliefweb.int/node/4241555 |
-| 2026-12-19 | 2026-11-19 | Compliance and data security analyst | Laterite | Rwanda | 0-2 years | https://reliefweb.int/node/4239115 |
-| 2026-12-19 | 2026-11-17 | Foundation Relations Manager | MAGNA | Czechia | 0-2 years | https://reliefweb.int/node/4237923 |
-| 2026-12-19 | 2026-06-26 | Field HR Manager - Chad | EMERGENCY | Chad | 3-4 years | https://reliefweb.int/node/4218077 |
-| 2026-12-20 | 2026-12-14 | Data collector - Deir ez-Zor, Al-Mayadin, Al-Bukamal, Tabni & Al-Kasra | IYD International Humanitarian Relief Association | Syrian Arab Republic | 0-2 years | https://reliefweb.int/node/4242660 |
-| 2026-12-20 | 2026-12-11 | Solutions Associate (Inclusion and Self-reliance) | UN High Commissioner for Refugees | Zimbabwe | 3-4 years | https://reliefweb.int/node/4242357 |
-| 2026-12-20 | 2026-12-10 | CONSULTANCY FOR STRENGTHENING INCLUSIVE WATER GOVERNANCE, PRO-POOR TARIFF SYSTEMS AND SUSTAINABLE MANAGEMENT OF RENEWABLE ENERGY-POWERED WATER SERVICE | Adventist Development and Relief Agency International | Somalia | 5-9 years | https://reliefweb.int/node/4242096 |
-| 2026-12-20 | 2026-12-10 | Shelter and Social Infrastructure Consultant (Field Engineering) | International Organization for Migration | Philippines | 3-4 years | https://reliefweb.int/node/4242063 |
-| 2026-12-20 | 2026-12-10 | Migration Governance and Coordination Mechanism | International Organization for Migration | Philippines | 5-9 years | https://reliefweb.int/node/4242062 |
-| 2026-12-20 | 2026-12-03 | Senior Operations Advisor - Amman (national applicants only) | International NGO Safety Organisation | Jordan | 5-9 years | https://reliefweb.int/node/4241242 |
-| 2026-12-20 | 2026-11-30 | Relationship Officer – Legacies | Médecins Sans Frontières en Suisse | Switzerland | 3-4 years | https://reliefweb.int/node/4240492 |
-| 2026-12-20 | 2026-11-27 | Climate & Environment Coordinator | Médecins Sans Frontières en Suisse | — | 3-4 years | https://reliefweb.int/node/4240343 |
-| 2026-12-20 | 2026-11-23 | Financial Manager | Institute for University Co-operation | Greece, Italy, Jordan, Lebanon, Tunisia, Türkiye | 5-9 years | https://reliefweb.int/node/4239556 |
-| 2026-12-20 | 2026-11-20 | Independent Evaluation Expert Consultancy Services | Center for Operational Analysis and Research | — | N/A | https://reliefweb.int/node/4239206 |
-| 2026-12-20 | 2026-11-18 | Sterile Processing Project Manager | Mercy Ships | Sierra Leone | 3-4 years | https://reliefweb.int/node/4238956 |
-| 2026-12-21 | 2026-12-13 | MEAL Officer | The Day After | Syrian Arab Republic | 3-4 years | https://reliefweb.int/node/4242485 |
-| 2026-12-21 | 2026-12-13 | Media Officer | The Day After | Syrian Arab Republic | 3-4 years | https://reliefweb.int/node/4242483 |
-| 2026-12-21 | 2026-12-09 | Project Manager, UZHF (Re-advertisement) | Plan International | Egypt | 3-4 years | https://reliefweb.int/node/4241950 |
-| 2026-12-21 | 2026-12-08 | Palestine Case Manager (F/M/X) | Médecins Sans Frontières | — | 3-4 years | https://reliefweb.int/node/4241811 |
-| 2026-12-21 | 2026-12-07 | REDSS - Editorial Development, Design and Publication | Danish Refugee Council | Kenya | 5-9 years | https://reliefweb.int/node/4241646 |
-| 2026-12-21 | 2026-12-07 | Consultancy - A cross-country assessment of the implementation of health and vulnerability screening | Médecins du Monde - Belgique | — | 5-9 years | https://reliefweb.int/node/4241615 |
-| 2026-12-21 | 2026-12-07 | Technical Coordinator | MENTOR Initiative | South Sudan | 5-9 years | https://reliefweb.int/node/4241595 |
-| 2026-12-21 | 2026-12-04 | Project Manager in Odessa | AVSI Foundation – ETS | Ukraine | 5-9 years | https://reliefweb.int/node/4241447 |
+| 2026-12-22 | 2026-12-16 | Legal Counselor - Afrin | IYD International Humanitarian Relief Association | Syrian Arab Republic | 0-2 years | https://reliefweb.int/node/4243110 |
+| 2026-12-22 | 2026-12-16 | Design of ISF Stations Works | UN Development Programme | Lebanon | 3-4 years | https://reliefweb.int/node/4243018 |
+| 2026-12-22 | 2026-12-16 | FSL Technical Assistant (Infrastructure Rehabilitation) | CARE | Syrian Arab Republic | 5-9 years | https://reliefweb.int/node/4242916 |
+| 2026-12-22 | 2026-12-16 | FSL Officer | CARE | Syrian Arab Republic | 3-4 years | https://reliefweb.int/node/4242915 |
+| 2026-12-22 | 2026-12-16 | FSL Assistant | CARE | Syrian Arab Republic | 0-2 years | https://reliefweb.int/node/4242914 |
+| 2026-12-22 | 2026-12-15 | MEAL Officer- Garissa | Islamic Relief Kenya | Kenya | 3-4 years | https://reliefweb.int/node/4242841 |
 | 2026-12-22 | 2026-12-14 | HR & Admin Assistant(Syria - Azaz) | MedGlobal | Syrian Arab Republic | 3-4 years | https://reliefweb.int/node/4242560 |
 | 2026-12-22 | 2026-12-09 | Programme Manager for Cairo & Delta Office | Plan International | Egypt | 5-9 years | https://reliefweb.int/node/4241954 |
 | 2026-12-22 | 2026-12-09 | Partnership Advisor | Plan International | Egypt | 5-9 years | https://reliefweb.int/node/4241953 |
@@ -210,6 +105,11 @@ Open postings only (date.closing >= 2026-12-15). Unique jobs: 776.
 | 2026-12-22 | 2026-12-08 | Earth Observation – Technical Assistant | Pacific Community | Fiji | 3-4 years | https://reliefweb.int/node/4241671 |
 | 2026-12-22 | 2026-12-02 | LAC Regional Operations Director - Colombia, Guatemala, or flexible US locations | Prosper Global | Colombia, Guatemala, Puerto Rico (The United States of America), United States of America | 10+ years | https://reliefweb.int/node/4241031 |
 | 2026-12-22 | 2026-12-01 | FRENCH TRANSLATION VOLUNTEER | Boxtribute | — | N/A | https://reliefweb.int/node/4240627 |
+| 2026-12-23 | 2026-12-18 | Baseline Assessment for FP for Men and Boys Engagement | Pathfinder International | Nigeria | 5-9 years | https://reliefweb.int/node/4243386 |
+| 2026-12-23 | 2026-12-17 | Senior Legal Aid Advisor at the Ministry of Justice in Lebanon | UN Development Programme | Lebanon | 10+ years | https://reliefweb.int/node/4243178 |
+| 2026-12-23 | 2026-12-16 | Intern Finance & Control | War Child Alliance | Netherlands | 0-2 years | https://reliefweb.int/node/4243066 |
+| 2026-12-23 | 2026-12-16 | Interim Head of Finance | War Child Alliance | Netherlands | 10+ years | https://reliefweb.int/node/4243037 |
+| 2026-12-23 | 2026-12-16 | Senior Legal Aid Advisor at the Ministry of Justice in Lebanon | UN Development Programme | Lebanon | 10+ years | https://reliefweb.int/node/4243023 |
 | 2026-12-23 | 2026-12-10 | ODMCU Internship (2 vacancies) | International Organization for Migration | Philippines | 0-2 years | https://reliefweb.int/node/4242115 |
 | 2026-12-23 | 2026-12-09 | Director, Technical - GUARD | International Medical Corps | Democratic Republic of the Congo | 10+ years | https://reliefweb.int/node/4241985 |
 | 2026-12-23 | 2026-12-09 | Project Officer - AICED | Plan International | Egypt | 10+ years | https://reliefweb.int/node/4241956 |
@@ -226,6 +126,7 @@ Open postings only (date.closing >= 2026-12-15). Unique jobs: 776.
 | 2026-12-23 | 2026-09-29 | Uganda Regional Data Coordinator (Fixed-term) | One Acre Fund | Uganda | 3-4 years | https://reliefweb.int/node/4231868 |
 | 2026-12-23 | 2026-09-29 | Zambia Client Experience Senior Coordinator (Fixed-term) | One Acre Fund | Zambia | 3-4 years | https://reliefweb.int/node/4231864 |
 | 2026-12-23 | 2026-09-22 | Rwanda Driver (Fixed-Term) | One Acre Fund | Rwanda | 0-2 years | https://reliefweb.int/node/4230895 |
+| 2026-12-24 | 2026-12-18 | Logistics and Security Coordinator | MENTOR Initiative | South Sudan | 5-9 years | https://reliefweb.int/node/4243500 |
 | 2026-12-24 | 2026-12-15 | Consultant for Trend Analysis, Forecasting, and Scenario Planning Methodologies | International Federation of Red Cross and Red Crescent Societies | Türkiye | 10+ years | https://reliefweb.int/node/4242835 |
 | 2026-12-24 | 2026-12-15 | Associate Programme Officer – Irregular Migration and Regional Priorities | International Organization for Migration | Thailand | 0-2 years | https://reliefweb.int/node/4242736 |
 | 2026-12-24 | 2026-12-14 | Country director Dhaka, Bangladesh | Educo | Bangladesh | 5-9 years | https://reliefweb.int/node/4242480 |
@@ -246,28 +147,52 @@ Open postings only (date.closing >= 2026-12-15). Unique jobs: 776.
 | 2026-12-25 | 2026-11-25 | Research Associate | Laterite | Kenya | 3-4 years | https://reliefweb.int/node/4240007 |
 | 2026-12-25 | 2026-11-25 | Associate Director, Major Giving (Southwest) | International Rescue Committee | United States of America | 5-9 years | https://reliefweb.int/node/4239976 |
 | 2026-12-25 | 2026-11-25 | Cash and Medical Assistance Benefits Specialist | International Rescue Committee | United States of America | 0-2 years | https://reliefweb.int/node/4239949 |
+| 2026-12-25 | 2026-11-11 | Vivier – Chargé(e) de suivi | Seefar | — | 3-4 years | https://reliefweb.int/node/4237990 |
+| 2026-12-25 | 2026-11-11 | Vivier – Conseiller(ère) | Seefar | — | 3-4 years | https://reliefweb.int/node/4237989 |
+| 2026-12-25 | 2026-11-11 | Vivier – Chargé(e) des réseaux sociaux | Seefar | — | 3-4 years | https://reliefweb.int/node/4237988 |
 | 2026-12-25 | 2026-11-07 | Liberia-Based Sectoral and Technical Experts and Trainers | STOOS CONSULTING | Liberia | 5-9 years | https://reliefweb.int/node/4237382 |
 | 2026-12-25 | 2026-11-07 | Haiti-Based Sectoral and Technical Experts and Trainers | STOOS CONSULTING | Haiti | 5-9 years | https://reliefweb.int/node/4237381 |
 | 2026-12-25 | 2026-11-07 | Cambodia-Based Sectoral and Technical Experts and Trainers | STOOS CONSULTING | Cambodia | 5-9 years | https://reliefweb.int/node/4237380 |
 | 2026-12-25 | 2026-11-07 | Myanmar-Based Sectoral and Technical Experts and Trainers | STOOS CONSULTING | Myanmar | 5-9 years | https://reliefweb.int/node/4237379 |
+| 2026-12-25 | 2026-11-06 | Monitoring Officer - Roster | Seefar | — | 3-4 years | https://reliefweb.int/node/4237218 |
+| 2026-12-25 | 2026-11-06 | Counsellor - Roster | Seefar | — | 3-4 years | https://reliefweb.int/node/4237217 |
+| 2026-12-25 | 2026-11-06 | Social Media Officer – Roster | Seefar | — | 3-4 years | https://reliefweb.int/node/4237216 |
+| 2026-12-26 | 2026-12-21 | Protection Manager (Women’s Protection and Empowerment) | International Rescue Committee | Syrian Arab Republic | 5-9 years | https://reliefweb.int/node/4243769 |
+| 2026-12-26 | 2026-12-17 | EOD Specialist | CTG (Committed To Good) | Somalia | 10+ years | https://reliefweb.int/node/4243277 |
+| 2026-12-26 | 2026-12-16 | Programme Assistant | UN Human Settlements Program | Sierra Leone | 3-4 years | https://reliefweb.int/node/4242950 |
+| 2026-12-26 | 2026-12-16 | GIS and Programme Assistant | UN Human Settlements Program | Sierra Leone | 3-4 years | https://reliefweb.int/node/4242948 |
+| 2026-12-26 | 2026-12-15 | Health and Nutrition Programs Manager | Hand in Hand for Aid and Development | Syrian Arab Republic | 5-9 years | https://reliefweb.int/node/4242814 |
 | 2026-12-26 | 2026-11-25 | Senior HR Officer | Terre des hommes | Jordan | 5-9 years | https://reliefweb.int/node/4240031 |
+| 2026-12-27 | 2026-12-21 | Measurement, Evaluation, Technology, Accountability & Learning (METAL) Unit Coordinator - Damascus | International Rescue Committee | Syrian Arab Republic | 5-9 years | https://reliefweb.int/node/4243803 |
+| 2026-12-27 | 2026-12-21 | Project Manager – Health and Integrated Protection (Internal Only) | International Rescue Committee | Syrian Arab Republic | 5-9 years | https://reliefweb.int/node/4243791 |
+| 2026-12-27 | 2026-12-17 | Health Assistant - Raqqa | World Vision | Syrian Arab Republic | 3-4 years | https://reliefweb.int/node/4243204 |
+| 2026-12-27 | 2026-12-17 | Reporting Officer - Damascus | World Vision | Syrian Arab Republic | 3-4 years | https://reliefweb.int/node/4243202 |
 | 2026-12-27 | 2026-12-14 | Supply Chain Manager | Village Health Works | Burundi | 5-9 years | https://reliefweb.int/node/4242575 |
 | 2026-12-27 | 2026-12-09 | CDDU - SYRIA - Medical coordinator | La Chaîne de l'Espoir | Syrian Arab Republic | 5-9 years | https://reliefweb.int/node/4241921 |
 | 2026-12-27 | 2026-12-09 | CDDU - SYRIA - Administrative finance and HR Coordinator | La Chaîne de l'Espoir | Syrian Arab Republic | 5-9 years | https://reliefweb.int/node/4241920 |
 | 2026-12-27 | 2026-12-09 | CDDU - AFGHANISTAN - Program Coordinator | La Chaîne de l'Espoir | Afghanistan | 5-9 years | https://reliefweb.int/node/4241914 |
 | 2026-12-27 | 2026-12-04 | Grants Manager Ethiopia Addis Ababa | Norwegian Refugee Council | Ethiopia | 5-9 years | https://reliefweb.int/node/4241407 |
 | 2026-12-27 | 2026-12-02 | Surge Humanitarian Advisor (Generalist) | Palladium International | United Kingdom of Great Britain and Northern Ireland | 5-9 years | https://reliefweb.int/node/4240962 |
+| 2026-12-28 | 2026-12-22 | 24562 Information and Communications Technology (ICT) Officer (P) | International Organization for Migration | Cameroon | 3-4 years | https://reliefweb.int/node/4243912 |
+| 2026-12-28 | 2026-12-21 | Internal Control Officer | INTERSOS | Nigeria | 3-4 years | https://reliefweb.int/node/4243782 |
 | 2026-12-28 | 2026-12-15 | Internal Communications Advisor | Médecins Sans Frontières | Kenya | 5-9 years | https://reliefweb.int/node/4242839 |
 | 2026-12-28 | 2026-12-13 | BLOOM Program Director - Ukraine | Prosper Global | Ukraine | 10+ years | https://reliefweb.int/node/4242475 |
 | 2026-12-28 | 2026-12-11 | Consultancy services for Assessment of Psychosocial Support Pathways during and after Rehabilitation for Survivors of EO and EWIPA and Their Families | Danish Refugee Council | — | 5-9 years | https://reliefweb.int/node/4242381 |
 | 2026-12-28 | 2026-12-10 | MEAL Officer | Feed the Children | Kenya | N/A | https://reliefweb.int/node/4242141 |
 | 2026-12-28 | 2026-12-10 | Country MEAL Specialist | Feed the Children | Kenya | N/A | https://reliefweb.int/node/4242140 |
+| 2026-12-29 | 2026-12-16 | Manager, Donor Experience | Habitat for Humanity | United States of America | 3-4 years | https://reliefweb.int/node/4242882 |
 | 2026-12-29 | 2026-12-15 | RFP-SDN-KRT-26-043-Consultancy for Protection Advocacy | Danish Refugee Council | — | 3-4 years | https://reliefweb.int/node/4242828 |
+| 2026-12-29 | 2026-12-15 | Finance & Administration Manager (Syria) | Center for Civilians in Conflict | Syrian Arab Republic | 10+ years | https://reliefweb.int/node/4242768 |
 | 2026-12-29 | 2026-12-14 | Senior Business Development Specialist EMEA | Catholic Relief Services | — | 10+ years | https://reliefweb.int/node/4242500 |
 | 2026-12-29 | 2026-12-11 | ICT SUPERVISOR APPLICATION SUPPORT | MSF - Holland | Kenya | 3-4 years | https://reliefweb.int/node/4242358 |
 | 2026-12-29 | 2026-12-11 | BIOMED TECHNICIAN | MSF - Holland | Kenya | 3-4 years | https://reliefweb.int/node/4242354 |
 | 2026-12-29 | 2026-12-09 | Group Savings and Loans, Business Planning and Income-Generating Activity Support Consultancy under the GROW Project, West Pokot County | European Committee for Agricultural Training | Kenya | 3-4 years | https://reliefweb.int/node/4241909 |
 | 2026-12-29 | 2026-09-29 | Medical Coordinator (F/M) - Afghanistan | Médecins du Monde | Afghanistan | 3-4 years | https://reliefweb.int/node/4231785 |
+| 2026-12-30 | 2026-12-21 | Protection Coordinator - Nigeria | INTERSOS | Nigeria | 5-9 years | https://reliefweb.int/node/4243800 |
+| 2026-12-30 | 2026-12-20 | Livelihoods Field Officer - Aldana | World Vision | Syrian Arab Republic | 3-4 years | https://reliefweb.int/node/4243670 |
+| 2026-12-30 | 2026-12-20 | Community Support Desk Officer (3) - Ar-Raqqa, Aldana, Damascus | World Vision | Syrian Arab Republic | 0-2 years | https://reliefweb.int/node/4243669 |
+| 2026-12-30 | 2026-12-17 | Project Officer | Catalyste+ | Philippines | 3-4 years | https://reliefweb.int/node/4243129 |
+| 2026-12-30 | 2026-12-15 | Request For Proposal for Payroll and Tax consulting services - Kenya | Tiko | Kenya | 5-9 years | https://reliefweb.int/node/4242826 |
 | 2026-12-30 | 2026-12-11 | REQUEST FOR PROPOSAL FOR CONSULTANCY TO CONDUCT THE KBEST MIDLINE ASSESSMENT (DATA COLLECTION AND ANALYSIS) | Colleges and Institutes Canada | Kenya | 5-9 years | https://reliefweb.int/node/4242373 |
 | 2026-12-30 | 2026-12-10 | Senior Director of Strategy, Investment & Innovation - Multiple Locations | Prosper Global | Belgium, Colombia, France, Kenya, Netherlands, United Kingdom of Great Britain and Northern Ireland, United States of America | 10+ years | https://reliefweb.int/node/4242142 |
 | 2026-12-30 | 2026-12-09 | Request for Quote - Baseline study for the Support for Resilient & Sustainable Health Systems (SURS) programme | Islamic Relief | — | 0-2 years | https://reliefweb.int/node/4241908 |
@@ -277,6 +202,18 @@ Open postings only (date.closing >= 2026-12-15). Unique jobs: 776.
 | 2026-12-30 | 2026-11-17 | National Fsal Sector Co-Coordinator | IHH | Syrian Arab Republic | 5-9 years | https://reliefweb.int/node/4238618 |
 | 2026-12-30 | 2026-10-05 | Zambia Field Operations & Performance Specialist (Fixed-Term) | One Acre Fund | Zambia | 3-4 years | https://reliefweb.int/node/4232583 |
 | 2026-12-30 | 2025-11-19 | Project Manager | Partners in Health | Liberia | 5-9 years | https://reliefweb.int/node/4187353 |
+| 2026-12-31 | 2026-12-18 | Senior Project Officer (Onsite - Arua, Uganda) | Strategic Initiative for Women in the Horn of Africa | Uganda | 5-9 years | https://reliefweb.int/node/4243468 |
+| 2026-12-31 | 2026-12-18 | 24061 Head of Programmes (P) | International Organization for Migration | Burundi | 5-9 years | https://reliefweb.int/node/4243456 |
+| 2026-12-31 | 2026-12-18 | 24276 Programme Officer (Migration, Environment, and Climate Change) (P) | International Organization for Migration | Madagascar | 5-9 years | https://reliefweb.int/node/4243455 |
+| 2026-12-31 | 2026-12-18 | 24459 Senior Programme Coordinator (Identity and Border Management (IBM)) (P) | International Organization for Migration | Fiji | 5-9 years | https://reliefweb.int/node/4243424 |
+| 2026-12-31 | 2026-12-17 | Associate Research Manager for Syria, based in Damascus | IMPACT Initiatives | Syrian Arab Republic | 5-9 years | https://reliefweb.int/node/4243304 |
+| 2026-12-31 | 2026-12-16 | Country Representative – Lebanon | Habitat for Humanity | Lebanon | 5-9 years | https://reliefweb.int/node/4243009 |
+| 2026-12-31 | 2026-12-16 | Program Officer- Partnerships | ActionAid | — | 0-2 years | https://reliefweb.int/node/4242952 |
+| 2026-12-31 | 2026-12-16 | Technical Director, Strategic Research & Evidence | World Vision | Armenia, Costa Rica, Georgia, Kenya, United Kingdom of Great Britain and Northern Ireland, United States of America, Zimbabwe | 5-9 years | https://reliefweb.int/node/4242944 |
+| 2026-12-31 | 2026-12-15 | Human Resources Officer | Chemonics | Nigeria | 5-9 years | https://reliefweb.int/node/4242857 |
+| 2026-12-31 | 2026-12-15 | MHPSS Officer - Ankara | International Network For Aid Relief and Assistance | Türkiye | 3-4 years | https://reliefweb.int/node/4242810 |
+| 2026-12-31 | 2026-12-15 | Midline Evaluation Misereor Youth Development and Livelihoods Kismayu | American Friends Service Committee | Kenya, Somalia | 5-9 years | https://reliefweb.int/node/4242795 |
+| 2026-12-31 | 2026-12-15 | RACIDA – Nutrition Officer Terms of Reference (TOR)/JD | Rural Agency for Community Development and Assistance | Kenya | 3-4 years | https://reliefweb.int/node/4242752 |
 | 2026-12-31 | 2026-12-14 | FINANCE AND OPERATIONS MANAGER | Habitat for Humanity | Kenya | 5-9 years | https://reliefweb.int/node/4242566 |
 | 2026-12-31 | 2026-12-13 | Programme Supervisor | Humanity & Inclusion | occupied Palestinian territory | 5-9 years | https://reliefweb.int/node/4242479 |
 | 2026-12-31 | 2026-12-13 | Research Internship for graduate/currently enrolled on a master's or PhD program Students; Syria: Humanitarian Affairs / Development / Business | TRUST Consultancy & Development | — | 0-2 years | https://reliefweb.int/node/4242464 |
@@ -356,6 +293,7 @@ Open postings only (date.closing >= 2026-12-15). Unique jobs: 776.
 | 2026-12-31 | 2026-09-18 | Warehouse Management Associate | CTG (Committed To Good) | Pakistan | 5-9 years | https://reliefweb.int/node/4230464 |
 | 2026-12-31 | 2026-09-18 | Procurement Associate / Procurement Assistant | CTG (Committed To Good) | Pakistan | 5-9 years | https://reliefweb.int/node/4230462 |
 | 2026-12-31 | 2026-09-11 | National Technical Expert | Expertise France | Burundi | 5-9 years | https://reliefweb.int/node/4229471 |
+| 2026-12-31 | 2026-09-11 | Public Relations and Communication Officer | Adventist Development and Relief Agency International | Somalia | 5-9 years | https://reliefweb.int/node/4229444 |
 | 2026-12-31 | 2026-09-02 | EOD Diver Technical Advisor & Senior Mentor (Reserve Pool) | HAMAP Humanitaire | Ukraine | 3-4 years | https://reliefweb.int/node/4228063 |
 | 2026-12-31 | 2026-09-01 | Shelter Project Manager, Generic | Medair | — | 3-4 years | https://reliefweb.int/node/4227831 |
 | 2026-12-31 | 2026-07-27 | Field Research and M&E Staff - Sudan | MEAL Center | Sudan | 0-2 years | https://reliefweb.int/node/4223179 |
@@ -370,6 +308,9 @@ Open postings only (date.closing >= 2026-12-15). Unique jobs: 776.
 | 2026-12-31 | 2025-10-31 | ADMINISTRATIVE COORDINATOR PAKISTAN M/F | Secours Islamique France | Islamabad, Pakistan | 5-9 years | https://reliefweb.int/node/4184163 |
 | 2026-12-31 | 2025-01-09 | National Intern (full- or part-time) | Peace Brigades International | Kathmandu, Nepal | 0-2 years | https://reliefweb.int/node/4123686 |
 | 2026-12-31 | 2022-09-13 | Female Early Childhood Volunteer Athens, Greece | Glocal Roots | Athens, Greece | 0-2 years | https://reliefweb.int/node/3885633 |
+| 2027-01-01 | 2026-12-18 | Shelter & Settlements and Infrastructure Advisor | Danish Refugee Council | — | 5-9 years | https://reliefweb.int/node/4243543 |
+| 2027-01-01 | 2026-12-17 | Senior Project Associate | International Organization for Migration | Philippines | 3-4 years | https://reliefweb.int/node/4243203 |
+| 2027-01-01 | 2026-12-16 | Mid-Term Evaluation Armenia | Sign of Hope | Armenia | 5-9 years | https://reliefweb.int/node/4243039 |
 | 2027-01-01 | 2026-12-15 | Senior Director - Global Village | Habitat for Humanity | United States of America | 5-9 years | https://reliefweb.int/node/4242441 |
 | 2027-01-01 | 2026-12-11 | Supply Chain Officer | Danish Refugee Council | Tunisia | 3-4 years | https://reliefweb.int/node/4242370 |
 | 2027-01-01 | 2026-12-11 | HR Officer | Danish Refugee Council | Tunisia | 3-4 years | https://reliefweb.int/node/4242369 |
@@ -377,6 +318,15 @@ Open postings only (date.closing >= 2026-12-15). Unique jobs: 776.
 | 2027-01-02 | 2026-12-15 | Field programme support officer, p4 | UN Relief and Works Agency for Palestine Refugees in the Near East | Syrian Arab Republic | 5-9 years | https://reliefweb.int/node/4242761 |
 | 2027-01-02 | 2026-12-03 | Pooling - Consultant: GIS and Spatial Data Specialist - Manila/Davao (Filipino Nationals Only) | Acción contra el Hambre España | Philippines | 3-4 years | https://reliefweb.int/node/4241066 |
 | 2027-01-02 | 2026-12-03 | Pooling - Consultant: Lead EO and Remote Sensing Expert - Manila/Davao (Filipino Nationals Only) | Acción contra el Hambre España | Philippines | 3-4 years | https://reliefweb.int/node/4241065 |
+| 2027-01-03 | 2026-12-22 | 24547 Senior Programme Coordinator (Transition and Recovery) (P) | International Organization for Migration | Somalia | 5-9 years | https://reliefweb.int/node/4243913 |
+| 2027-01-03 | 2026-12-21 | NTS/EORE Team Leader - Hasakah - قائد فريق التوعية بمخاطر الألغام والمسح الغير تقني - الحسكة | DanChurchAid | Syrian Arab Republic | 0-2 years | https://reliefweb.int/node/4243819 |
+| 2027-01-03 | 2026-12-21 | NTS/EORE Team Leader - Raqqa - قائد فريق التوعية بمخاطر الألغام والمسح الغير تقني - الرقة | DanChurchAid | Syrian Arab Republic | 0-2 years | https://reliefweb.int/node/4243817 |
+| 2027-01-03 | 2026-12-21 | NTS/EORE Team Leader - Latakia - قائد فريق التوعية بمخاطر الألغام والمسح الغير تقني - اللاذقية | DanChurchAid | Syrian Arab Republic | 0-2 years | https://reliefweb.int/node/4243814 |
+| 2027-01-03 | 2026-12-21 | NTS/EORE Team Member - Latakia - عضو فريق التوعية بمخاطر الألغام والمسح الغير تقني - اللاذقية | DanChurchAid | Syrian Arab Republic | 0-2 years | https://reliefweb.int/node/4243811 |
+| 2027-01-03 | 2026-12-21 | NTS/EORE Team Member - Hasakah - عضو فريق التوعية بمخاطر الألغام والمسح الغير تقني - الحسكة | DanChurchAid | Syrian Arab Republic | 0-2 years | https://reliefweb.int/node/4243809 |
+| 2027-01-03 | 2026-12-21 | NTS/EORE Team Member - Raqqa - عضو فريق التوعية بمخاطر الألغام والمسح الغير تقني - الرقة | DanChurchAid | Syrian Arab Republic | 0-2 years | https://reliefweb.int/node/4243808 |
+| 2027-01-03 | 2026-12-21 | Technical Coordinator, Public Health (Chiang Mai based) | Asian Disaster Preparedness Center | Thailand | 0-2 years | https://reliefweb.int/node/4243755 |
+| 2027-01-03 | 2026-12-18 | Corporate Priority Strategic Coordinator (Maternity Cover) | Tearfund | — | 3-4 years | https://reliefweb.int/node/4243504 |
 | 2027-01-03 | 2026-12-14 | Head of Programme - Chad | Danish Refugee Council | Chad | 5-9 years | https://reliefweb.int/node/4242680 |
 | 2027-01-03 | 2026-12-13 | Ocean Monitoring and Technical Assistant | Pacific Community | Fiji | 0-2 years | https://reliefweb.int/node/4242489 |
 | 2027-01-03 | 2026-12-11 | Chief of Staff - KE (Kenya Nationals Only) | JSI | Kenya | 5-9 years | https://reliefweb.int/node/4242432 |
@@ -388,6 +338,22 @@ Open postings only (date.closing >= 2026-12-15). Unique jobs: 776.
 | 2027-01-03 | 2026-11-11 | 4 Field Officers (MPCA) - BARMM (Filipino Nationals Only) | Acción contra el Hambre España | Philippines | 0-2 years | https://reliefweb.int/node/4237883 |
 | 2027-01-03 | 2026-10-12 | Rwanda Audit Compliance Specialist (Fixed-term) | One Acre Fund | Rwanda | 3-4 years | https://reliefweb.int/node/4233634 |
 | 2027-01-03 | 2026-10-05 | Rwanda Master Data and Integration Specialist (Fixed-term) | One Acre Fund | Rwanda | 3-4 years | https://reliefweb.int/node/4232585 |
+| 2027-01-04 | 2026-12-21 | Call for expression of interest: Digital Skills Trainer (Consultancy) | Sightsavers | Kenya | 3-4 years | https://reliefweb.int/node/4243863 |
+| 2027-01-04 | 2026-12-21 | Consultancy to research and evidence | War Child Alliance | Netherlands | 5-9 years | https://reliefweb.int/node/4243853 |
+| 2027-01-04 | 2026-12-21 | MEAL Assistant (Monitoring, Evaluation, Accountability, and Learning) | Save the Children | Thailand | 0-2 years | https://reliefweb.int/node/4243821 |
+| 2027-01-04 | 2026-12-21 | Admin Officer-National-Damascus | Save the Children | Syrian Arab Republic | 5-9 years | https://reliefweb.int/node/4243807 |
+| 2027-01-04 | 2026-12-21 | Government Liaison Manager-National-Damascus | Save the Children | Syrian Arab Republic | 5-9 years | https://reliefweb.int/node/4243806 |
+| 2027-01-04 | 2026-12-21 | Executive Assistant-National-Damascus | Save the Children | Syrian Arab Republic | 5-9 years | https://reliefweb.int/node/4243805 |
+| 2027-01-04 | 2026-12-21 | Project Manager, UNHCR - Livelihood (Alexandria) | Plan International | Egypt | 3-4 years | https://reliefweb.int/node/4243741 |
+| 2027-01-04 | 2026-12-21 | UNHCR Child Protection Project Manager (Cairo) | Plan International | Egypt | 3-4 years | https://reliefweb.int/node/4243740 |
+| 2027-01-04 | 2026-12-21 | Project Manager, Cairo Culinary Training Programme – DAPP | Plan International | Egypt | 5-9 years | https://reliefweb.int/node/4243739 |
+| 2027-01-04 | 2026-12-21 | Driver (Vanuatu Nationals Only) | International Organization for Migration | Vanuatu | 0-2 years | https://reliefweb.int/node/4243695 |
+| 2027-01-04 | 2026-12-20 | Reporting, Compliance & Budgeting Coordinator - Damascus, Head Office | Oxfam | Syrian Arab Republic | 5-9 years | https://reliefweb.int/node/4243662 |
+| 2027-01-04 | 2026-12-18 | Country Director Afghanistan | Norwegian People's Aid | Afghanistan | 10+ years | https://reliefweb.int/node/4243482 |
+| 2027-01-04 | 2026-12-18 | Remote voluntary internships in Humanitarian Knowledge Management | Shelter Centre | — | N/A | https://reliefweb.int/node/4243474 |
+| 2027-01-04 | 2026-12-17 | Deputy Team Leader – UAE Government Engagement | Magenta FZE | United Arab Emirates | 10+ years | https://reliefweb.int/node/4243369 |
+| 2027-01-04 | 2026-12-17 | Human trafficking into cyber-scam centres in South East Asia: An assessment of online recruitment targeting Ethiopians. | International Organization for Migration | — | 5-9 years | https://reliefweb.int/node/4243278 |
+| 2027-01-04 | 2026-12-16 | Data Collectors | DT Global | Philippines | 0-2 years | https://reliefweb.int/node/4242959 |
 | 2027-01-04 | 2026-12-11 | Manager Business Processes & Solutions - Supply Chain | Welthungerhilfe | Germany | 0-2 years | https://reliefweb.int/node/4242398 |
 | 2027-01-04 | 2026-12-10 | Senior Advisor MEAL (Community-Based Data Collection Systems and Tools) | Norwegian People's Aid | Norway | 5-9 years | https://reliefweb.int/node/4242180 |
 | 2027-01-04 | 2026-12-10 | Senior Advisor MEAL (Global Results Management) | Norwegian People's Aid | Norway | 5-9 years | https://reliefweb.int/node/4242179 |
@@ -399,10 +365,40 @@ Open postings only (date.closing >= 2026-12-15). Unique jobs: 776.
 | 2027-01-04 | 2026-12-04 | Site and research manager - mondika | Wildlife Conservation Society | Congo | 5-9 years | https://reliefweb.int/node/4241340 |
 | 2027-01-04 | 2026-12-04 | Site and research manager -goualougo | Wildlife Conservation Society | Congo | 5-9 years | https://reliefweb.int/node/4241339 |
 | 2027-01-04 | 2026-12-04 | Chief Of Party - Global Fund Project | World Vision | Central African Republic | 10+ years | https://reliefweb.int/node/4241332 |
+| 2027-01-05 | 2026-12-18 | Senior Regional Supply Officer - CESAN Division | Humanity & Inclusion | — | 5-9 years | https://reliefweb.int/node/4243414 |
+| 2027-01-05 | 2026-12-18 | Regional Senior Finance Officer - CESAN Division | Humanity & Inclusion | — | 5-9 years | https://reliefweb.int/node/4243413 |
+| 2027-01-05 | 2026-12-17 | International Programme Coordinator | Catholic Agency for Overseas Development | United Kingdom of Great Britain and Northern Ireland | 5-9 years | https://reliefweb.int/node/4243355 |
+| 2027-01-05 | 2026-12-17 | Conservation Law Enforcement Advisor | Wildlife Conservation Society | Uganda | 10+ years | https://reliefweb.int/node/4243269 |
+| 2027-01-05 | 2026-12-16 | Skills Development and Partnerships Coordinator | DT Global | Philippines | 5-9 years | https://reliefweb.int/node/4242972 |
+| 2027-01-05 | 2026-12-16 | Education and Partnerships Coordinator | DT Global | Philippines | 5-9 years | https://reliefweb.int/node/4242961 |
+| 2027-01-05 | 2026-12-16 | Terms of Reference Comprehensive Organisational Readiness Assessment | SOS Children's Villages International | Somalia | 5-9 years | https://reliefweb.int/node/4242939 |
 | 2027-01-05 | 2026-12-15 | Housing, Land and Property Technical Working Group Coordinator Syria Damascus | Norwegian Refugee Council | Syrian Arab Republic | 3-4 years | https://reliefweb.int/node/4242763 |
+| 2027-01-06 | 2026-12-18 | MEL Consultant - Impact reporting | ACAPS | — | 10+ years | https://reliefweb.int/node/4243467 |
+| 2027-01-06 | 2026-12-17 | Education Specialist Colombia | Norwegian Refugee Council | Colombia | 5-9 years | https://reliefweb.int/node/4243357 |
+| 2027-01-06 | 2026-12-17 | Grants and Partnerships Manager Colombia | Norwegian Refugee Council | Colombia | 5-9 years | https://reliefweb.int/node/4243335 |
+| 2027-01-06 | 2026-12-17 | Caseworker (Greek speaker) | Europe Cares | Greece | 0-2 years | https://reliefweb.int/node/4243265 |
+| 2027-01-06 | 2026-12-17 | Consortium Research Consultant | Trócaire | Lebanon | 5-9 years | https://reliefweb.int/node/4243209 |
+| 2027-01-06 | 2026-12-16 | Responsable Subventions et Reporting (Grants Manager) - Tchad | INTERSOS | Chad | 3-4 years | https://reliefweb.int/node/4243017 |
 | 2027-01-06 | 2026-12-11 | Food and Market Systems Expert | Welthungerhilfe | Afghanistan | 5-9 years | https://reliefweb.int/node/4242395 |
+| 2027-01-07 | 2026-12-18 | Finance and Administrative Officer | Legal Action Worldwide | Bangladesh | 3-4 years | https://reliefweb.int/node/4243505 |
+| 2027-01-07 | 2026-12-17 | Strategic Coordination & Performance Manager | Acción contra el Hambre España | Sudan | 5-9 years | https://reliefweb.int/node/4243212 |
+| 2027-01-07 | 2026-12-17 | Monitoring, Evidence, Accountability & Learning Manager Syria | Norwegian Refugee Council | Syrian Arab Republic | 5-9 years | https://reliefweb.int/node/4243173 |
+| 2027-01-07 | 2026-12-16 | Human Resources Manager (National Position) | Nonviolent Peaceforce | Ukraine | 5-9 years | https://reliefweb.int/node/4243061 |
+| 2027-01-07 | 2026-12-16 | Health and Nutrition Specialist | Acción contra el Hambre España | Sudan | 5-9 years | https://reliefweb.int/node/4242919 |
 | 2027-01-07 | 2026-12-08 | Loango Gorilla Programme Manager | Wildlife Conservation Society | Gabon | N/A | https://reliefweb.int/node/4241754 |
 | 2027-01-07 | 2026-12-07 | Procurement Specialist | Mines Advisory Group | Syrian Arab Republic | 5-9 years | https://reliefweb.int/node/4241630 |
+| 2027-01-08 | 2026-12-21 | Blended Finance Advisor, Kenya | DanChurchAid | Kenya | 5-9 years | https://reliefweb.int/node/4243804 |
+| 2027-01-08 | 2026-12-19 | Regional Economic Empowerment Advisor | Plan International Latin America and the Caribbean | Brazil, Colombia, Dominican Republic, Ecuador, El Salvador, Guatemala, Haiti, Honduras, Mexico, Paraguay, Peru | 3-4 years | https://reliefweb.int/node/4243634 |
+| 2027-01-08 | 2026-12-18 | Country Monitoring, Evaluation, Accountability and Learning (MEAL) Assistant | Geneva Call | Ukraine | 0-2 years | https://reliefweb.int/node/4243472 |
+| 2027-01-08 | 2026-12-18 | Regional Epidemiologist (f/m/x) – Abidjan – MSF Belgium | Médecins Sans Frontières | Côte d'Ivoire | 3-4 years | https://reliefweb.int/node/4243465 |
+| 2027-01-08 | 2026-12-17 | Senior Director of US Policy & Advocacy - Washington D.C. | Prosper Global | United States of America | 10+ years | https://reliefweb.int/node/4243356 |
+| 2027-01-08 | 2026-12-17 | Regional Climate Advisor | Plan International Latin America and the Caribbean | Brazil, Colombia, Dominican Republic, Ecuador, El Salvador, Guatemala, Honduras, Mexico, Paraguay, Peru | 3-4 years | https://reliefweb.int/node/4243315 |
+| 2027-01-08 | 2026-12-17 | Bid Development Lead | Plan International | Kenya | 5-9 years | https://reliefweb.int/node/4243185 |
+| 2027-01-08 | 2026-12-17 | Country Programme Coordinator (Health) - Somalia | Norwegian Red Cross | Somalia | 5-9 years | https://reliefweb.int/node/4243157 |
+| 2027-01-08 | 2026-12-16 | Senior Training Manager - HQ | International NGO Safety Organisation | Netherlands | 3-4 years | https://reliefweb.int/node/4243033 |
+| 2027-01-08 | 2026-12-16 | Gender Coordinator | Diakonie Katastrophenhilfe | Mozambique | 5-9 years | https://reliefweb.int/node/4242953 |
+| 2027-01-08 | 2026-12-15 | Programme Officer - Community Health | SEED Madagascar | Madagascar | 0-2 years | https://reliefweb.int/node/4242779 |
+| 2027-01-08 | 2026-12-15 | Programme Manager - Community Health | SEED Madagascar | Madagascar | 3-4 years | https://reliefweb.int/node/4242778 |
 | 2027-01-08 | 2026-12-09 | Consultancy for Midterm Review of WWF GEF Climate Resilience Project in Nepal | World Wide Fund For Nature | — | 10+ years | https://reliefweb.int/node/4242052 |
 | 2027-01-08 | 2026-12-09 | ER Doctor for international humanitarian missions | Médecins Sans Frontières | — | 3-4 years | https://reliefweb.int/node/4242038 |
 | 2027-01-08 | 2026-12-09 | Surgeon for International Humanitarian Missions | Médecins Sans Frontières | — | 3-4 years | https://reliefweb.int/node/4242037 |
@@ -419,8 +415,17 @@ Open postings only (date.closing >= 2026-12-15). Unique jobs: 776.
 | 2027-01-08 | 2026-11-23 | Senior Conservation Research Assistant (Madagascar) | SEED Madagascar | Madagascar | 0-2 years | https://reliefweb.int/node/4239587 |
 | 2027-01-08 | 2026-11-23 | Programme Officer - Community Health | SEED Madagascar | Madagascar | 0-2 years | https://reliefweb.int/node/4239585 |
 | 2027-01-08 | 2026-11-23 | Programme Manager - Community Health | SEED Madagascar | Madagascar | 3-4 years | https://reliefweb.int/node/4239582 |
+| 2027-01-08 | 2026-11-13 | Senior Finance & Accounting Officer - Tanzania (Tanzania Nationals Only) Re-Advertised | JSI | United Republic of Tanzania | 5-9 years | https://reliefweb.int/node/4238208 |
 | 2027-01-08 | 2026-10-13 | Nigeria Regional Warehouse Coordinator (Fixed-term) | One Acre Fund | Nigeria | 0-2 years | https://reliefweb.int/node/4233808 |
 | 2027-01-09 | 2026-12-10 | Country Director Ukraine | Terre des hommes | Ukraine | 5-9 years | https://reliefweb.int/node/4242153 |
+| 2027-01-10 | 2026-12-21 | Deputy Director of Operations for Programme and Development – (Geneva, Switzerland) – Re-advertisement | Geneva Call | Switzerland | 10+ years | https://reliefweb.int/node/4243830 |
+| 2027-01-10 | 2026-12-18 | Integrated Inception Assessment for Danida Programmes in Somalia and South Sudan | Save the Children Denmark | — | 5-9 years | https://reliefweb.int/node/4243459 |
+| 2027-01-10 | 2026-12-18 | Consultancy for Graphic Designing of Two Publications on Digital Inequality in Southeast Asia | Oxfam | — | 5-9 years | https://reliefweb.int/node/4243458 |
+| 2027-01-10 | 2026-12-18 | Consultancy for Copy Editing of Two Publications on Digital Inequality in Southeast Asia | Oxfam | — | 5-9 years | https://reliefweb.int/node/4243412 |
+| 2027-01-10 | 2026-12-17 | Demand planning and Stock Management Program Manager | Médecins Sans Frontières | — | 5-9 years | https://reliefweb.int/node/4243184 |
+| 2027-01-10 | 2026-12-16 | International Team Leader (Roster): Syria, Yemen and Lebanon | Near East Foundation | Jordan | 10+ years | https://reliefweb.int/node/4242955 |
+| 2027-01-10 | 2026-12-16 | Program Development and Quality Assurance Director | World Vision | Burundi | 10+ years | https://reliefweb.int/node/4242920 |
+| 2027-01-10 | 2026-12-15 | Institutional Partnerships Manager | Right To Play | United States of America | 5-9 years | https://reliefweb.int/node/4242822 |
 | 2027-01-10 | 2026-12-14 | Sexual Violence Program Activity Manager | Médecins Sans Frontières en Suisse | Chad, South Sudan, Ukraine | 3-4 years | https://reliefweb.int/node/4242644 |
 | 2027-01-10 | 2026-12-14 | Disaster Risk Management Delegate, Mali | Danish Red Cross | Mali | 5-9 years | https://reliefweb.int/node/4242571 |
 | 2027-01-10 | 2026-12-13 | Site Engineer Assistant | Islamic Relief | Syrian Arab Republic | 3-4 years | https://reliefweb.int/node/4242468 |
@@ -433,6 +438,8 @@ Open postings only (date.closing >= 2026-12-15). Unique jobs: 776.
 | 2027-01-10 | 2026-11-19 | Science Networks and Knowledge Management Adviser | Pacific Community | New Caledonia (France) | 5-9 years | https://reliefweb.int/node/4238993 |
 | 2027-01-10 | 2026-11-17 | Pacific Island Fisheries Professional (Coastal Fisheries Development and Livelihoods) | Pacific Community | New Caledonia (France) | 0-2 years | https://reliefweb.int/node/4238566 |
 | 2027-01-10 | 2026-11-16 | Earth Observation Science Specialist | Pacific Community | New Caledonia (France) | 10+ years | https://reliefweb.int/node/4238548 |
+| 2027-01-11 | 2026-12-21 | Human Resources Manager | Legal Action Worldwide | Switzerland | 5-9 years | https://reliefweb.int/node/4243754 |
+| 2027-01-11 | 2026-12-18 | Project Director | Save Ukraine | Ukraine | 5-9 years | https://reliefweb.int/node/4243390 |
 | 2027-01-11 | 2026-12-11 | Data Specialist, NVPPA | International Rescue Committee | United States of America | 3-4 years | https://reliefweb.int/node/4242438 |
 | 2027-01-11 | 2026-12-11 | Casework Program Manager | International Rescue Committee | United States of America | 3-4 years | https://reliefweb.int/node/4242367 |
 | 2027-01-11 | 2026-12-11 | Global Supply Chain Coordinator, CRRD Goods | International Rescue Committee | Kenya, Lebanon, Nigeria | 3-4 years | https://reliefweb.int/node/4242355 |
@@ -443,15 +450,39 @@ Open postings only (date.closing >= 2026-12-15). Unique jobs: 776.
 | 2027-01-11 | 2026-12-02 | Organisational Capacity Assessment & Strengthening (OCAS) Consultant | Urgent Action Fund-Africa | — | 5-9 years | https://reliefweb.int/node/4240882 |
 | 2027-01-12 | 2026-12-14 | TENDER REGULATIONS CALL FOR TENDERS | Croix-Rouge Française | — | N/A | https://reliefweb.int/node/4242625 |
 | 2027-01-12 | 2026-12-14 | Intensive Case Management Caseworker | International Rescue Committee | United States of America | 0-2 years | https://reliefweb.int/node/4242616 |
+| 2027-01-13 | 2026-12-20 | PROTECTION OFFICER (THEMATIC AREAS), P3 | UN Relief and Works Agency for Palestine Refugees in the Near East | Syrian Arab Republic | 5-9 years | https://reliefweb.int/node/4243252 |
+| 2027-01-13 | 2026-12-16 | ToR: MEAL Technical Advisor – Field Monitoring & Quality Assurance | Caritas Switzerland | Ukraine | 5-9 years | https://reliefweb.int/node/4243042 |
 | 2027-01-13 | 2026-10-28 | Nigeria Supply Chain Coordinator - Logistics & Delivery | One Acre Fund | Nigeria | 0-2 years | https://reliefweb.int/node/4235934 |
+| 2027-01-14 | 2026-12-16 | Nurse Anaesthetist - short mission | Doctors with Africa CUAMM | Pujehun, Sierra Leone | 3-4 years | https://reliefweb.int/node/4242989 |
+| 2027-01-14 | 2026-12-15 | Support Services Coordinator - Egypt | Terre des hommes | Egypt | 10+ years | https://reliefweb.int/node/4242849 |
+| 2027-01-14 | 2026-12-15 | Coordinateur(trice) des Services Support BURUNDI | Terre des hommes | Burundi | 5-9 years | https://reliefweb.int/node/4242787 |
+| 2027-01-14 | 2026-12-15 | Head of Project - Cotabato (Filipino Nationals Only) | Acción contra el Hambre España | Philippines | 3-4 years | https://reliefweb.int/node/4242757 |
+| 2027-01-14 | 2026-12-15 | Engineer - Cotabato (Filipino Nationals Only) | Acción contra el Hambre España | Philippines | 3-4 years | https://reliefweb.int/node/4242755 |
+| 2027-01-14 | 2026-12-15 | Consultant: MEAL Assistant - Siargao (Filipino Nationals Only) | Acción contra el Hambre España | Philippines | 0-2 years | https://reliefweb.int/node/4242754 |
 | 2027-01-14 | 2026-12-04 | ESC Volunteering- Bike Space and Logistics | Open Cultural Center | Greece | 0-2 years | https://reliefweb.int/node/4241354 |
 | 2027-01-14 | 2026-10-28 | Zambia Trial Supervisor (Fixed-Term) | One Acre Fund | Nigeria, Zambia | 0-2 years | https://reliefweb.int/node/4235938 |
 | 2027-01-14 | 2026-10-27 | Commercial Strategy Lead – High Value Crops | One Acre Fund | Kenya | 0-2 years | https://reliefweb.int/node/4235706 |
+| 2027-01-15 | 2026-12-20 | ICLA Digital Transformation Coordinator | Norwegian Refugee Council | — | 3-4 years | https://reliefweb.int/node/4243666 |
+| 2027-01-15 | 2026-12-18 | Global Talent Mobility Manager | Habitat for Humanity | United States of America | 5-9 years | https://reliefweb.int/node/4243626 |
+| 2027-01-15 | 2026-12-18 | Country Director - Ethiopia | Danish Refugee Council | Ethiopia | 5-9 years | https://reliefweb.int/node/4243514 |
+| 2027-01-15 | 2026-12-17 | Project Manager, Disaster Risk Reduction Specialist | Miyamoto International | Philippines | 10+ years | https://reliefweb.int/node/4243384 |
+| 2027-01-15 | 2026-12-17 | Baseline Study in BenaTsemay, Southern Ethiopia Region, Ethiopia | Sign of Hope | Ethiopia | 5-9 years | https://reliefweb.int/node/4243301 |
+| 2027-01-15 | 2026-12-16 | South Sudan Research and M&E Field Manager | STOOS CONSULTING | South Sudan | 3-4 years | https://reliefweb.int/node/4243111 |
+| 2027-01-15 | 2026-12-15 | Application Support Specialist, Digital Workplace Platforms | International Rescue Committee | Kenya | 0-2 years | https://reliefweb.int/node/4242866 |
+| 2027-01-15 | 2026-12-15 | AI Enablement Partner for the WAZZII Service Navigation Platform | Girl Effect | Kenya | 5-9 years | https://reliefweb.int/node/4242803 |
 | 2027-01-15 | 2026-12-14 | Deputy Director - Palestine | International NGO Safety Organisation | Jordan | 5-9 years | https://reliefweb.int/node/4242588 |
 | 2027-01-15 | 2026-12-10 | Physical Infrastructure Program Specialist | US Department of State | Colombia | 10+ years | https://reliefweb.int/node/4242264 |
 | 2027-01-15 | 2026-12-09 | Call for Expression of Interest – roster for auditing, monitoring & evaluation services of AICS humanitarian programme in the DRC | Italian Agency for Development Cooperation | Democratic Republic of the Congo, Kenya, Somalia, United Republic of Tanzania | N/A | https://reliefweb.int/node/4242036 |
-| 2027-01-15 | 2026-12-04 | Education Technical Assistance Lead, Syria Education Programme III | Concern Worldwide | Syrian Arab Republic | 5-9 years | https://reliefweb.int/node/4241402 |
 | 2027-01-15 | 2026-10-16 | Logistics coordinator (F/M) - Syria | Médecins du Monde | Syrian Arab Republic | 3-4 years | https://reliefweb.int/node/4234282 |
+| 2027-01-16 | 2026-12-17 | Country Finance Manager Lebanon | WeWorld | Lebanon | 5-9 years | https://reliefweb.int/node/4243245 |
+| 2027-01-16 | 2026-12-16 | Change & Adoption Manager – Microsoft 365 | International Rescue Committee | United States of America | 3-4 years | https://reliefweb.int/node/4243001 |
+| 2027-01-17 | 2026-12-18 | Director of Training - HQ | International NGO Safety Organisation | Netherlands | 10+ years | https://reliefweb.int/node/4243551 |
+| 2027-01-17 | 2026-12-17 | FINANCE OFFICER - ACCOUNTANT, ICTJ BRUSSELS | International Center for Transitional Justice | Belgium | 5-9 years | https://reliefweb.int/node/4243371 |
+| 2027-01-17 | 2026-12-17 | Evaluation of programme and local implementing partner organisation in Rwanda | Norwegian Nurses Organisation | — | 10+ years | https://reliefweb.int/node/4243289 |
+| 2027-01-17 | 2026-12-17 | Economy Recovery and Development (ERD) Coordinator | International Rescue Committee | Sudan | 5-9 years | https://reliefweb.int/node/4243235 |
+| 2027-01-17 | 2026-12-17 | Deputy Director of Operations | International Rescue Committee | Niger | 5-9 years | https://reliefweb.int/node/4243214 |
+| 2027-01-17 | 2026-12-17 | Armed Violence Reduction Specialist, Sudan (M/F/X) | Humanity & Inclusion | Sudan | 5-9 years | https://reliefweb.int/node/4243213 |
+| 2027-01-17 | 2026-12-16 | Senior Credit and Risk Manager | Near East Foundation | Jordan | 10+ years | https://reliefweb.int/node/4242956 |
 | 2027-01-17 | 2026-12-15 | Team Leader – Planning, Monitoring, Evaluation and Learning (PMEL) | Pacific Community | Fiji | 10+ years | https://reliefweb.int/node/4242726 |
 | 2027-01-17 | 2026-12-10 | Diversity, Equity and Inclusion Lead (f/m/x) – Brussels – MSF Belgium | Médecins Sans Frontières | Belgium | 5-9 years | https://reliefweb.int/node/4242242 |
 | 2027-01-17 | 2026-12-08 | Observer Programme Training Coordinator | Pacific Community | New Caledonia (France) | 5-9 years | https://reliefweb.int/node/4241684 |
@@ -460,9 +491,15 @@ Open postings only (date.closing >= 2026-12-15). Unique jobs: 776.
 | 2027-01-17 | 2026-11-04 | Myanmar - Deputy Country Director Operations & Partnership (M/F) - Yangon | Solidarités International | Myanmar | 3-4 years | https://reliefweb.int/node/4237009 |
 | 2027-01-17 | 2026-10-28 | Accounts Receivables Junior Accountant | One Acre Fund | Rwanda | 3-4 years | https://reliefweb.int/node/4236105 |
 | 2027-01-17 | 2026-01-29 | Cash and Market Systems Specialist Mozambique Pemba | Norwegian Refugee Council | Mozambique | 5-9 years | https://reliefweb.int/node/4196274 |
+| 2027-01-18 | 2026-12-18 | Consultancy Services to Raise Company Staff Awareness on the Inclusion of Persons with Disabilities in the Workplace | European Committee for Agricultural Training | Kenya | 5-9 years | https://reliefweb.int/node/4243331 |
+| 2027-01-18 | 2026-12-16 | Finance Manager (United States) | CIVICUS | — | 3-4 years | https://reliefweb.int/node/4242906 |
 | 2027-01-18 | 2026-11-30 | ITT FY27-0230 Background Screening and Digital Right to Work | Plan International | — | 3-4 years | https://reliefweb.int/node/4240575 |
+| 2027-01-20 | 2026-12-17 | National Evaluation Team for the Endline Evaluation of the Rural Women Cultivating Change (RWCC) Project | Seed Change | Ethiopia, Kenya, United Republic of Tanzania | N/A | https://reliefweb.int/node/4243350 |
 | 2027-01-20 | 2026-10-28 | Rwanda District Senior Supervisor (Fixed-Term) | One Acre Fund | Kenya, Rwanda | 0-2 years | https://reliefweb.int/node/4236107 |
+| 2027-01-21 | 2026-12-21 | Tax Site Specialist | International Rescue Committee | United States of America | 0-2 years | https://reliefweb.int/node/4243893 |
 | 2027-01-22 | 2026-12-12 | Malawi Case Investigation & Compliance Specialist (Fixed-Term) | One Acre Fund | Malawi | 3-4 years | https://reliefweb.int/node/4242447 |
+| 2027-01-24 | 2026-12-17 | Fisheries Scientist (Age-Based Fisheries Science) | Pacific Community | New Caledonia (France) | 5-9 years | https://reliefweb.int/node/4243152 |
+| 2027-01-24 | 2026-12-17 | Statistics Governance Adviser | Pacific Community | Tonga | 10+ years | https://reliefweb.int/node/4243149 |
 | 2027-01-24 | 2026-12-15 | ICS Administrator – Endpoint Management | CBM Global Disability Inclusion | Bangladesh, Indonesia, Lao People's Democratic Republic (the), Nepal, Philippines | 5-9 years | https://reliefweb.int/node/4242847 |
 | 2027-01-24 | 2026-12-11 | Pacific Island Fisheries Professional (ECo) | Pacific Community | New Caledonia (France) | 0-2 years | https://reliefweb.int/node/4242317 |
 | 2027-01-24 | 2026-12-08 | Team Leader - Information Knowledge and Awareness | Pacific Community | New Caledonia (France) | 10+ years | https://reliefweb.int/node/4241678 |
@@ -473,9 +510,11 @@ Open postings only (date.closing >= 2026-12-15). Unique jobs: 776.
 | 2027-01-28 | 2026-11-04 | Tupande Health, Safety, Security, and Transport (HSST) Coordinator | One Acre Fund | Kenya | 0-2 years | https://reliefweb.int/node/4236941 |
 | 2027-01-29 | 2026-12-14 | Senior Director, Finance, Grants, and Compliance | Partners in Health | Sierra Leone | 10+ years | https://reliefweb.int/node/4242659 |
 | 2027-01-29 | 2026-10-29 | Grants and compliance coordinator (F/M) - Yemen | Médecins du Monde | Yemen | 3-4 years | https://reliefweb.int/node/4236262 |
-| 2027-01-29 | 2026-10-29 | Deputy general coordinator in charge of programs (F/M) - Yemen | Médecins du Monde | Yemen | 3-4 years | https://reliefweb.int/node/4236257 |
 | 2027-01-30 | 2026-11-26 | Chief of Party - USDA Food for Peace Non-Emergency Program - El Salvador | Lutheran World Relief | El Salvador | 10+ years | https://reliefweb.int/node/4240029 |
 | 2027-01-30 | 2026-11-26 | Deputy Chief of Party - USDA Food for Peace Non-Emergency Program - El Salvador | Lutheran World Relief | El Salvador | 5-9 years | https://reliefweb.int/node/4240028 |
+| 2027-01-31 | 2026-12-18 | Compliance and Finance Advisor | People in Need | Ethiopia | 5-9 years | https://reliefweb.int/node/4243506 |
+| 2027-01-31 | 2026-12-17 | Head of AI and Technology for HQ, based in Geneva | IMPACT Initiatives | Switzerland | 10+ years | https://reliefweb.int/node/4243130 |
+| 2027-01-31 | 2026-12-16 | COATnet 2027 Action-oriented Research “Capitalising on Grassroots Knowledge and Data: Emerging Trends, Forms and Experiences of Human Trafficking ” | Caritas | — | 5-9 years | https://reliefweb.int/node/4243055 |
 | 2027-01-31 | 2026-12-11 | Regional Sustainable Commodities Coordinator | Wildlife Conservation Society | Rwanda | 5-9 years | https://reliefweb.int/node/4242387 |
 | 2027-01-31 | 2026-12-11 | Culture Planning, Monitoring, Evaluation and Learning (PMEL) Adviser | Pacific Community | Fiji | 5-9 years | https://reliefweb.int/node/4242325 |
 | 2027-01-31 | 2026-12-11 | PMEL Adviser - Gender Equality (Targeted and Mainstreaming) | Pacific Community | Fiji | 5-9 years | https://reliefweb.int/node/4242298 |
@@ -526,6 +565,8 @@ Open postings only (date.closing >= 2026-12-15). Unique jobs: 776.
 | 2027-01-31 | 2026-10-29 | Country Director – Yemen (based in Sanaa) | Première Urgence Internationale | Yemen | 3-4 years | https://reliefweb.int/node/4236267 |
 | 2027-01-31 | 2026-10-15 | Monitoring and Evaluation Advisor | All Hands and Hearts | occupied Palestinian territory | 5-9 years | https://reliefweb.int/node/4234091 |
 | 2027-01-31 | 2026-10-05 | Country Director Palestine - based in West Bank | Première Urgence Internationale | occupied Palestinian territory | 3-4 years | https://reliefweb.int/node/4232577 |
+| 2027-02-01 | 2026-12-17 | Consultancy: Governance and Distributed Network Advisory Services (For Companies) | Heifer International | — | N/A | https://reliefweb.int/node/4243381 |
+| 2027-02-01 | 2026-12-17 | Consultancy: Governance and Distributed Network Advisory Services (For Companies) | Heifer International | — | N/A | https://reliefweb.int/node/4243380 |
 | 2027-02-01 | 2026-11-06 | Uganda Field Operations Lead (Fixed-Term) | One Acre Fund | Uganda | 5-9 years | https://reliefweb.int/node/4237265 |
 | 2027-02-02 | 2026-11-17 | Zambia Actuarial & Risk Associate | One Acre Fund | Zambia | 5-9 years | https://reliefweb.int/node/4238595 |
 | 2027-02-02 | 2026-11-06 | Global Purchasing Data Coordinator | One Acre Fund | Kenya | 3-4 years | https://reliefweb.int/node/4237266 |
@@ -535,6 +576,7 @@ Open postings only (date.closing >= 2026-12-15). Unique jobs: 776.
 | 2027-02-04 | 2026-12-01 | Uganda Agroforestry Lead (Fixed-Term) | One Acre Fund | Uganda | 5-9 years | https://reliefweb.int/node/4240813 |
 | 2027-02-04 | 2026-11-06 | Malawi Credit & Repayment Data Snr Coordinator (Fixed-term) | One Acre Fund | Malawi | 3-4 years | https://reliefweb.int/node/4237250 |
 | 2027-02-05 | 2026-11-06 | General coordinator (head of mission) (F/M) - Pakistan | Médecins du Monde | Pakistan | 5-9 years | https://reliefweb.int/node/4237331 |
+| 2027-02-07 | 2026-12-21 | Ocean Flagship Coordinator | Pacific Community | New Caledonia (France) | 10+ years | https://reliefweb.int/node/4243901 |
 | 2027-02-09 | 2026-12-01 | Nigeria IT Operations and Tech Innovation Lead | One Acre Fund | Nigeria | 5-9 years | https://reliefweb.int/node/4240815 |
 | 2027-02-09 | 2026-12-01 | Zambia Transport Coordinator (Fixed-Term) | One Acre Fund | Zambia | 3-4 years | https://reliefweb.int/node/4240814 |
 | 2027-02-10 | 2026-12-01 | Ethiopia Senior Tree Expansion Field Manager (Fixed-Term) | One Acre Fund | Ethiopia | 3-4 years | https://reliefweb.int/node/4240822 |
@@ -550,6 +592,10 @@ Open postings only (date.closing >= 2026-12-15). Unique jobs: 776.
 | 2027-02-23 | 2026-11-25 | Tupande Zone Supervisor - Rift Region | One Acre Fund | Kenya | 3-4 years | https://reliefweb.int/node/4239913 |
 | 2027-02-23 | 2026-11-23 | Human Resources Coordinator (F/M) - Afghanistan | Médecins du Monde | Afghanistan | 3-4 years | https://reliefweb.int/node/4239507 |
 | 2027-02-24 | 2026-12-12 | Rwanda Agricultural Soil Junior Scientist (Fixed-Term) | One Acre Fund | Rwanda | 3-4 years | https://reliefweb.int/node/4242450 |
+| 2027-02-28 | 2026-12-21 | Children's Staff Attorney | International Rescue Committee | United States of America | 3-4 years | https://reliefweb.int/node/4242286 |
+| 2027-02-28 | 2026-12-17 | Program Manager, Education | International Rescue Committee | United States of America | 3-4 years | https://reliefweb.int/node/4243348 |
+| 2027-02-28 | 2026-12-16 | Director, Humanitarian Capital Mobilization | International Rescue Committee | United States of America | 10+ years | https://reliefweb.int/node/4242023 |
+| 2027-02-28 | 2026-12-16 | Crisis & Safety Coordinator | International Rescue Committee | United States of America | 3-4 years | https://reliefweb.int/node/4243120 |
 | 2027-02-28 | 2026-12-15 | Microsoft 365 Information Architect – SharePoint & Content Governance | International Rescue Committee | Kenya, United Kingdom of Great Britain and Northern Ireland | 5-9 years | https://reliefweb.int/node/4242707 |
 | 2027-02-28 | 2026-12-15 | Agronomist Consultant, High Value Crop (HVC) Production | One Acre Fund | Kenya | 3-4 years | https://reliefweb.int/node/4242798 |
 | 2027-02-28 | 2026-12-14 | Partnership Officer (National applicants only) | Agency for Technical Cooperation and Development | Ukraine | 0-2 years | https://reliefweb.int/node/4242664 |
@@ -585,6 +631,9 @@ Open postings only (date.closing >= 2026-12-15). Unique jobs: 776.
 | 2027-03-11 | 2026-12-11 | Business Analyst / User Requirements and Institutional Readiness Specialist | CORUS International | Kenya | 5-9 years | https://reliefweb.int/node/4242409 |
 | 2027-03-11 | 2026-12-11 | Team Leader / Digital Platform and Systems Architecture Lead | CORUS International | Kenya | 10+ years | https://reliefweb.int/node/4242405 |
 | 2027-03-13 | 2026-12-14 | Chargé de financements bailleurs (F/H) - République Centrafricaine | Médecins du Monde | Central African Republic | 3-4 years | https://reliefweb.int/node/4242635 |
+| 2027-03-15 | 2026-12-16 | Tupande Zone Supervisor - Kabenes Zone | One Acre Fund | Kenya | 3-4 years | https://reliefweb.int/node/4243043 |
+| 2027-03-15 | 2026-12-15 | Project Manager | CORUS International | Burundi | 5-9 years | https://reliefweb.int/node/4242862 |
+| 2027-03-15 | 2026-12-15 | Finance coordinator (F/M) - Nigeria | Médecins du Monde | Nigeria | 3-4 years | https://reliefweb.int/node/4242804 |
 | 2027-03-15 | 2026-11-07 | Marketing Coordinator | Intiwawa en acción | Peru | 0-2 years | https://reliefweb.int/node/4237373 |
 | 2027-04-30 | 2026-03-23 | Government Relations Advisor, Africa | Vital Strategies | Ethiopia, Ghana, Rwanda, United Republic of Tanzania | 5-9 years | https://reliefweb.int/node/4203722 |
 | 2027-05-30 | 2026-11-01 | Finance & HR Manager | MSF - Holland | — | 5-9 years | https://reliefweb.int/node/4236473 |
@@ -595,6 +644,7 @@ Open postings only (date.closing >= 2026-12-15). Unique jobs: 776.
 | 2027-11-02 | 2026-10-18 | Project Development Consultant (Fiji Nationals Only) | International Organization for Migration | Fiji | 3-4 years | https://reliefweb.int/node/4234537 |
 | 2027-11-07 | 2026-11-28 | Project Officer – Food Security and Livelihoods (FSL) | Somali Lifeline Organization | Kenya | 3-4 years | https://reliefweb.int/node/4240381 |
 | 2027-11-20 | 2026-11-12 | External Auditor for JRS Project | Jesuit Refugee Service | South Sudan | N/A | https://reliefweb.int/node/4238131 |
+| 2027-12-03 | 2026-12-21 | Water Sanitation and Hygiene (WASH) Technical Support Consultant | CTG (Committed To Good) | Ethiopia | 10+ years | https://reliefweb.int/node/4243794 |
 | 2027-12-06 | 2026-11-30 | Strengthening Inclusive Education Preparedness, Community Engagement, and Teacher Capacity for the Transition of SEND Learners to Designated Secondary | Adventist Development and Relief Agency International | Somalia | 5-9 years | https://reliefweb.int/node/4240503 |
 | 2027-12-08 | 2026-12-02 | Vice President, Research and Development | Nutrition International | Canada | 10+ years | https://reliefweb.int/node/4240938 |
 | 2027-12-17 | 2026-11-17 | Operation Specialist - West Sudan | Prosper Global | Sudan | 5-9 years | https://reliefweb.int/node/4238675 |
@@ -603,59 +653,16 @@ Open postings only (date.closing >= 2026-12-15). Unique jobs: 776.
 | 2028-12-31 | 2026-04-20 | Field M&E and Research Manager – Gaza | STOOS CONSULTING | occupied Palestinian territory | 3-4 years | https://reliefweb.int/node/4208231 |
 | 2029-05-10 | 2024-04-30 | National Consultant-Project Coordinator-UNFPA South Sudan | United Nations Population Fund | — | 5-9 years | https://reliefweb.int/node/4058799 |
 
-## Term set `displacement` — "displacement OR refugee OR asylum" — totalCount 175
+## Term set `displacement` — "displacement OR refugee OR asylum" — totalCount 197
 
 | Closing | Created | Title | Organisation | Location | Experience | URL |
 |---|---|---|---|---|---|---|
-| 2026-12-15 | 2026-12-10 | People and Culture Manager (P-4), FT, #139589, Bunia, DR of the Congo- WCAR | UN Children's Fund | Democratic Republic of the Congo | 5-9 years | https://reliefweb.int/node/4242103 |
-| 2026-12-15 | 2026-12-07 | Development Officer | International Detention Coalition | Germany, Netherlands, United Kingdom of Great Britain and Northern Ireland | 3-4 years | https://reliefweb.int/node/4241592 |
-| 2026-12-15 | 2026-12-04 | Project Assistant (G3) - 2 Positions | International Organization for Migration | Belgium | 0-2 years | https://reliefweb.int/node/4241434 |
-| 2026-12-15 | 2026-12-04 | Infrastructure Lead | UN High Commissioner for Refugees | — | 5-9 years | https://reliefweb.int/node/4241430 |
-| 2026-12-15 | 2026-12-02 | Cleaner | Danish Refugee Council | Libya | 0-2 years | https://reliefweb.int/node/4240978 |
-| 2026-12-15 | 2026-12-02 | Female Friendly Space Manager | Lifting Hands International | Greece | 0-2 years | https://reliefweb.int/node/4240898 |
-| 2026-12-15 | 2026-12-01 | Prosthetics and Orthotics Project Officer, Dadaab | Humanity & Inclusion | Kenya | 3-4 years | https://reliefweb.int/node/4240725 |
-| 2026-12-15 | 2026-11-26 | Country Director - Yemen | Humanity & Inclusion | Yemen | 10+ years | https://reliefweb.int/node/4240206 |
-| 2026-12-15 | 2026-11-25 | Program Coordinator | Islamic Relief | Syrian Arab Republic | 5-9 years | https://reliefweb.int/node/4239982 |
-| 2026-12-15 | 2026-10-15 | Case Coordination Caseworker | International Rescue Committee | United States of America | 0-2 years | https://reliefweb.int/node/4234305 |
-| 2026-12-16 | 2026-12-10 | Admin Assistant -Moyale | Peace Winds Japan | Kenya | 0-2 years | https://reliefweb.int/node/4242182 |
-| 2026-12-16 | 2026-12-10 | Field Assistant (2 Positions) | Peace Winds Japan | Kenya | 0-2 years | https://reliefweb.int/node/4242181 |
-| 2026-12-16 | 2026-12-01 | Program Coordinator - Yemen | INTERSOS | Yemen | 5-9 years | https://reliefweb.int/node/4240697 |
-| 2026-12-16 | 2026-11-18 | Child Friendly Space Manager | Lifting Hands International | Greece | 0-2 years | https://reliefweb.int/node/4238865 |
-| 2026-12-16 | 2026-10-16 | Caseworker | International Rescue Committee | United States of America | 0-2 years | https://reliefweb.int/node/4234380 |
-| 2026-12-17 | 2026-12-10 | Protection & Gender Based Violence Officer - Nakivale Refugee Settlement (Uganda) | HEKS/EPER | Uganda | 3-4 years | https://reliefweb.int/node/4242230 |
-| 2026-12-17 | 2026-12-10 | Multi- purpose Cash Assistance (MPCA) Officer - Nakivale Refugee Settlement (Uganda) | HEKS/EPER | Uganda | 3-4 years | https://reliefweb.int/node/4242224 |
-| 2026-12-17 | 2026-12-04 | 24066 Mental Health and Psychosocial Support (MHPSS) Officer (P) | International Organization for Migration | Gambia | 0-2 years | https://reliefweb.int/node/4241425 |
-| 2026-12-17 | 2026-12-04 | 24067 Reintegration Officer (P) | International Organization for Migration | Gambia | 0-2 years | https://reliefweb.int/node/4241421 |
-| 2026-12-17 | 2026-11-27 | (2) Responsable de Programmes Desk - Siège Dakar - H/F / (2) Programs Manager, Desk - Dakar Headquarters - M/F | ALIMA | — | 3-4 years | https://reliefweb.int/node/4240302 |
-| 2026-12-17 | 2026-11-27 | Country Protection Manager | Danish Refugee Council | Sudan | 5-9 years | https://reliefweb.int/node/4240295 |
-| 2026-12-17 | 2026-11-18 | WATER AND SANITATION MANAGER - CONSTRUCTION (M/F/D) | Médecins Sans Frontières | Haiti | 0-2 years | https://reliefweb.int/node/4238906 |
-| 2026-12-17 | 2026-10-26 | NIGERIA - GRANTS & PARTNERSHIP HEAD OF DEPARTMENT (M/F) - ABUDJA | Solidarités International | Nigeria | 3-4 years | https://reliefweb.int/node/4235522 |
-| 2026-12-17 | 2026-10-19 | MOZAMBIQUE - DEPUTY COUNTRY DIRECTOR FOR PROGRAMS (M/F) - CABO DELGADO | Solidarités International | Mozambique | 3-4 years | https://reliefweb.int/node/4234654 |
-| 2026-12-17 | 2026-07-21 | Safety Manager (Deputy Head of Safety) (re-advertisement) | Danish Refugee Council | Ukraine | 5-9 years | https://reliefweb.int/node/4222327 |
-| 2026-12-18 | 2026-12-07 | Psychosocial Counsellor Intern | Center for Victims of Torture | Kenya | 0-2 years | https://reliefweb.int/node/4241548 |
-| 2026-12-18 | 2026-12-05 | Coordinateur(trice) ECRC (Exclusivement réservé aux nationaux) | Danish Refugee Council | Cameroon | 5-9 years | https://reliefweb.int/node/4241488 |
-| 2026-12-18 | 2026-12-01 | Programs Director | World Relief | Burundi | 5-9 years | https://reliefweb.int/node/4240629 |
-| 2026-12-18 | 2026-12-01 | SEP Commodity & Distributions Manager | World Relief | Chad, Sudan | 10+ years | https://reliefweb.int/node/4240620 |
-| 2026-12-18 | 2026-05-12 | Internship at USCRI México | Habesha Project | Mexico | 0-2 years | https://reliefweb.int/node/4211513 |
-| 2026-12-19 | 2026-12-07 | WASH Sector Sub-National Co-Coordinator Syria Aleppo | Norwegian Refugee Council | Syrian Arab Republic | 5-9 years | https://reliefweb.int/node/4241559 |
-| 2026-12-19 | 2026-12-07 | Sub-National Shelter (NFI Sector ) Co-Coordinator Syria Homs | Norwegian Refugee Council | Syrian Arab Republic | 5-9 years | https://reliefweb.int/node/4241555 |
-| 2026-12-19 | 2026-12-02 | Director of Team Coordination | Lifting Hands International | Greece | 0-2 years | https://reliefweb.int/node/4240893 |
-| 2026-12-19 | 2026-11-20 | Head of Support Services Mozambique | WeWorld | Mozambique | 5-9 years | https://reliefweb.int/node/4239301 |
-| 2026-12-19 | 2026-10-12 | Field Volunteer – Women's Empowerment & Self-Defense in Athens | EmpowerVan | Greece | 0-2 years | https://reliefweb.int/node/4233604 |
-| 2026-12-20 | 2026-12-11 | Solutions Associate (Inclusion and Self-reliance) | UN High Commissioner for Refugees | Zimbabwe | 3-4 years | https://reliefweb.int/node/4242357 |
-| 2026-12-20 | 2026-12-10 | Oficial de Cadena de Suministros - Caracas . | Danish Refugee Council | Venezuela (Bolivarian Republic of) | 0-2 years | https://reliefweb.int/node/4242250 |
-| 2026-12-20 | 2026-12-10 | Shelter and Social Infrastructure Consultant (Field Engineering) | International Organization for Migration | Philippines | 3-4 years | https://reliefweb.int/node/4242063 |
-| 2026-12-20 | 2026-12-01 | Humanitarian Access and Safety Manager Syria | Norwegian Refugee Council | Syrian Arab Republic | 5-9 years | https://reliefweb.int/node/4240634 |
-| 2026-12-20 | 2026-11-27 | P&O Partner Team Lead | Norwegian Refugee Council | Norway | 10+ years | https://reliefweb.int/node/4240335 |
-| 2026-12-21 | 2026-12-07 | REDSS - Editorial Development, Design and Publication | Danish Refugee Council | Kenya | 5-9 years | https://reliefweb.int/node/4241646 |
-| 2026-12-21 | 2026-12-07 | Disaster Preparedness Policy, Governance & Coordination Expert MoEDM Damascus, Syria | Norwegian Capacity | Syrian Arab Republic | 5-9 years | https://reliefweb.int/node/4241629 |
-| 2026-12-21 | 2026-12-07 | Consultancy - A cross-country assessment of the implementation of health and vulnerability screening | Médecins du Monde - Belgique | — | 5-9 years | https://reliefweb.int/node/4241615 |
-| 2026-12-21 | 2026-12-07 | Technical Coordinator | MENTOR Initiative | South Sudan | 5-9 years | https://reliefweb.int/node/4241595 |
 | 2026-12-22 | 2026-12-08 | Coordinator, Supply Chain Strategic Partnerships | International Federation of Red Cross and Red Crescent Societies | Switzerland | 5-9 years | https://reliefweb.int/node/4241735 |
 | 2026-12-23 | 2026-12-03 | Climbing Beyond Barriers Internship - Yoga and Sport with Refugees | Yoga and Sports with Refugees | Greece | 0-2 years | https://reliefweb.int/node/4241109 |
 | 2026-12-23 | 2026-12-01 | Education Project Manager (Open for nationals only) | Norwegian Refugee Council | Somalia | 5-9 years | https://reliefweb.int/node/4240691 |
 | 2026-12-23 | 2026-11-23 | Senior Analyst for Somalia | Agency for Technical Cooperation and Development | Somalia | 3-4 years | https://reliefweb.int/node/4239532 |
 | 2026-12-23 | 2026-11-19 | Global Protection Coordinator | Danish Refugee Council | — | 5-9 years | https://reliefweb.int/node/4239127 |
+| 2026-12-24 | 2026-12-18 | Logistics and Security Coordinator | MENTOR Initiative | South Sudan | 5-9 years | https://reliefweb.int/node/4243500 |
 | 2026-12-24 | 2026-12-15 | Associate Programme Officer – Irregular Migration and Regional Priorities | International Organization for Migration | Thailand | 0-2 years | https://reliefweb.int/node/4242736 |
 | 2026-12-24 | 2026-12-02 | Area Manager South Sudan-Open for all nationalities | Norwegian Refugee Council | South Sudan | 5-9 years | https://reliefweb.int/node/4240949 |
 | 2026-12-25 | 2026-12-04 | Nursing Activity Manager - YOBE - M/F | ALIMA | Nigeria | 5-9 years | https://reliefweb.int/node/4241375 |
@@ -663,10 +670,24 @@ Open postings only (date.closing >= 2026-12-15). Unique jobs: 776.
 | 2026-12-25 | 2026-11-25 | Venezuela : Country Finance Manager – Caracas | Agency for Technical Cooperation and Development | Venezuela (Bolivarian Republic of) | 3-4 years | https://reliefweb.int/node/4239940 |
 | 2026-12-25 | 2026-11-07 | Haiti-Based Sectoral and Technical Experts and Trainers | STOOS CONSULTING | Haiti | 5-9 years | https://reliefweb.int/node/4237381 |
 | 2026-12-25 | 2026-11-07 | Myanmar-Based Sectoral and Technical Experts and Trainers | STOOS CONSULTING | Myanmar | 5-9 years | https://reliefweb.int/node/4237379 |
+| 2026-12-25 | 2026-11-06 | Monitoring Officer - Roster | Seefar | — | 3-4 years | https://reliefweb.int/node/4237218 |
+| 2026-12-25 | 2026-11-06 | Counsellor - Roster | Seefar | — | 3-4 years | https://reliefweb.int/node/4237217 |
+| 2026-12-25 | 2026-11-06 | Social Media Officer – Roster | Seefar | — | 3-4 years | https://reliefweb.int/node/4237216 |
+| 2026-12-26 | 2026-12-21 | Protection Manager (Women’s Protection and Empowerment) | International Rescue Committee | Syrian Arab Republic | 5-9 years | https://reliefweb.int/node/4243769 |
+| 2026-12-27 | 2026-12-21 | Project Manager – Health and Integrated Protection (Internal Only) | International Rescue Committee | Syrian Arab Republic | 5-9 years | https://reliefweb.int/node/4243791 |
 | 2026-12-27 | 2026-12-04 | Grants Manager Ethiopia Addis Ababa | Norwegian Refugee Council | Ethiopia | 5-9 years | https://reliefweb.int/node/4241407 |
 | 2026-12-28 | 2026-12-11 | Consultancy services for Assessment of Psychosocial Support Pathways during and after Rehabilitation for Survivors of EO and EWIPA and Their Families | Danish Refugee Council | — | 5-9 years | https://reliefweb.int/node/4242381 |
 | 2026-12-28 | 2026-09-08 | Lebanon National Reference Group (NRG) Coordinator | Trócaire | Lebanon | 5-9 years | https://reliefweb.int/node/4228910 |
+| 2026-12-29 | 2026-12-16 | Finance Manager (Budgeting and Reporting) Sudan - Internal Only | Norwegian Refugee Council | Sudan | 5-9 years | https://reliefweb.int/node/4243103 |
+| 2026-12-29 | 2026-12-15 | Regional Head of Operational Support, East & Southern Africa | Norwegian Refugee Council | Kenya | 10+ years | https://reliefweb.int/node/4242865 |
 | 2026-12-29 | 2026-12-15 | RFP-SDN-KRT-26-043-Consultancy for Protection Advocacy | Danish Refugee Council | — | 3-4 years | https://reliefweb.int/node/4242828 |
+| 2026-12-31 | 2026-12-18 | Senior Project Officer (Onsite - Arua, Uganda) | Strategic Initiative for Women in the Horn of Africa | Uganda | 5-9 years | https://reliefweb.int/node/4243468 |
+| 2026-12-31 | 2026-12-17 | Associate Research Manager for Syria, based in Damascus | IMPACT Initiatives | Syrian Arab Republic | 5-9 years | https://reliefweb.int/node/4243304 |
+| 2026-12-31 | 2026-12-17 | Economic Recovery Sepcialist - Cooperative Business Development | Danish Refugee Council | Jordan | 5-9 years | https://reliefweb.int/node/4243268 |
+| 2026-12-31 | 2026-12-16 | Head of Programme Support Unit South Sudan Juba | Norwegian Refugee Council | South Sudan | 5-9 years | https://reliefweb.int/node/4243102 |
+| 2026-12-31 | 2026-12-16 | Partnerships Advisor South Sudan Juba | Norwegian Refugee Council | South Sudan | 5-9 years | https://reliefweb.int/node/4243100 |
+| 2026-12-31 | 2026-12-15 | MHPSS Officer - Ankara | International Network For Aid Relief and Assistance | Türkiye | 3-4 years | https://reliefweb.int/node/4242810 |
+| 2026-12-31 | 2026-12-15 | Midline Evaluation Misereor Youth Development and Livelihoods Kismayu | American Friends Service Committee | Kenya, Somalia | 5-9 years | https://reliefweb.int/node/4242795 |
 | 2026-12-31 | 2026-12-13 | Research Internship for graduate/currently enrolled on a master's or PhD program Students; Syria: Humanitarian Affairs / Development / Business | TRUST Consultancy & Development | — | 0-2 years | https://reliefweb.int/node/4242464 |
 | 2026-12-31 | 2026-12-12 | WASH Coordinator | Acción contra el Hambre España | Sudan | 5-9 years | https://reliefweb.int/node/4242445 |
 | 2026-12-31 | 2026-12-08 | Area Manager – Gaza | Relief International | occupied Palestinian territory | 5-9 years | https://reliefweb.int/node/4241743 |
@@ -700,36 +721,79 @@ Open postings only (date.closing >= 2026-12-15). Unique jobs: 776.
 | 2026-12-31 | 2026-10-02 | Training Officer, Cultural Orientation | International Rescue Committee | United States of America | 5-9 years | https://reliefweb.int/node/4232444 |
 | 2026-12-31 | 2026-10-01 | Digital Community Liaison (Dari and Pashto) | International Rescue Committee | United States of America | 0-2 years | https://reliefweb.int/node/4232241 |
 | 2026-12-31 | 2025-10-22 | Community Center and Free Shop General Volunteer | Glocal Roots | Kos, Greece | 0-2 years | https://reliefweb.int/node/4182211 |
+| 2027-01-01 | 2026-12-20 | Country Director, DR Congo | Norwegian Refugee Council | Democratic Republic of the Congo | 5-9 years | https://reliefweb.int/node/4243671 |
+| 2027-01-01 | 2026-12-18 | Shelter & Settlements and Infrastructure Advisor | Danish Refugee Council | — | 5-9 years | https://reliefweb.int/node/4243543 |
 | 2027-01-01 | 2026-12-11 | Supply Chain Officer | Danish Refugee Council | Tunisia | 3-4 years | https://reliefweb.int/node/4242370 |
 | 2027-01-01 | 2026-12-11 | HR Officer | Danish Refugee Council | Tunisia | 3-4 years | https://reliefweb.int/node/4242369 |
 | 2027-01-01 | 2026-12-07 | General Volunteers | Samos Volunteers | Greece | 0-2 years | https://reliefweb.int/node/4241637 |
 | 2027-01-01 | 2026-12-03 | Data Coordinator | International Rescue Committee | United States of America | 0-2 years | https://reliefweb.int/node/4241246 |
+| 2027-01-02 | 2026-12-16 | Civil Society Capacity, Advocacy, and Peacebuilding Advisor | Deutsche Gesellschaft für Internationale Zusammenarbeit (GIZ) GmbH | Syrian Arab Republic | 5-9 years | https://reliefweb.int/node/4242992 |
+| 2027-01-03 | 2026-12-22 | 24547 Senior Programme Coordinator (Transition and Recovery) (P) | International Organization for Migration | Somalia | 5-9 years | https://reliefweb.int/node/4243913 |
+| 2027-01-03 | 2026-12-18 | Advocacy and Communications Manager | Danish Refugee Council | Sudan | 5-9 years | https://reliefweb.int/node/4243538 |
+| 2027-01-03 | 2026-12-17 | MA Adviser to the Protection Cluster and HMA Chief of Party (M/F/X), Jordan | Humanity & Inclusion | Jordan | 5-9 years | https://reliefweb.int/node/4243231 |
 | 2027-01-03 | 2026-12-14 | Head of Programme - Chad | Danish Refugee Council | Chad | 5-9 years | https://reliefweb.int/node/4242680 |
-| 2027-01-03 | 2026-12-14 | Research on the Intersection of Climate Change, Conflict and Hunger in Africa through a Gender Lens | Oxfam | — | 3-4 years | https://reliefweb.int/node/4242606 |
 | 2027-01-03 | 2026-12-03 | Nature-Based Solutions (NbS) Consortia Coordinator | Danish Refugee Council | — | 5-9 years | https://reliefweb.int/node/4241192 |
+| 2027-01-04 | 2026-12-21 | MEAL Assistant (Monitoring, Evaluation, Accountability, and Learning) | Save the Children | Thailand | 0-2 years | https://reliefweb.int/node/4243821 |
+| 2027-01-04 | 2026-12-21 | Project Manager, UNHCR - Livelihood (Alexandria) | Plan International | Egypt | 3-4 years | https://reliefweb.int/node/4243741 |
+| 2027-01-04 | 2026-12-21 | UNHCR Child Protection Project Manager (Cairo) | Plan International | Egypt | 3-4 years | https://reliefweb.int/node/4243740 |
 | 2027-01-04 | 2026-12-08 | Program Director | Nonviolent Peaceforce | United States of America | 5-9 years | https://reliefweb.int/node/4241734 |
+| 2027-01-05 | 2026-12-21 | PROJECT COORDINATOR (FEM FOCUS) - Nationals Only | Oxfam GB | Syrian Arab Republic | 5-9 years | https://reliefweb.int/node/4243812 |
+| 2027-01-05 | 2026-12-18 | Associate Director, International Philanthropy | International Rescue Committee | Sweden | 3-4 years | https://reliefweb.int/node/4243625 |
+| 2027-01-05 | 2026-12-18 | Regional Technical Specialist Economic Inclusion - CESAN Division | Humanity & Inclusion | — | 5-9 years | https://reliefweb.int/node/4243416 |
+| 2027-01-05 | 2026-12-18 | Regional Technical Specialist Disability Inclusion - CESAN Division | Humanity & Inclusion | — | 5-9 years | https://reliefweb.int/node/4243415 |
+| 2027-01-05 | 2026-12-18 | Senior Regional Supply Officer - CESAN Division | Humanity & Inclusion | — | 5-9 years | https://reliefweb.int/node/4243414 |
+| 2027-01-05 | 2026-12-18 | Regional Senior Finance Officer - CESAN Division | Humanity & Inclusion | — | 5-9 years | https://reliefweb.int/node/4243413 |
+| 2027-01-05 | 2026-12-18 | Regional Compliance and Audit Officer - CESAN Division | Humanity & Inclusion | — | 5-9 years | https://reliefweb.int/node/4243411 |
+| 2027-01-05 | 2026-12-16 | Support Services Specialist | Danish Refugee Council | Thailand | 5-9 years | https://reliefweb.int/node/4242917 |
 | 2027-01-05 | 2026-12-15 | Housing, Land and Property Technical Working Group Coordinator Syria Damascus | Norwegian Refugee Council | Syrian Arab Republic | 3-4 years | https://reliefweb.int/node/4242763 |
 | 2027-01-05 | 2026-12-11 | Community Engagement Manager | Lifting Hands International | Greece | 0-2 years | https://reliefweb.int/node/4242359 |
+| 2027-01-05 | 2026-12-02 | Female Friendly Space Manager | Lifting Hands International | Greece | 0-2 years | https://reliefweb.int/node/4240898 |
+| 2027-01-05 | 2026-12-02 | Director of Team Coordination | Lifting Hands International | Greece | 0-2 years | https://reliefweb.int/node/4240893 |
+| 2027-01-06 | 2026-12-18 | MEL Consultant - Impact reporting | ACAPS | — | 10+ years | https://reliefweb.int/node/4243467 |
+| 2027-01-06 | 2026-12-17 | Education Specialist Colombia | Norwegian Refugee Council | Colombia | 5-9 years | https://reliefweb.int/node/4243357 |
+| 2027-01-06 | 2026-12-17 | Grants and Partnerships Manager Colombia | Norwegian Refugee Council | Colombia | 5-9 years | https://reliefweb.int/node/4243335 |
+| 2027-01-06 | 2026-12-17 | Caseworker (Greek speaker) | Europe Cares | Greece | 0-2 years | https://reliefweb.int/node/4243265 |
+| 2027-01-06 | 2026-12-17 | Consortium Research Consultant | Trócaire | Lebanon | 5-9 years | https://reliefweb.int/node/4243209 |
+| 2027-01-06 | 2026-12-16 | Coordinateur/rice des Finances - Cameroun | INTERSOS | Cameroon | 3-4 years | https://reliefweb.int/node/4243012 |
 | 2027-01-06 | 2026-12-15 | ICLA Project Manager North West Syria | Norwegian Refugee Council | Syrian Arab Republic | 3-4 years | https://reliefweb.int/node/4242829 |
+| 2027-01-07 | 2026-12-18 | Protection from Violence (Community self protection) Adviser Sudan | Norwegian Refugee Council | Sudan | 5-9 years | https://reliefweb.int/node/4243558 |
+| 2027-01-07 | 2026-12-18 | Legal Advisor | Legal Action Worldwide | Bangladesh | 5-9 years | https://reliefweb.int/node/4243517 |
+| 2027-01-07 | 2026-12-18 | Finance and Administrative Officer | Legal Action Worldwide | Bangladesh | 3-4 years | https://reliefweb.int/node/4243505 |
+| 2027-01-07 | 2026-12-18 | Safety and Access Coordinator | Legal Action Worldwide | Bangladesh | 3-4 years | https://reliefweb.int/node/4243499 |
+| 2027-01-07 | 2026-12-18 | Legal and Casework Coordinator | Legal Action Worldwide | Bangladesh | 3-4 years | https://reliefweb.int/node/4243497 |
+| 2027-01-07 | 2026-12-18 | Programme Coordinator | Legal Action Worldwide | Bangladesh | 3-4 years | https://reliefweb.int/node/4243493 |
+| 2027-01-07 | 2026-12-17 | Monitoring, Evidence, Accountability & Learning Manager Syria | Norwegian Refugee Council | Syrian Arab Republic | 5-9 years | https://reliefweb.int/node/4243173 |
+| 2027-01-07 | 2026-12-16 | NGO Forum Partnerships & Localization Adviser Syria | Norwegian Refugee Council | Syrian Arab Republic | 5-9 years | https://reliefweb.int/node/4242957 |
 | 2027-01-07 | 2026-12-15 | Disaster Preparedness Specialist Syria | Norwegian Refugee Council | Syrian Arab Republic | 5-9 years | https://reliefweb.int/node/4242760 |
+| 2027-01-08 | 2026-12-21 | HR & Administration Manager Cameroon&CAR | Norwegian Refugee Council | Cameroon | 5-9 years | https://reliefweb.int/node/4243866 |
 | 2027-01-08 | 2026-12-09 | Protection Specialist - Lebanon | Terre des hommes | Lebanon | 5-9 years | https://reliefweb.int/node/4241971 |
 | 2027-01-08 | 2026-12-09 | Business Development Manager | Consilient | — | 3-4 years | https://reliefweb.int/node/4241849 |
 | 2027-01-08 | 2026-12-08 | Project Endline Evaluation | Adventist Development and Relief Agency International | Sudan | 5-9 years | https://reliefweb.int/node/4241817 |
 | 2027-01-09 | 2026-12-10 | Promoting work-based learning programmes for the host communities | International Labour Organization | Iraq | 3-4 years | https://reliefweb.int/node/4242259 |
+| 2027-01-10 | 2026-12-21 | Global Finance Localisation and Partnership Advisor | Danish Refugee Council | — | 5-9 years | https://reliefweb.int/node/4243837 |
+| 2027-01-10 | 2026-12-18 | Global Facility Locally Led Response Manager | Diakonie Katastrophenhilfe | Senegal | 5-9 years | https://reliefweb.int/node/4243510 |
 | 2027-01-10 | 2026-12-14 | Disaster Risk Management Delegate, Mali | Danish Red Cross | Mali | 5-9 years | https://reliefweb.int/node/4242571 |
 | 2027-01-10 | 2026-12-11 | Director of Fundraising and Communications | Amna | — | 10+ years | https://reliefweb.int/node/4242399 |
 | 2027-01-11 | 2026-12-11 | Data Specialist, NVPPA | International Rescue Committee | United States of America | 3-4 years | https://reliefweb.int/node/4242438 |
 | 2027-01-11 | 2026-12-11 | Casework Program Manager | International Rescue Committee | United States of America | 3-4 years | https://reliefweb.int/node/4242367 |
 | 2027-01-12 | 2026-12-14 | Intensive Case Management Caseworker | International Rescue Committee | United States of America | 0-2 years | https://reliefweb.int/node/4242616 |
 | 2027-01-12 | 2026-11-04 | SOUTH SUDAN - DEPUTY HEAD OF FINANCE - JUBA | Solidarités International | South Sudan | 0-2 years | https://reliefweb.int/node/4236955 |
+| 2027-01-13 | 2026-12-20 | PROTECTION OFFICER (THEMATIC AREAS), P3 | UN Relief and Works Agency for Palestine Refugees in the Near East | Syrian Arab Republic | 5-9 years | https://reliefweb.int/node/4243252 |
 | 2027-01-14 | 2026-12-04 | ESC Volunteering- Bike Space and Logistics | Open Cultural Center | Greece | 0-2 years | https://reliefweb.int/node/4241354 |
 | 2027-01-14 | 2023-04-26 | Volunteer legal caseworker | I Have Rights | Vathy, Samos, Greece | 0-2 years | https://reliefweb.int/node/3955831 |
+| 2027-01-15 | 2026-12-20 | ICLA Digital Transformation Coordinator | Norwegian Refugee Council | — | 3-4 years | https://reliefweb.int/node/4243666 |
+| 2027-01-15 | 2026-12-18 | Country Director - Ethiopia | Danish Refugee Council | Ethiopia | 5-9 years | https://reliefweb.int/node/4243514 |
+| 2027-01-15 | 2026-12-16 | South Sudan Research and M&E Field Manager | STOOS CONSULTING | South Sudan | 3-4 years | https://reliefweb.int/node/4243111 |
+| 2027-01-15 | 2026-12-15 | Regional Safeguarding Advisor, United States | International Rescue Committee | — | 5-9 years | https://reliefweb.int/node/4242868 |
 | 2027-01-15 | 2026-11-13 | SOUTH SUDAN - COUNTRY DIRECTOR (M/F) - JUBA | Solidarités International | South Sudan | 5-9 years | https://reliefweb.int/node/4238214 |
+| 2027-01-16 | 2026-12-17 | Country Finance Manager Lebanon | WeWorld | Lebanon | 5-9 years | https://reliefweb.int/node/4243245 |
 | 2027-01-17 | 2026-01-29 | Cash and Market Systems Specialist Mozambique Pemba | Norwegian Refugee Council | Mozambique | 5-9 years | https://reliefweb.int/node/4196274 |
+| 2027-01-21 | 2026-09-07 | Syria : Economic Opportunities Technical Coordinator – Damascus | Agency for Technical Cooperation and Development | Syrian Arab Republic | 5-9 years | https://reliefweb.int/node/4228694 |
 | 2027-01-26 | 2026-10-26 | Medical coordinator (F/M) - Sudan | Médecins du Monde | Sudan | 3-4 years | https://reliefweb.int/node/4235576 |
 | 2027-01-28 | 2026-12-01 | Non-Formal Education Activities Greece- Team 1 (VOICES) | Open Cultural Center | Greece | 0-2 years | https://reliefweb.int/node/4240774 |
 | 2027-01-28 | 2026-11-18 | Non-Formal Education Activities Greece- Team 2 (MOSAIC) | Open Cultural Center | Greece | 0-2 years | https://reliefweb.int/node/4238933 |
 | 2027-01-28 | 2026-11-04 | SOUTH SUDAN - GRANTS & PARTNERSHIPS HEAD OF DEPARTMENT (M/F) - JUBA | Solidarités International | South Sudan | 3-4 years | https://reliefweb.int/node/4236977 |
+| 2027-01-31 | 2026-12-21 | Programme Coordinator - Chișinău, MOLDOVA (H/F/X) | Croix-Rouge Française | Moldova | 5-9 years | https://reliefweb.int/node/4243831 |
 | 2027-01-31 | 2026-12-04 | Clinical Therapist | International Rescue Committee | United States of America | 3-4 years | https://reliefweb.int/node/4239613 |
 | 2027-01-31 | 2026-12-04 | Senior Data & Quality Assurance Specialist | International Rescue Committee | United States of America | 3-4 years | https://reliefweb.int/node/4239610 |
 | 2027-01-31 | 2026-12-04 | Mental Health Rehabilitation Specialist (MHRS) | International Rescue Committee | United States of America | 3-4 years | https://reliefweb.int/node/4239598 |
@@ -758,7 +822,11 @@ Open postings only (date.closing >= 2026-12-15). Unique jobs: 776.
 | 2027-01-31 | 2026-11-02 | Youth Services Specialist | International Rescue Committee | United States of America | 0-2 years | https://reliefweb.int/node/4236637 |
 | 2027-01-31 | 2026-10-05 | Country Director Palestine - based in West Bank | Première Urgence Internationale | occupied Palestinian territory | 3-4 years | https://reliefweb.int/node/4232577 |
 | 2027-02-11 | 2026-12-02 | SOUTH SUDAN - FIELD COORDINATIOR (M/F) - ULANG | Solidarités International | South Sudan | 3-4 years | https://reliefweb.int/node/4240917 |
+| 2027-02-11 | 2026-10-28 | Mozambique - Head of Finance and Administrative department (M/F) - PEMBA | Solidarités International | Mozambique | 3-4 years | https://reliefweb.int/node/4236056 |
 | 2027-02-15 | 2026-11-04 | SOUTH SUDAN -HUMAN RESSOURCES HEAD OF DEPARTMENT - JUBA | Solidarités International | South Sudan | 3-4 years | https://reliefweb.int/node/4236936 |
+| 2027-02-28 | 2026-12-21 | Children's Staff Attorney | International Rescue Committee | United States of America | 3-4 years | https://reliefweb.int/node/4242286 |
+| 2027-02-28 | 2026-12-17 | Program Manager, Education | International Rescue Committee | United States of America | 3-4 years | https://reliefweb.int/node/4243348 |
+| 2027-02-28 | 2026-12-16 | Crisis & Safety Coordinator | International Rescue Committee | United States of America | 3-4 years | https://reliefweb.int/node/4243120 |
 | 2027-02-28 | 2026-12-14 | Grants Coordinator | International Rescue Committee | South Sudan | 5-9 years | https://reliefweb.int/node/4242714 |
 | 2027-02-28 | 2026-12-14 | Nurse / Paramedic (volunteer) | Med'EqualiTeam | Thessaloniki, Greece | 0-2 years | https://reliefweb.int/node/4242631 |
 | 2027-02-28 | 2026-12-14 | Medical Doctor (volunteer) | Med'EqualiTeam | Thessaloniki, Greece | 0-2 years | https://reliefweb.int/node/4242630 |
@@ -773,6 +841,8 @@ Open postings only (date.closing >= 2026-12-15). Unique jobs: 776.
 | 2027-02-28 | 2026-12-01 | Education Technical Coordinator | International Rescue Committee | Uganda | 3-4 years | https://reliefweb.int/node/4240802 |
 | 2027-02-28 | 2026-10-15 | Senior Nutrition Advisor | All Hands and Hearts | occupied Palestinian territory | 5-9 years | https://reliefweb.int/node/4234090 |
 | 2027-03-10 | 2026-12-02 | PALESTINE - HEAD OF HR & FINANCE DEPARTMENT (M/F) - JERUSALEM | Solidarités International | occupied Palestinian territory | 5-9 years | https://reliefweb.int/node/4240919 |
+| 2027-03-15 | 2026-12-15 | Project Manager | CORUS International | Burundi | 5-9 years | https://reliefweb.int/node/4242862 |
+| 2027-03-16 | 2026-12-16 | Head of Mission - Yemen | INTERSOS | Yemen | 5-9 years | https://reliefweb.int/node/4243079 |
 | 2027-03-28 | 2024-07-09 | Dublin Regulation Expert - Germany | European Union Agency for Asylum | Germany | 3-4 years | https://reliefweb.int/node/4076200 |
 | 2027-03-28 | 2024-07-01 | Call for Expressions of Interest (CEI) to establish an EUAA list of Remunerated External Experts for deployment in EUAA Asylum Support Teams | European Union Agency for Asylum | — | 0-2 years | https://reliefweb.int/node/4073754 |
 | 2027-04-10 | 2026-12-02 | Country Director | Zakat Foundation of America | Pakistan | N/A | https://reliefweb.int/node/4240997 |
@@ -781,197 +851,20 @@ Open postings only (date.closing >= 2026-12-15). Unique jobs: 776.
 | 2027-11-02 | 2026-11-17 | Finance Coordinator | INTERSOS | Afghanistan | 3-4 years | https://reliefweb.int/node/4238726 |
 | 2027-11-07 | 2026-11-20 | Consultoría Veterinaria para apoyar en Acciones Anticipatorias de El Niño en el Sur del Lago, estado Zulia– DRC Venezuela | Danish Refugee Council | Venezuela (Bolivarian Republic of) | 0-2 years | https://reliefweb.int/node/4239149 |
 | 2027-11-20 | 2026-11-12 | External Auditor for JRS Project | Jesuit Refugee Service | South Sudan | N/A | https://reliefweb.int/node/4238131 |
+| 2027-12-03 | 2026-12-21 | Water Sanitation and Hygiene (WASH) Technical Support Consultant | CTG (Committed To Good) | Ethiopia | 10+ years | https://reliefweb.int/node/4243794 |
+| 2027-12-06 | 2026-12-17 | Programme Development and Quality Manager | Danish Refugee Council | Sudan | 5-9 years | https://reliefweb.int/node/4243313 |
 | 2028-11-01 | 2026-10-19 | 22323 Project Officer (Mental Health and Psychosocial Support (MHPSS)) | International Organization for Migration | Democratic Republic of the Congo | 5-9 years | https://reliefweb.int/node/4234661 |
 
-## Term set `data-me` — "data analyst OR statistician OR M&E" — totalCount 724
+## Term set `data-me` — "data analyst OR statistician OR M&E" — totalCount 775
 
 | Closing | Created | Title | Organisation | Location | Experience | URL |
 |---|---|---|---|---|---|---|
-| 2026-12-15 | 2026-12-11 | Responsable de la collecte, coordonnateurs régionaux et enquêteurs : collecte de données quantitatives au Maroc | Development Expertise Lab | Morocco | 5-9 years | https://reliefweb.int/node/4242302 |
-| 2026-12-15 | 2026-12-10 | Legal Worker | Ataa Humanitarian Relief Association | Syrian Arab Republic | 0-2 years | https://reliefweb.int/node/4242107 |
-| 2026-12-15 | 2026-12-10 | Field Mobilizer - SNFI | Ataa Humanitarian Relief Association | Syrian Arab Republic | 0-2 years | https://reliefweb.int/node/4242106 |
-| 2026-12-15 | 2026-12-10 | Field Project Manager - SNFI | Ataa Humanitarian Relief Association | Syrian Arab Republic | 3-4 years | https://reliefweb.int/node/4242105 |
-| 2026-12-15 | 2026-12-10 | People and Culture Manager (P-4), FT, #139589, Bunia, DR of the Congo- WCAR | UN Children's Fund | Democratic Republic of the Congo | 5-9 years | https://reliefweb.int/node/4242103 |
-| 2026-12-15 | 2026-12-10 | Oficial Senior de RRHH | Humanity & Inclusion | Colombia | 3-4 years | https://reliefweb.int/node/4242053 |
-| 2026-12-15 | 2026-12-09 | Oficial Senior de Finanzas | Humanity & Inclusion | Honduras | 3-4 years | https://reliefweb.int/node/4242039 |
-| 2026-12-15 | 2026-12-09 | Oficial de Monitoreo, Evaluación, Rendición de Cuentas y Aprendizaje (Punto Focal Consorcio). | RET International | Venezuela (Bolivarian Republic of) | 3-4 years | https://reliefweb.int/node/4241969 |
-| 2026-12-15 | 2026-12-08 | Venezuela: Oficial de Recuperación Comunitaria (Caracas) | Cruz Roja Venezolana | Venezuela (Bolivarian Republic of) | 3-4 years | https://reliefweb.int/node/4241755 |
-| 2026-12-15 | 2026-12-07 | Venezuela: Asistente de Servicios Generales (Caracas) | Cruz Roja Venezolana | Venezuela (Bolivarian Republic of) | 3-4 years | https://reliefweb.int/node/4241639 |
-| 2026-12-15 | 2026-12-07 | Development Officer | International Detention Coalition | Germany, Netherlands, United Kingdom of Great Britain and Northern Ireland | 3-4 years | https://reliefweb.int/node/4241592 |
-| 2026-12-15 | 2026-12-07 | Project Lead / SBCC and Edutainment Specialist (Consultant) | Magenta FZE | — | 5-9 years | https://reliefweb.int/node/4241557 |
-| 2026-12-15 | 2026-12-07 | Archival Research Internship | UN Relief and Works Agency for Palestine Refugees in the Near East | Jordan | 0-2 years | https://reliefweb.int/node/4241544 |
-| 2026-12-15 | 2026-12-07 | P&O Physiotherapist - Khan Shaykhon & Al Hbit , IDLIB – SYRIA ( Urgent recruitment ) | National Syrian Project for Prosthetic Limbs | Syrian Arab Republic | 3-4 years | https://reliefweb.int/node/4241542 |
-| 2026-12-15 | 2026-12-06 | Media And communication Officer (Syria - Homs ) | MedGlobal | Syrian Arab Republic | 3-4 years | https://reliefweb.int/node/4241514 |
-| 2026-12-15 | 2026-12-04 | Infrastructure Lead | UN High Commissioner for Refugees | — | 5-9 years | https://reliefweb.int/node/4241430 |
-| 2026-12-15 | 2026-12-04 | Stakeholder Mapping and Identification of Potential Health Sector Engagement (only open for consultants located in Nepal) | German Doctors e.V. | Nepal | 5-9 years | https://reliefweb.int/node/4241377 |
-| 2026-12-15 | 2026-12-04 | RCPCH Nepal - International Clinical Mentor (neonatal / paediatric nurse volunteer) | Royal College of Paediatrics and Child Health | Nepal | 3-4 years | https://reliefweb.int/node/4241283 |
-| 2026-12-15 | 2026-12-03 | Stagiair(e) Partnerships & Events | War Child Holland | Netherlands | 0-2 years | https://reliefweb.int/node/4241187 |
-| 2026-12-15 | 2026-12-02 | National Migration Health Project Officer (MERLA) | International Organization for Migration | Philippines | 0-2 years | https://reliefweb.int/node/4240826 |
-| 2026-12-15 | 2026-12-01 | Prosthetics and Orthotics Project Officer, Dadaab | Humanity & Inclusion | Kenya | 3-4 years | https://reliefweb.int/node/4240725 |
-| 2026-12-15 | 2026-11-30 | Finance Officer (Payments & Treasury) | Medecins du Monde - Turkey / Dunya Doktorlari Dernegi | Syrian Arab Republic | 3-4 years | https://reliefweb.int/node/4240495 |
-| 2026-12-15 | 2026-11-30 | Finance Officer (Acounting) | Medecins du Monde - Turkey / Dunya Doktorlari Dernegi | Syrian Arab Republic | 5-9 years | https://reliefweb.int/node/4240494 |
-| 2026-12-15 | 2026-11-30 | Country Head Of Finance | Medecins du Monde - Turkey / Dunya Doktorlari Dernegi | Syrian Arab Republic | 5-9 years | https://reliefweb.int/node/4240493 |
-| 2026-12-15 | 2026-11-27 | Créateurs.trices de contenu / Médias numériques partenaires pour le projet Media 4 Peace | Media in Cooperation and Transition | Benin, Guinea-Bissau, Togo | N/A | https://reliefweb.int/node/4240374 |
-| 2026-12-15 | 2026-11-27 | Finance Manager for International Programs (60–80%) | SWISSAID | Switzerland | 3-4 years | https://reliefweb.int/node/4240256 |
-| 2026-12-15 | 2026-11-25 | MISSION FRANCE - MÉDIATEUR.RICE EN SANTÉ – LITTORAL NORD | Médecins Sans Frontières | France | 3-4 years | https://reliefweb.int/node/4240032 |
-| 2026-12-15 | 2026-11-25 | Program Coordinator | Islamic Relief | Syrian Arab Republic | 5-9 years | https://reliefweb.int/node/4239982 |
-| 2026-12-15 | 2026-11-25 | Director, Innovation and Continuous Analytics & Assurance (Internal Audit) | World Vision | Burundi, Ethiopia, Kenya, Rwanda, Uganda, United Republic of Tanzania | 10+ years | https://reliefweb.int/node/4239944 |
-| 2026-12-15 | 2026-11-25 | Humanitarian Advisor – Eastern Mediterranean Region | Christian Blind Mission | Germany, Jordan | 5-9 years | https://reliefweb.int/node/4239892 |
-| 2026-12-15 | 2026-11-24 | Regional Accountant - ECA | Tearfund | — | 5-9 years | https://reliefweb.int/node/4239677 |
-| 2026-12-15 | 2026-11-23 | Spécialiste Accès Humanitaire et sécurité - CDD 3 mois - H/F/X | Humanity & Inclusion | France | 5-9 years | https://reliefweb.int/node/4239506 |
-| 2026-12-15 | 2026-11-19 | Lead Evaluator for Baseline Assessment of Multi-Year Grants for Human Rights Organisations | Fund for Global Human Rights | — | 3-4 years | https://reliefweb.int/node/4239067 |
-| 2026-12-15 | 2026-11-10 | Coordonnateur(trice) National(e) des Finances | Jesuit Refugee Service | Chad | 5-9 years | https://reliefweb.int/node/4237679 |
-| 2026-12-15 | 2026-11-02 | Head of Mission Mali (f/m/d) | arche noVa | Mali | 5-9 years | https://reliefweb.int/node/4236525 |
-| 2026-12-15 | 2026-10-22 | ICT Strategy & Digital Transformation Consultancy | Afghanaid | Afghanistan | 0-2 years | https://reliefweb.int/node/4235124 |
-| 2026-12-15 | 2026-10-16 | Responsable Eau Hygiène et Assainissement (EHA) | Médecins Sans Frontières | — | 3-4 years | https://reliefweb.int/node/4234462 |
-| 2026-12-15 | 2026-10-15 | Case Coordination Caseworker | International Rescue Committee | United States of America | 0-2 years | https://reliefweb.int/node/4234305 |
-| 2026-12-15 | 2026-10-09 | Project Director (Kenya Nationals Only) - Re-advertised | JSI | Kenya | 10+ years | https://reliefweb.int/node/4233241 |
-| 2026-12-15 | 2026-10-08 | Sudan - Field Coordinator (M/F) - Ed Daein | Solidarités International | Sudan | 3-4 years | https://reliefweb.int/node/4233157 |
-| 2026-12-15 | 2026-10-05 | Técnico/a Sanitario/a. Campamentos Saharauis | Médicos del Mundo | Algeria | 0-2 years | https://reliefweb.int/node/4232549 |
-| 2026-12-15 | 2026-09-09 | Médecin Intensiviste et Support qualité des soins Basé.e à Dakar/ Sénégal | ALIMA | Senegal | 3-4 years | https://reliefweb.int/node/4229191 |
-| 2026-12-15 | 2025-10-17 | Tunisia M&E and Research Field Manager | STOOS CONSULTING | Tunisia | 3-4 years | https://reliefweb.int/node/4181604 |
-| 2026-12-15 | 2025-01-02 | Social Science Researcher - Volunteer | International Women's Initiative | — | 3-4 years | https://reliefweb.int/node/4122264 |
-| 2026-12-16 | 2026-12-11 | Procurement Officer, IT Major Enterprise Renewals | International Rescue Committee | Germany, Kenya, Pakistan | 3-4 years | https://reliefweb.int/node/4241815 |
-| 2026-12-16 | 2026-12-11 | Global Fund Grant Finance Manager | World Vision | Central African Republic | 5-9 years | https://reliefweb.int/node/4242353 |
-| 2026-12-16 | 2026-12-10 | Admin Assistant -Moyale | Peace Winds Japan | Kenya | 0-2 years | https://reliefweb.int/node/4242182 |
-| 2026-12-16 | 2026-12-10 | Field Assistant (2 Positions) | Peace Winds Japan | Kenya | 0-2 years | https://reliefweb.int/node/4242181 |
-| 2026-12-16 | 2026-12-09 | FSL & Nutrition Programme Quality Specialist (Roving) | MENTOR Initiative | South Sudan | 5-9 years | https://reliefweb.int/node/4242018 |
-| 2026-12-16 | 2026-12-03 | Country Director | Norwegian People's Aid | Syrian Arab Republic | 5-9 years | https://reliefweb.int/node/4241152 |
-| 2026-12-16 | 2026-12-03 | Consultancy - Endline Study | Dr. Denis Mukwege Foundation | — | 5-9 years | https://reliefweb.int/node/4241117 |
-| 2026-12-16 | 2026-12-02 | Senior Proposal Writer and BD Quality Advisor | International Rescue Committee | United Kingdom of Great Britain and Northern Ireland | 5-9 years | https://reliefweb.int/node/4241027 |
-| 2026-12-16 | 2026-12-02 | Assistant - Support to the Pharmaceutical Sector in Syria | Deutsche Gesellschaft für Internationale Zusammenarbeit (GIZ) GmbH | Syrian Arab Republic | 3-4 years | https://reliefweb.int/node/4240913 |
-| 2026-12-16 | 2026-12-02 | Logistics Assistant – Office Operations and Travel | Deutsche Gesellschaft für Internationale Zusammenarbeit (GIZ) GmbH | Syrian Arab Republic | 3-4 years | https://reliefweb.int/node/4240908 |
-| 2026-12-16 | 2026-12-01 | Program Coordinator - Yemen | INTERSOS | Yemen | 5-9 years | https://reliefweb.int/node/4240697 |
-| 2026-12-16 | 2026-11-30 | Inclusive Leadership Senior Officer | Caritas | Holy See | 5-9 years | https://reliefweb.int/node/4240542 |
-| 2026-12-16 | 2026-11-30 | Caritas Identity and Mission Senior Officer | Caritas | Holy See | 5-9 years | https://reliefweb.int/node/4240541 |
-| 2026-12-16 | 2026-11-26 | Project Manager - Ukraine | INTERSOS | Ukraine | 3-4 years | https://reliefweb.int/node/4240143 |
-| 2026-12-16 | 2026-11-25 | Project Coordinator | Medair | Madagascar | 3-4 years | https://reliefweb.int/node/4240013 |
-| 2026-12-16 | 2026-11-18 | Finance Assistant | Muslim Hands International | United Kingdom of Great Britain and Northern Ireland | N/A | https://reliefweb.int/node/4238908 |
-| 2026-12-16 | 2026-11-16 | Senior Grant Manager – Ebola Response | International Rescue Committee | Democratic Republic of the Congo | 3-4 years | https://reliefweb.int/node/4238470 |
-| 2026-12-16 | 2026-11-12 | Senior Innovation Associate | Spark Microgrants | Ghana, Malawi, Rwanda, Uganda | 5-9 years | https://reliefweb.int/node/4238129 |
-| 2026-12-16 | 2026-10-16 | Caseworker | International Rescue Committee | United States of America | 0-2 years | https://reliefweb.int/node/4234380 |
-| 2026-12-16 | 2026-10-06 | Malawi Farmer Behavior & Extension Design Lead | One Acre Fund | Malawi | 5-9 years | https://reliefweb.int/node/4232833 |
-| 2026-12-16 | 2026-09-22 | Tupande Export Logistics Senior Specialist | One Acre Fund | Kenya | 5-9 years | https://reliefweb.int/node/4230931 |
-| 2026-12-16 | 2026-09-21 | Malawi Extension Lead | One Acre Fund | Malawi | 5-9 years | https://reliefweb.int/node/4230643 |
-| 2026-12-16 | 2026-09-17 | Malawi Extension Lead | One Acre Fund | Malawi | 5-9 years | https://reliefweb.int/node/4230256 |
-| 2026-12-17 | 2026-12-14 | Community Outreach Worker_ Borno State | INTERSOS | Nigeria | 3-4 years | https://reliefweb.int/node/4242638 |
-| 2026-12-17 | 2026-12-14 | Protection Information Management Officer _Borno State | INTERSOS | Nigeria | 3-4 years | https://reliefweb.int/node/4242632 |
-| 2026-12-17 | 2026-12-14 | Protection Monitors Team Leader_Borno State | INTERSOS | Nigeria | 3-4 years | https://reliefweb.int/node/4242589 |
-| 2026-12-17 | 2026-12-14 | Senior Civil Engineer | RedR Australia | Fiji | 10+ years | https://reliefweb.int/node/4242288 |
-| 2026-12-17 | 2026-12-14 | Social Worker_ Borno State | INTERSOS | Nigeria | 3-4 years | https://reliefweb.int/node/4242561 |
-| 2026-12-17 | 2026-12-14 | Community-based Protection Officer | INTERSOS | Nigeria | 3-4 years | https://reliefweb.int/node/4242501 |
-| 2026-12-17 | 2026-12-10 | Protection & Gender Based Violence Officer - Nakivale Refugee Settlement (Uganda) | HEKS/EPER | Uganda | 3-4 years | https://reliefweb.int/node/4242230 |
-| 2026-12-17 | 2026-12-10 | Multi- purpose Cash Assistance (MPCA) Officer - Nakivale Refugee Settlement (Uganda) | HEKS/EPER | Uganda | 3-4 years | https://reliefweb.int/node/4242224 |
-| 2026-12-17 | 2026-12-09 | PROJECT ACCOUNTANT | The Day After | Syrian Arab Republic | 3-4 years | https://reliefweb.int/node/4242051 |
-| 2026-12-17 | 2026-12-09 | PROJECT COORDINATOR - WASL PROJECT | The Day After | Syrian Arab Republic | 5-9 years | https://reliefweb.int/node/4242048 |
-| 2026-12-17 | 2026-12-08 | Lake Chad Emergency Project Manager (national contract) | Lutheran World Federation | Chad | 3-4 years | https://reliefweb.int/node/4241714 |
-| 2026-12-17 | 2026-12-07 | RFP SFL-GMB-RFP-2026-004 Consultancy Services: Development of a Special Target Enterprise Regulation for Gambia Investment and Export Promotion Agency | Shelter for Life | Gambia | 5-9 years | https://reliefweb.int/node/4241650 |
-| 2026-12-17 | 2026-12-07 | National Resource Development Advisor, South Asia and Pacific | World Vision | Bangladesh, Cambodia, Indonesia, Lao People's Democratic Republic (the), Mongolia, Nepal, Papua New Guinea, Philippines, Solomon Islands, Sri Lanka, Thailand, Timor-Leste, Viet Nam | 5-9 years | https://reliefweb.int/node/4241545 |
-| 2026-12-17 | 2026-12-04 | 24067 Reintegration Officer (P) | International Organization for Migration | Gambia | 0-2 years | https://reliefweb.int/node/4241421 |
-| 2026-12-17 | 2026-12-03 | Finance Coordinator | Nonviolent Peaceforce | Sudan | 3-4 years | https://reliefweb.int/node/4241220 |
-| 2026-12-17 | 2026-12-03 | Senior Policy Advisor | Development Aid | Indonesia | 5-9 years | https://reliefweb.int/node/4241211 |
-| 2026-12-17 | 2026-12-03 | ENERGY MANAGER (BASED IN SUDAN-DARFUR) | Médecins Sans Frontières | Sudan | 0-2 years | https://reliefweb.int/node/4241181 |
-| 2026-12-17 | 2026-12-03 | Funding and Programme Coordination Manager | ForAfrika | Sudan | 5-9 years | https://reliefweb.int/node/4241158 |
-| 2026-12-17 | 2026-11-27 | Responsable des activités épidémiologiques F/H - Pool d'Urgence MSF OCP | Médecins Sans Frontières | — | 3-4 years | https://reliefweb.int/node/4240355 |
-| 2026-12-17 | 2026-11-27 | COORDINATEUR.TRICE PROJET RECHERCHE – EBOLA Nord Kivu - H/F | ALIMA | Democratic Republic of the Congo | 3-4 years | https://reliefweb.int/node/4240309 |
-| 2026-12-17 | 2026-11-27 | (2) Responsable de Programmes Desk - Siège Dakar - H/F / (2) Programs Manager, Desk - Dakar Headquarters - M/F | ALIMA | — | 3-4 years | https://reliefweb.int/node/4240302 |
-| 2026-12-17 | 2026-11-27 | Country Protection Manager | Danish Refugee Council | Sudan | 5-9 years | https://reliefweb.int/node/4240295 |
-| 2026-12-17 | 2026-11-26 | Regional Proposal Development Officer | Tearfund | — | 5-9 years | https://reliefweb.int/node/4240098 |
-| 2026-12-17 | 2026-11-20 | Tupande Contract Management Specialist (Fixed-Term) | One Acre Fund | Kenya | 3-4 years | https://reliefweb.int/node/4239236 |
-| 2026-12-17 | 2026-11-18 | WATER AND SANITATION MANAGER - CONSTRUCTION (M/F/D) | Médecins Sans Frontières | Haiti | 0-2 years | https://reliefweb.int/node/4238906 |
-| 2026-12-17 | 2026-11-18 | Midwife Activity Manager - Ebola Emergency Pool - Mandatory French proficiency | Médecins Sans Frontières | Democratic Republic of the Congo | 3-4 years | https://reliefweb.int/node/4238859 |
-| 2026-12-17 | 2026-11-17 | Safeguarding and Human Resources Investigator- Africa Region | Prosper Global | — | 5-9 years | https://reliefweb.int/node/4238739 |
-| 2026-12-17 | 2026-11-17 | République Démocratique du Congo : Chargée MEAL et Développement de Projets Consortium – Kinshasa | Agency for Technical Cooperation and Development | Democratic Republic of the Congo | 0-2 years | https://reliefweb.int/node/4238635 |
-| 2026-12-17 | 2026-11-17 | Retention Marketing Manager | International Rescue Committee | Republic of Korea | 5-9 years | https://reliefweb.int/node/4238626 |
-| 2026-12-17 | 2026-11-17 | Senior Accounting Specialist | IDinsight | India | 5-9 years | https://reliefweb.int/node/4238594 |
-| 2026-12-17 | 2026-11-16 | Program Quality and Design Coordinator | Global Support and Development | United States of America | 10+ years | https://reliefweb.int/node/4238505 |
-| 2026-12-17 | 2026-11-16 | Program Quality Evaluator | Global Support and Development | United States of America | 10+ years | https://reliefweb.int/node/4238503 |
-| 2026-12-17 | 2026-11-11 | Programme Coordinator Delegate (m/f/d) | Austrian Red Cross | Ukraine | 3-4 years | https://reliefweb.int/node/4237909 |
-| 2026-12-17 | 2026-10-26 | NIGERIA - GRANTS & PARTNERSHIP HEAD OF DEPARTMENT (M/F) - ABUDJA | Solidarités International | Nigeria | 3-4 years | https://reliefweb.int/node/4235522 |
-| 2026-12-17 | 2026-10-19 | MOZAMBIQUE - DEPUTY COUNTRY DIRECTOR FOR PROGRAMS (M/F) - CABO DELGADO | Solidarités International | Mozambique | 3-4 years | https://reliefweb.int/node/4234654 |
-| 2026-12-17 | 2026-09-22 | Tupande Transport and Dispatch Senior Supervisor | One Acre Fund | Kenya | 0-2 years | https://reliefweb.int/node/4230894 |
-| 2026-12-18 | 2026-12-14 | PSS/Case management Team Leader_ Borno State | INTERSOS | Nigeria | 3-4 years | https://reliefweb.int/node/4242655 |
-| 2026-12-18 | 2026-12-14 | Psychologist_ Borno State | INTERSOS | Nigeria | 3-4 years | https://reliefweb.int/node/4242645 |
-| 2026-12-18 | 2026-12-10 | Program Manager, New Water Access | Water for Good | Central African Republic | 5-9 years | https://reliefweb.int/node/4242234 |
-| 2026-12-18 | 2026-12-10 | National Protection Officer | Nonviolent Peaceforce | Philippines | 3-4 years | https://reliefweb.int/node/4242125 |
-| 2026-12-18 | 2026-12-08 | Field Officer – Laboratory Application | Mission for Essential Drugs and Supplies | Kenya | 0-2 years | https://reliefweb.int/node/4241792 |
-| 2026-12-18 | 2026-12-08 | Medical Equipment and Devices Supervisor | Mission for Essential Drugs and Supplies | Kenya | 5-9 years | https://reliefweb.int/node/4241789 |
-| 2026-12-18 | 2026-12-04 | Senior Vice President, Programming Quality & Technical Support | Feed the Children | United States of America | 10+ years | https://reliefweb.int/node/4241415 |
-| 2026-12-18 | 2026-12-04 | Pedagogical Manager | Médecins Sans Frontières | Kenya | 3-4 years | https://reliefweb.int/node/4241403 |
-| 2026-12-18 | 2026-12-04 | CDDU - SYRIA - Program Coordinator | La Chaîne de l'Espoir | Syrian Arab Republic | 3-4 years | https://reliefweb.int/node/4241374 |
-| 2026-12-18 | 2026-12-04 | RESPONSABLE LOGISTIQUE PROJET ITURI BUNIA - RDC - H/F | ALIMA | Democratic Republic of the Congo | 3-4 years | https://reliefweb.int/node/4241351 |
-| 2026-12-18 | 2026-12-04 | Agent(e) de communications, RDC | IMPACT Transforming Natural Resource Management | Democratic Republic of the Congo | 5-9 years | https://reliefweb.int/node/4241277 |
-| 2026-12-18 | 2026-12-03 | Deputy Safety Advisor (Kenya nationals only) | International NGO Safety Organisation | Kenya | 3-4 years | https://reliefweb.int/node/4241244 |
-| 2026-12-18 | 2026-12-03 | Finance Manager -DRC | International NGO Safety Organisation | Democratic Republic of the Congo | 5-9 years | https://reliefweb.int/node/4241222 |
-| 2026-12-18 | 2026-12-01 | Monitoring, Evaluation and Research Specialist | Société de Développement International | Malawi | 10+ years | https://reliefweb.int/node/4240820 |
-| 2026-12-18 | 2026-12-01 | International Trade Facilitation Expert | Société de Développement International | Malawi | 10+ years | https://reliefweb.int/node/4240817 |
-| 2026-12-18 | 2026-12-01 | Team Leader | Société de Développement International | Malawi | 10+ years | https://reliefweb.int/node/4240816 |
-| 2026-12-18 | 2026-12-01 | MOVILIZADOR/A COMUNITARIO/A Caracas - Venezuela. | Agency for Technical Cooperation and Development | Venezuela (Bolivarian Republic of) | 0-2 years | https://reliefweb.int/node/4240808 |
-| 2026-12-18 | 2026-12-01 | Programs Director | World Relief | Burundi | 5-9 years | https://reliefweb.int/node/4240629 |
-| 2026-12-18 | 2026-12-01 | Senior Investigator | DT Global | Australia | 5-9 years | https://reliefweb.int/node/4240626 |
-| 2026-12-18 | 2026-12-01 | SEP Commodity & Distributions Manager | World Relief | Chad, Sudan | 10+ years | https://reliefweb.int/node/4240620 |
-| 2026-12-18 | 2026-11-30 | KNOWLEDGE MANAGEMENT OFFICER | 11.11.11; African Agricultural Technology Foundation | Kenya | 5-9 years | https://reliefweb.int/node/4240529 |
-| 2026-12-18 | 2026-11-27 | HR SPECIALIST/ HOMERE REFERENT | Médecins Sans Frontières | Côte d'Ivoire | 3-4 years | https://reliefweb.int/node/4240361 |
-| 2026-12-18 | 2026-11-27 | Circular Economy Specialist - Kenya | CESVI | — | 3-4 years | https://reliefweb.int/node/4240333 |
-| 2026-12-18 | 2026-11-18 | Global Donor Engagement Officer | International Rescue Committee | United States of America | 3-4 years | https://reliefweb.int/node/4238959 |
-| 2026-12-18 | 2026-11-18 | Protection Specialist | International Rescue Committee | Chad | 5-9 years | https://reliefweb.int/node/4238857 |
-| 2026-12-18 | 2026-11-17 | Emergency Health Manager | Medair | Switzerland | 5-9 years | https://reliefweb.int/node/4238738 |
-| 2026-12-18 | 2026-11-17 | Recruitment Partner | Medair | Switzerland | 5-9 years | https://reliefweb.int/node/4238736 |
-| 2026-12-18 | 2026-10-19 | Responsable des activités de santé mentale (psychologues & psychiatres) | Médecins Sans Frontières | — | 0-2 years | https://reliefweb.int/node/4234717 |
-| 2026-12-18 | 2026-10-19 | Administrative Assistant, Global Board Engagement | International Rescue Committee | United States of America | 3-4 years | https://reliefweb.int/node/4234682 |
-| 2026-12-18 | 2026-10-13 | Staff Auditor | Habitat for Humanity | United States of America | 3-4 years | https://reliefweb.int/node/4233708 |
-| 2026-12-18 | 2026-05-18 | Internship at USCRI El Salvador | Habesha Project | El Salvador | 0-2 years | https://reliefweb.int/node/4212302 |
-| 2026-12-18 | 2026-05-12 | Internship at USCRI México | Habesha Project | Mexico | 0-2 years | https://reliefweb.int/node/4211513 |
-| 2026-12-19 | 2026-12-13 | Para Vet - Deir ez-Zor, Al-Mayadin, Al-Bukamal, Tabni & Al-Kasra | IYD International Humanitarian Relief Association | Syrian Arab Republic | 3-4 years | https://reliefweb.int/node/4242488 |
-| 2026-12-19 | 2026-12-13 | Media and Communication Officer | Hand in Hand for Aid and Development | Syrian Arab Republic | 3-4 years | https://reliefweb.int/node/4242467 |
-| 2026-12-19 | 2026-12-10 | Re-advertsiment: Orphans and Child Welfare Coordinator | International Association for Relief and Development | Syrian Arab Republic | 3-4 years | https://reliefweb.int/node/4242100 |
-| 2026-12-19 | 2026-12-09 | REQUEST FOR QUOTATIONS Premises Insurance service for ILO Offices in Iraq (Baghdad and Erbil) | International Labour Organization | Iraq | 3-4 years | https://reliefweb.int/node/4241945 |
-| 2026-12-19 | 2026-12-07 | WASH Sector Sub-National Co-Coordinator Syria Aleppo | Norwegian Refugee Council | Syrian Arab Republic | 5-9 years | https://reliefweb.int/node/4241559 |
-| 2026-12-19 | 2026-12-07 | Sub-National Shelter (NFI Sector ) Co-Coordinator Syria Homs | Norwegian Refugee Council | Syrian Arab Republic | 5-9 years | https://reliefweb.int/node/4241555 |
-| 2026-12-19 | 2026-12-02 | Director of Team Coordination | Lifting Hands International | Greece | 0-2 years | https://reliefweb.int/node/4240893 |
-| 2026-12-19 | 2026-11-19 | Compliance and data security analyst | Laterite | Rwanda | 0-2 years | https://reliefweb.int/node/4239115 |
-| 2026-12-19 | 2026-11-17 | Foundation Relations Manager | MAGNA | Czechia | 0-2 years | https://reliefweb.int/node/4237923 |
-| 2026-12-19 | 2026-11-13 | Spécialiste Protection genre et inclusion | Humanity & Inclusion | Madagascar | 5-9 years | https://reliefweb.int/node/4238251 |
-| 2026-12-20 | 2026-12-14 | Data collector - Deir ez-Zor, Al-Mayadin, Al-Bukamal, Tabni & Al-Kasra | IYD International Humanitarian Relief Association | Syrian Arab Republic | 0-2 years | https://reliefweb.int/node/4242660 |
-| 2026-12-20 | 2026-12-11 | Solutions Associate (Inclusion and Self-reliance) | UN High Commissioner for Refugees | Zimbabwe | 3-4 years | https://reliefweb.int/node/4242357 |
-| 2026-12-20 | 2026-12-10 | Oficial de Cadena de Suministros - Caracas . | Danish Refugee Council | Venezuela (Bolivarian Republic of) | 0-2 years | https://reliefweb.int/node/4242250 |
-| 2026-12-20 | 2026-12-10 | Oficial WASH Shelter & Infrastructure - Maracaibo | Danish Refugee Council | Venezuela (Bolivarian Republic of) | 0-2 years | https://reliefweb.int/node/4242207 |
-| 2026-12-20 | 2026-12-10 | CONSULTANCY FOR STRENGTHENING INCLUSIVE WATER GOVERNANCE, PRO-POOR TARIFF SYSTEMS AND SUSTAINABLE MANAGEMENT OF RENEWABLE ENERGY-POWERED WATER SERVICE | Adventist Development and Relief Agency International | Somalia | 5-9 years | https://reliefweb.int/node/4242096 |
-| 2026-12-20 | 2026-12-10 | Shelter and Social Infrastructure Consultant (Field Engineering) | International Organization for Migration | Philippines | 3-4 years | https://reliefweb.int/node/4242063 |
-| 2026-12-20 | 2026-12-10 | Migration Governance and Coordination Mechanism | International Organization for Migration | Philippines | 5-9 years | https://reliefweb.int/node/4242062 |
-| 2026-12-20 | 2026-12-09 | Oficial WASI (WASH, Shelter & Infrastructure) - La Guaira | Danish Refugee Council | Venezuela (Bolivarian Republic of) | 0-2 years | https://reliefweb.int/node/4242014 |
-| 2026-12-20 | 2026-12-08 | Consultancy for Strengthening Procurement Capacity, Guidelines and Operational Procedures | Arbeiter-Samariter-Bund Deutschland e.V. | Ukraine | N/A | https://reliefweb.int/node/4241742 |
-| 2026-12-20 | 2026-12-03 | Senior Operations Advisor - Amman (national applicants only) | International NGO Safety Organisation | Jordan | 5-9 years | https://reliefweb.int/node/4241242 |
-| 2026-12-20 | 2026-12-01 | Humanitarian Access and Safety Manager Syria | Norwegian Refugee Council | Syrian Arab Republic | 5-9 years | https://reliefweb.int/node/4240634 |
-| 2026-12-20 | 2026-11-30 | Coordonnateur(trice) Adjoint(e) Programmes / MEAL | Jesuit Refugee Service | Chad | 5-9 years | https://reliefweb.int/node/4240562 |
-| 2026-12-20 | 2026-11-30 | COL_RFP_BOG1_ Consultoría Implementación SAMI Mexico_20261130 | Danish Refugee Council | Mexico | 3-4 years | https://reliefweb.int/node/4240555 |
-| 2026-12-20 | 2026-11-30 | COL_RFP_BOG1_ Consultoría Implementación SAMI Costa Rica_20261130 | Danish Refugee Council | Costa Rica | 3-4 years | https://reliefweb.int/node/4240553 |
-| 2026-12-20 | 2026-11-30 | Relationship Officer – Legacies | Médecins Sans Frontières en Suisse | Switzerland | 3-4 years | https://reliefweb.int/node/4240492 |
-| 2026-12-20 | 2026-11-27 | Climate & Environment Coordinator | Médecins Sans Frontières en Suisse | — | 3-4 years | https://reliefweb.int/node/4240343 |
-| 2026-12-20 | 2026-11-27 | P&O Partner Team Lead | Norwegian Refugee Council | Norway | 10+ years | https://reliefweb.int/node/4240335 |
-| 2026-12-20 | 2026-11-25 | Climate Change and Health Consultant | International Planned Parenthood Federation | — | 5-9 years | https://reliefweb.int/node/4239836 |
-| 2026-12-20 | 2026-11-23 | Financial Manager | Institute for University Co-operation | Greece, Italy, Jordan, Lebanon, Tunisia, Türkiye | 5-9 years | https://reliefweb.int/node/4239556 |
-| 2026-12-20 | 2026-11-23 | Spécialiste Accès Humanitaire et sécurité - Hispanophone - H/F/X | Humanity & Inclusion | France | 5-9 years | https://reliefweb.int/node/4239495 |
-| 2026-12-20 | 2026-11-20 | CHARGE-E DE PROJET POLE RESSOURCES - FRANCE | Action contre la Faim France | Marseille - 5ème arrondissement, France | 3-4 years | https://reliefweb.int/node/4239310 |
-| 2026-12-20 | 2026-11-20 | Independent Evaluation Expert Consultancy Services | Center for Operational Analysis and Research | — | N/A | https://reliefweb.int/node/4239206 |
-| 2026-12-20 | 2026-11-19 | Coordinateur·trice Financier·e – République Centrafricaine - H/F | ALIMA | Central African Republic | 5-9 years | https://reliefweb.int/node/4239100 |
-| 2026-12-20 | 2026-11-18 | Sterile Processing Project Manager | Mercy Ships | Sierra Leone | 3-4 years | https://reliefweb.int/node/4238956 |
-| 2026-12-20 | 2026-11-13 | Chargé(e) de communication Opérations Siège Dakar - H/F | ALIMA | Senegal | 3-4 years | https://reliefweb.int/node/4237934 |
-| 2026-12-21 | 2026-12-13 | MEAL Officer | The Day After | Syrian Arab Republic | 3-4 years | https://reliefweb.int/node/4242485 |
-| 2026-12-21 | 2026-12-13 | Media Officer | The Day After | Syrian Arab Republic | 3-4 years | https://reliefweb.int/node/4242483 |
-| 2026-12-21 | 2026-12-11 | Awards and Subawards Coordinator, “Finance Unit”. | CARE | Syrian Arab Republic | 3-4 years | https://reliefweb.int/node/4242434 |
-| 2026-12-21 | 2026-12-09 | Project Manager, UZHF (Re-advertisement) | Plan International | Egypt | 3-4 years | https://reliefweb.int/node/4241950 |
-| 2026-12-21 | 2026-12-09 | Tirocinio Extracurriculare - HR Intern and Volunteering Area | WeWorld | Italy | N/A | https://reliefweb.int/node/4241935 |
-| 2026-12-21 | 2026-12-08 | Palestine Case Manager (F/M/X) | Médecins Sans Frontières | — | 3-4 years | https://reliefweb.int/node/4241811 |
-| 2026-12-21 | 2026-12-08 | Specialist, Programs - GUARD | International Medical Corps | United States of America | 5-9 years | https://reliefweb.int/node/4241799 |
-| 2026-12-21 | 2026-12-07 | REDSS - Editorial Development, Design and Publication | Danish Refugee Council | Kenya | 5-9 years | https://reliefweb.int/node/4241646 |
-| 2026-12-21 | 2026-12-07 | Disaster Preparedness Policy, Governance & Coordination Expert MoEDM Damascus, Syria | Norwegian Capacity | Syrian Arab Republic | 5-9 years | https://reliefweb.int/node/4241629 |
-| 2026-12-21 | 2026-12-07 | Consultancy - A cross-country assessment of the implementation of health and vulnerability screening | Médecins du Monde - Belgique | — | 5-9 years | https://reliefweb.int/node/4241615 |
-| 2026-12-21 | 2026-12-07 | Technical Coordinator | MENTOR Initiative | South Sudan | 5-9 years | https://reliefweb.int/node/4241595 |
-| 2026-12-21 | 2026-12-04 | Project Manager in Odessa | AVSI Foundation – ETS | Ukraine | 5-9 years | https://reliefweb.int/node/4241447 |
-| 2026-12-21 | 2026-12-04 | UN(E) CHEF DE PROJET URGENCE /RRM | Acción contra el Hambre España | Mauritania | 3-4 years | https://reliefweb.int/node/4241435 |
-| 2026-12-21 | 2026-12-02 | Education Project Manager CAR Bouar | Norwegian Refugee Council | Central African Republic | 3-4 years | https://reliefweb.int/node/4240926 |
-| 2026-12-21 | 2026-09-23 | CHEFFE OU CHEF DE PROJET FINANCE SI - FRANCE | Action contre la Faim France | Montreuil, France | 3-4 years | https://reliefweb.int/node/4231008 |
+| 2026-12-22 | 2026-12-16 | Legal Counselor - Afrin | IYD International Humanitarian Relief Association | Syrian Arab Republic | 0-2 years | https://reliefweb.int/node/4243110 |
+| 2026-12-22 | 2026-12-16 | Design of ISF Stations Works | UN Development Programme | Lebanon | 3-4 years | https://reliefweb.int/node/4243018 |
+| 2026-12-22 | 2026-12-16 | FSL Technical Assistant (Infrastructure Rehabilitation) | CARE | Syrian Arab Republic | 5-9 years | https://reliefweb.int/node/4242916 |
+| 2026-12-22 | 2026-12-16 | FSL Officer | CARE | Syrian Arab Republic | 3-4 years | https://reliefweb.int/node/4242915 |
+| 2026-12-22 | 2026-12-16 | FSL Assistant | CARE | Syrian Arab Republic | 0-2 years | https://reliefweb.int/node/4242914 |
+| 2026-12-22 | 2026-12-15 | MEAL Officer- Garissa | Islamic Relief Kenya | Kenya | 3-4 years | https://reliefweb.int/node/4242841 |
 | 2026-12-22 | 2026-12-14 | HR & Admin Assistant(Syria - Azaz) | MedGlobal | Syrian Arab Republic | 3-4 years | https://reliefweb.int/node/4242560 |
 | 2026-12-22 | 2026-12-11 | Resource Development and Partnerships Manager | World Vision | Bangladesh, Cambodia, Indonesia, Kenya, Lao People's Democratic Republic (the), Mongolia, Nepal, Papua New Guinea, Philippines, Sri Lanka, Timor-Leste, Viet Nam | 5-9 years | https://reliefweb.int/node/4242383 |
 | 2026-12-22 | 2026-12-09 | Programme Manager for Cairo & Delta Office | Plan International | Egypt | 5-9 years | https://reliefweb.int/node/4241954 |
@@ -987,6 +880,12 @@ Open postings only (date.closing >= 2026-12-15). Unique jobs: 776.
 | 2026-12-22 | 2026-12-01 | FRENCH TRANSLATION VOLUNTEER | Boxtribute | — | N/A | https://reliefweb.int/node/4240627 |
 | 2026-12-22 | 2026-11-25 | EOI - Land Transport Portfolio Delivery Panel (SEA-LT-001-P4I-04) | DT Global | Cambodia, Lao People's Democratic Republic (the), Philippines, Thailand | N/A | https://reliefweb.int/node/4239847 |
 | 2026-12-22 | 2026-09-24 | COORDINATEUR.ICE PAIE ET ADMINISTRATION DU PERSONNEL TERRAIN (HOMERE) | Action contre la Faim France | Montreuil, France | 3-4 years | https://reliefweb.int/node/4231173 |
+| 2026-12-23 | 2026-12-18 | Baseline Assessment for FP for Men and Boys Engagement | Pathfinder International | Nigeria | 5-9 years | https://reliefweb.int/node/4243386 |
+| 2026-12-23 | 2026-12-17 | Senior Legal Aid Advisor at the Ministry of Justice in Lebanon | UN Development Programme | Lebanon | 10+ years | https://reliefweb.int/node/4243178 |
+| 2026-12-23 | 2026-12-16 | Intern Finance & Control | War Child Alliance | Netherlands | 0-2 years | https://reliefweb.int/node/4243066 |
+| 2026-12-23 | 2026-12-16 | Gerente nacional de Logística y Cadena de Suministro - Venezuela | CESVI | Venezuela (Bolivarian Republic of) | 5-9 years | https://reliefweb.int/node/4243059 |
+| 2026-12-23 | 2026-12-16 | Interim Head of Finance | War Child Alliance | Netherlands | 10+ years | https://reliefweb.int/node/4243037 |
+| 2026-12-23 | 2026-12-16 | Senior Legal Aid Advisor at the Ministry of Justice in Lebanon | UN Development Programme | Lebanon | 10+ years | https://reliefweb.int/node/4243023 |
 | 2026-12-23 | 2026-12-10 | ODMCU Internship (2 vacancies) | International Organization for Migration | Philippines | 0-2 years | https://reliefweb.int/node/4242115 |
 | 2026-12-23 | 2026-12-09 | Director, Technical - GUARD | International Medical Corps | Democratic Republic of the Congo | 10+ years | https://reliefweb.int/node/4241985 |
 | 2026-12-23 | 2026-12-09 | Project Officer - AICED | Plan International | Egypt | 10+ years | https://reliefweb.int/node/4241956 |
@@ -997,9 +896,9 @@ Open postings only (date.closing >= 2026-12-15). Unique jobs: 776.
 | 2026-12-23 | 2026-12-02 | Iraq Programme Director | Tearfund | Iraq | 5-9 years | https://reliefweb.int/node/4240509 |
 | 2026-12-23 | 2026-12-02 | Safety and Security Coordinator – Ukraine | Johanniter-Unfall-Hilfe | Ukraine | 5-9 years | https://reliefweb.int/node/4240883 |
 | 2026-12-23 | 2026-12-01 | Education Project Manager (Open for nationals only) | Norwegian Refugee Council | Somalia | 5-9 years | https://reliefweb.int/node/4240691 |
+| 2026-12-23 | 2026-11-24 | RESPONSABLE PROGRAMME SMSP - RDC | Action contre la Faim France | BUNIA, Democratic Republic of the Congo | 3-4 years | https://reliefweb.int/node/4239632 |
 | 2026-12-23 | 2026-11-24 | CHARGE-E DE PROJET POLE RESSOURCES - FRANCE | Action contre la Faim France | Marseille - 1er arrondissement, France | 3-4 years | https://reliefweb.int/node/4239634 |
 | 2026-12-23 | 2026-11-24 | ADJOINT-E CHARGE-E DE PROJET POLE RESSOURCES - FRANCE | Action contre la Faim France | Marseille - 4ème arrondissement, France | 3-4 years | https://reliefweb.int/node/4239633 |
-| 2026-12-23 | 2026-11-24 | RESPONSABLE PROGRAMME SMSP - RDC | Action contre la Faim France | BUNIA, Democratic Republic of the Congo | 3-4 years | https://reliefweb.int/node/4239632 |
 | 2026-12-23 | 2026-11-23 | Senior Analyst for Somalia | Agency for Technical Cooperation and Development | Somalia | 3-4 years | https://reliefweb.int/node/4239532 |
 | 2026-12-23 | 2026-11-23 | Internal Audit Manager | Truth Guardians | Syrian Arab Republic | 5-9 years | https://reliefweb.int/node/4239407 |
 | 2026-12-23 | 2026-09-29 | DRC Rotational Senior Associate / Manager (Fixed-term) | One Acre Fund | Democratic Republic of the Congo | 3-4 years | https://reliefweb.int/node/4231872 |
@@ -1007,6 +906,8 @@ Open postings only (date.closing >= 2026-12-15). Unique jobs: 776.
 | 2026-12-23 | 2026-09-29 | Uganda Regional Data Coordinator (Fixed-term) | One Acre Fund | Uganda | 3-4 years | https://reliefweb.int/node/4231868 |
 | 2026-12-23 | 2026-09-29 | Zambia Client Experience Senior Coordinator (Fixed-term) | One Acre Fund | Zambia | 3-4 years | https://reliefweb.int/node/4231864 |
 | 2026-12-23 | 2026-09-22 | Rwanda Driver (Fixed-Term) | One Acre Fund | Rwanda | 0-2 years | https://reliefweb.int/node/4230895 |
+| 2026-12-24 | 2026-12-18 | Logistics and Security Coordinator | MENTOR Initiative | South Sudan | 5-9 years | https://reliefweb.int/node/4243500 |
+| 2026-12-24 | 2026-12-16 | Finance Officer | CARE | Syrian Arab Republic | 3-4 years | https://reliefweb.int/node/4243025 |
 | 2026-12-24 | 2026-12-15 | Consultant for Trend Analysis, Forecasting, and Scenario Planning Methodologies | International Federation of Red Cross and Red Crescent Societies | Türkiye | 10+ years | https://reliefweb.int/node/4242835 |
 | 2026-12-24 | 2026-12-14 | Country director Dhaka, Bangladesh | Educo | Bangladesh | 5-9 years | https://reliefweb.int/node/4242480 |
 | 2026-12-24 | 2026-12-10 | RESPONSABLE COMPTABLE | ALIMA | Democratic Republic of the Congo | 3-4 years | https://reliefweb.int/node/4242233 |
@@ -1035,18 +936,40 @@ Open postings only (date.closing >= 2026-12-15). Unique jobs: 776.
 | 2026-12-25 | 2026-11-25 | Tchad : Volontaire Finance Pays - N'djaména | Agency for Technical Cooperation and Development | Chad | 0-2 years | https://reliefweb.int/node/4239942 |
 | 2026-12-25 | 2026-11-25 | République Démocratique du Congo : Volontaire Finance Pays – Kinshasa | Agency for Technical Cooperation and Development | Democratic Republic of the Congo | 0-2 years | https://reliefweb.int/node/4239941 |
 | 2026-12-25 | 2026-11-25 | Haiti : Directeur.rice Adjoint.e Pays – Port-au-Prince | Agency for Technical Cooperation and Development | Haiti | 5-9 years | https://reliefweb.int/node/4239939 |
+| 2026-12-25 | 2026-11-11 | Vivier – Chargé(e) de suivi | Seefar | — | 3-4 years | https://reliefweb.int/node/4237990 |
+| 2026-12-25 | 2026-11-11 | Vivier – Conseiller(ère) | Seefar | — | 3-4 years | https://reliefweb.int/node/4237989 |
+| 2026-12-25 | 2026-11-11 | Vivier – Chargé(e) des réseaux sociaux | Seefar | — | 3-4 years | https://reliefweb.int/node/4237988 |
 | 2026-12-25 | 2026-11-07 | Liberia-Based Sectoral and Technical Experts and Trainers | STOOS CONSULTING | Liberia | 5-9 years | https://reliefweb.int/node/4237382 |
 | 2026-12-25 | 2026-11-07 | Haiti-Based Sectoral and Technical Experts and Trainers | STOOS CONSULTING | Haiti | 5-9 years | https://reliefweb.int/node/4237381 |
 | 2026-12-25 | 2026-11-07 | Cambodia-Based Sectoral and Technical Experts and Trainers | STOOS CONSULTING | Cambodia | 5-9 years | https://reliefweb.int/node/4237380 |
 | 2026-12-25 | 2026-11-07 | Myanmar-Based Sectoral and Technical Experts and Trainers | STOOS CONSULTING | Myanmar | 5-9 years | https://reliefweb.int/node/4237379 |
+| 2026-12-25 | 2026-11-06 | Monitoring Officer - Roster | Seefar | — | 3-4 years | https://reliefweb.int/node/4237218 |
+| 2026-12-25 | 2026-11-06 | Counsellor - Roster | Seefar | — | 3-4 years | https://reliefweb.int/node/4237217 |
+| 2026-12-25 | 2026-11-06 | Social Media Officer – Roster | Seefar | — | 3-4 years | https://reliefweb.int/node/4237216 |
+| 2026-12-26 | 2026-12-21 | Protection Manager (Women’s Protection and Empowerment) | International Rescue Committee | Syrian Arab Republic | 5-9 years | https://reliefweb.int/node/4243769 |
+| 2026-12-26 | 2026-12-17 | EOD Specialist | CTG (Committed To Good) | Somalia | 10+ years | https://reliefweb.int/node/4243277 |
+| 2026-12-26 | 2026-12-16 | Programme Assistant | UN Human Settlements Program | Sierra Leone | 3-4 years | https://reliefweb.int/node/4242950 |
+| 2026-12-26 | 2026-12-16 | GIS and Programme Assistant | UN Human Settlements Program | Sierra Leone | 3-4 years | https://reliefweb.int/node/4242948 |
+| 2026-12-26 | 2026-12-15 | Health and Nutrition Programs Manager | Hand in Hand for Aid and Development | Syrian Arab Republic | 5-9 years | https://reliefweb.int/node/4242814 |
 | 2026-12-26 | 2026-11-26 | REFERENT.E GENRE, DIVERSITE, INCLUSION ET PROTECTION - FRANCE | Action contre la Faim France | Montreuil, France | 3-4 years | https://reliefweb.int/node/4240148 |
 | 2026-12-26 | 2026-11-25 | Senior HR Officer | Terre des hommes | Jordan | 5-9 years | https://reliefweb.int/node/4240031 |
 | 2026-12-26 | 2026-09-29 | Tupande Senior Quality Assurance Supervisor (Fixed-term) | One Acre Fund | Kenya | 3-4 years | https://reliefweb.int/node/4231881 |
+| 2026-12-27 | 2026-12-21 | Measurement, Evaluation, Technology, Accountability & Learning (METAL) Unit Coordinator - Damascus | International Rescue Committee | Syrian Arab Republic | 5-9 years | https://reliefweb.int/node/4243803 |
+| 2026-12-27 | 2026-12-21 | Project Manager – Health and Integrated Protection (Internal Only) | International Rescue Committee | Syrian Arab Republic | 5-9 years | https://reliefweb.int/node/4243791 |
+| 2026-12-27 | 2026-12-17 | Gerente de Protección - Edo. Sucre. | Danish Refugee Council | Venezuela (Bolivarian Republic of) | 3-4 years | https://reliefweb.int/node/4243303 |
+| 2026-12-27 | 2026-12-17 | Coordinateur des Partenariats | DanChurchAid | Democratic Republic of the Congo | 5-9 years | https://reliefweb.int/node/4243285 |
+| 2026-12-27 | 2026-12-17 | Health Assistant - Raqqa | World Vision | Syrian Arab Republic | 3-4 years | https://reliefweb.int/node/4243204 |
+| 2026-12-27 | 2026-12-17 | Reporting Officer - Damascus | World Vision | Syrian Arab Republic | 3-4 years | https://reliefweb.int/node/4243202 |
+| 2026-12-27 | 2026-12-16 | Coordinateur.rice formations métiers | Bioforce | Senegal | 5-9 years | https://reliefweb.int/node/4242426 |
 | 2026-12-27 | 2026-12-14 | Supply Chain Manager | Village Health Works | Burundi | 5-9 years | https://reliefweb.int/node/4242575 |
 | 2026-12-27 | 2026-12-09 | CDDU - SYRIA - Medical coordinator | La Chaîne de l'Espoir | Syrian Arab Republic | 5-9 years | https://reliefweb.int/node/4241921 |
 | 2026-12-27 | 2026-12-09 | CDDU - SYRIA - Administrative finance and HR Coordinator | La Chaîne de l'Espoir | Syrian Arab Republic | 5-9 years | https://reliefweb.int/node/4241920 |
 | 2026-12-27 | 2026-12-09 | CDDU - AFGHANISTAN - Program Coordinator | La Chaîne de l'Espoir | Afghanistan | 5-9 years | https://reliefweb.int/node/4241914 |
 | 2026-12-27 | 2026-12-04 | Grants Manager Ethiopia Addis Ababa | Norwegian Refugee Council | Ethiopia | 5-9 years | https://reliefweb.int/node/4241407 |
+| 2026-12-28 | 2026-12-22 | 24562 Information and Communications Technology (ICT) Officer (P) | International Organization for Migration | Cameroon | 3-4 years | https://reliefweb.int/node/4243912 |
+| 2026-12-28 | 2026-12-21 | Internal Control Officer | INTERSOS | Nigeria | 3-4 years | https://reliefweb.int/node/4243782 |
+| 2026-12-28 | 2026-12-16 | Head of Area Office - NWS | CARE | Syrian Arab Republic | 10+ years | https://reliefweb.int/node/4242913 |
+| 2026-12-28 | 2026-12-15 | Animateurs communautaires | Société de Développement International | Democratic Republic of the Congo | 10+ years | https://reliefweb.int/node/4242875 |
 | 2026-12-28 | 2026-12-15 | Internal Communications Advisor | Médecins Sans Frontières | Kenya | 5-9 years | https://reliefweb.int/node/4242839 |
 | 2026-12-28 | 2026-12-13 | BLOOM Program Director - Ukraine | Prosper Global | Ukraine | 10+ years | https://reliefweb.int/node/4242475 |
 | 2026-12-28 | 2026-12-11 | Consultancy services for Assessment of Psychosocial Support Pathways during and after Rehabilitation for Survivors of EO and EWIPA and Their Families | Danish Refugee Council | — | 5-9 years | https://reliefweb.int/node/4242381 |
@@ -1054,12 +977,19 @@ Open postings only (date.closing >= 2026-12-15). Unique jobs: 776.
 | 2026-12-28 | 2026-12-10 | Country MEAL Specialist | Feed the Children | Kenya | N/A | https://reliefweb.int/node/4242140 |
 | 2026-12-28 | 2026-11-30 | Sudan Country Director - Sudan | MedGlobal | Sudan | 5-9 years | https://reliefweb.int/node/4240491 |
 | 2026-12-28 | 2026-09-08 | Lebanon National Reference Group (NRG) Coordinator | Trócaire | Lebanon | 5-9 years | https://reliefweb.int/node/4228910 |
+| 2026-12-29 | 2026-12-16 | Manager, Donor Experience | Habitat for Humanity | United States of America | 3-4 years | https://reliefweb.int/node/4242882 |
 | 2026-12-29 | 2026-12-15 | RFP-SDN-KRT-26-043-Consultancy for Protection Advocacy | Danish Refugee Council | — | 3-4 years | https://reliefweb.int/node/4242828 |
+| 2026-12-29 | 2026-12-15 | Finance & Administration Manager (Syria) | Center for Civilians in Conflict | Syrian Arab Republic | 10+ years | https://reliefweb.int/node/4242768 |
 | 2026-12-29 | 2026-12-14 | Senior Business Development Specialist EMEA | Catholic Relief Services | — | 10+ years | https://reliefweb.int/node/4242500 |
 | 2026-12-29 | 2026-12-11 | ICT SUPERVISOR APPLICATION SUPPORT | MSF - Holland | Kenya | 3-4 years | https://reliefweb.int/node/4242358 |
 | 2026-12-29 | 2026-12-11 | BIOMED TECHNICIAN | MSF - Holland | Kenya | 3-4 years | https://reliefweb.int/node/4242354 |
 | 2026-12-29 | 2026-12-09 | Group Savings and Loans, Business Planning and Income-Generating Activity Support Consultancy under the GROW Project, West Pokot County | European Committee for Agricultural Training | Kenya | 3-4 years | https://reliefweb.int/node/4241909 |
 | 2026-12-29 | 2026-09-29 | Medical Coordinator (F/M) - Afghanistan | Médecins du Monde | Afghanistan | 3-4 years | https://reliefweb.int/node/4231785 |
+| 2026-12-30 | 2026-12-21 | Protection Coordinator - Nigeria | INTERSOS | Nigeria | 5-9 years | https://reliefweb.int/node/4243800 |
+| 2026-12-30 | 2026-12-20 | Livelihoods Field Officer - Aldana | World Vision | Syrian Arab Republic | 3-4 years | https://reliefweb.int/node/4243670 |
+| 2026-12-30 | 2026-12-20 | Community Support Desk Officer (3) - Ar-Raqqa, Aldana, Damascus | World Vision | Syrian Arab Republic | 0-2 years | https://reliefweb.int/node/4243669 |
+| 2026-12-30 | 2026-12-17 | Project Officer | Catalyste+ | Philippines | 3-4 years | https://reliefweb.int/node/4243129 |
+| 2026-12-30 | 2026-12-15 | Request For Proposal for Payroll and Tax consulting services - Kenya | Tiko | Kenya | 5-9 years | https://reliefweb.int/node/4242826 |
 | 2026-12-30 | 2026-12-11 | REQUEST FOR PROPOSAL FOR CONSULTANCY TO CONDUCT THE KBEST MIDLINE ASSESSMENT (DATA COLLECTION AND ANALYSIS) | Colleges and Institutes Canada | Kenya | 5-9 years | https://reliefweb.int/node/4242373 |
 | 2026-12-30 | 2026-12-10 | Senior Director of Strategy, Investment & Innovation - Multiple Locations | Prosper Global | Belgium, Colombia, France, Kenya, Netherlands, United Kingdom of Great Britain and Northern Ireland, United States of America | 10+ years | https://reliefweb.int/node/4242142 |
 | 2026-12-30 | 2026-12-09 | ASISTENTE DE PROTECCIÓN Caracas - Distrito Capital | Agency for Technical Cooperation and Development | Venezuela (Bolivarian Republic of) | 0-2 years | https://reliefweb.int/node/4242020 |
@@ -1072,6 +1002,35 @@ Open postings only (date.closing >= 2026-12-15). Unique jobs: 776.
 | 2026-12-30 | 2026-11-17 | National Fsal Sector Co-Coordinator | IHH | Syrian Arab Republic | 5-9 years | https://reliefweb.int/node/4238618 |
 | 2026-12-30 | 2026-10-05 | Zambia Field Operations & Performance Specialist (Fixed-Term) | One Acre Fund | Zambia | 3-4 years | https://reliefweb.int/node/4232583 |
 | 2026-12-30 | 2025-11-19 | Project Manager | Partners in Health | Liberia | 5-9 years | https://reliefweb.int/node/4187353 |
+| 2026-12-31 | 2026-12-18 | Senior Project Officer (Onsite - Arua, Uganda) | Strategic Initiative for Women in the Horn of Africa | Uganda | 5-9 years | https://reliefweb.int/node/4243468 |
+| 2026-12-31 | 2026-12-18 | 24061 Head of Programmes (P) | International Organization for Migration | Burundi | 5-9 years | https://reliefweb.int/node/4243456 |
+| 2026-12-31 | 2026-12-18 | 24276 Programme Officer (Migration, Environment, and Climate Change) (P) | International Organization for Migration | Madagascar | 5-9 years | https://reliefweb.int/node/4243455 |
+| 2026-12-31 | 2026-12-18 | 24459 Senior Programme Coordinator (Identity and Border Management (IBM)) (P) | International Organization for Migration | Fiji | 5-9 years | https://reliefweb.int/node/4243424 |
+| 2026-12-31 | 2026-12-17 | Venezuela: Líder de Administración y Finanzas (Caracas) | Cruz Roja Venezolana | Venezuela (Bolivarian Republic of) | 3-4 years | https://reliefweb.int/node/4243370 |
+| 2026-12-31 | 2026-12-17 | Venezuela: Oficial de Contabilidad (Caracas) | Cruz Roja Venezolana | Venezuela (Bolivarian Republic of) | 3-4 years | https://reliefweb.int/node/4243365 |
+| 2026-12-31 | 2026-12-17 | Chargé.e de Finance pour l’Afrque Centrale, basé.e à Bangui ou Dakar. | IMPACT Initiatives | Central African Republic, Senegal | 3-4 years | https://reliefweb.int/node/4243329 |
+| 2026-12-31 | 2026-12-17 | Associate Research Manager for Syria, based in Damascus | IMPACT Initiatives | Syrian Arab Republic | 5-9 years | https://reliefweb.int/node/4243304 |
+| 2026-12-31 | 2026-12-17 | Venezuela: Oficial de Seguridad Operacional (Caracas) | Cruz Roja Venezolana | Venezuela (Bolivarian Republic of) | 3-4 years | https://reliefweb.int/node/4243283 |
+| 2026-12-31 | 2026-12-16 | Venezuela: Adjunto/a de Operaciones – Respuesta a Terremoto (Caracas) | Cruz Roja Venezolana | Venezuela (Bolivarian Republic of) | 3-4 years | https://reliefweb.int/node/4243108 |
+| 2026-12-31 | 2026-12-16 | Venezuela: Oficial de PMER (Caracas) | Cruz Roja Venezolana | Venezuela (Bolivarian Republic of) | 3-4 years | https://reliefweb.int/node/4243107 |
+| 2026-12-31 | 2026-12-16 | Venezuela: Asistente Administrativo (Caracas) | Cruz Roja Venezolana | Venezuela (Bolivarian Republic of) | 3-4 years | https://reliefweb.int/node/4243106 |
+| 2026-12-31 | 2026-12-16 | Venezuela: Asistente de Medios de Vida (Caracas) | Cruz Roja Venezolana | Venezuela (Bolivarian Republic of) | 3-4 years | https://reliefweb.int/node/4243105 |
+| 2026-12-31 | 2026-12-16 | Head of Programme Support Unit South Sudan Juba | Norwegian Refugee Council | South Sudan | 5-9 years | https://reliefweb.int/node/4243102 |
+| 2026-12-31 | 2026-12-16 | Venezuela: Auxiliar de Participación Comunitaria (Caracas) | Cruz Roja Venezolana | Venezuela (Bolivarian Republic of) | 3-4 years | https://reliefweb.int/node/4243101 |
+| 2026-12-31 | 2026-12-16 | Venezuela: Psicólogo (Caracas) | Cruz Roja Venezolana | Venezuela (Bolivarian Republic of) | 3-4 years | https://reliefweb.int/node/4243098 |
+| 2026-12-31 | 2026-12-16 | Venezuela: Coordinador-a de Apoyo Técnico (Caracas) | Cruz Roja Venezolana | Venezuela (Bolivarian Republic of) | 3-4 years | https://reliefweb.int/node/4243097 |
+| 2026-12-31 | 2026-12-16 | Venezuela: Asistente de Gestión del Riesgo de Desastres (Guasdualito) | Cruz Roja Venezolana | Venezuela (Bolivarian Republic of) | 3-4 years | https://reliefweb.int/node/4243095 |
+| 2026-12-31 | 2026-12-16 | Venezuela: Asistente de Gestión del Riesgo de Desastres (Caracas) | Cruz Roja Venezolana | Venezuela (Bolivarian Republic of) | 3-4 years | https://reliefweb.int/node/4243093 |
+| 2026-12-31 | 2026-12-16 | PROJECT DEVELOPMENT INTERN _NAIROBI | Agency for Technical Cooperation and Development | Kenya | N/A | https://reliefweb.int/node/4243015 |
+| 2026-12-31 | 2026-12-16 | Country Representative – Lebanon | Habitat for Humanity | Lebanon | 5-9 years | https://reliefweb.int/node/4243009 |
+| 2026-12-31 | 2026-12-16 | Program Officer- Partnerships | ActionAid | — | 0-2 years | https://reliefweb.int/node/4242952 |
+| 2026-12-31 | 2026-12-16 | Technical Director, Strategic Research & Evidence | World Vision | Armenia, Costa Rica, Georgia, Kenya, United Kingdom of Great Britain and Northern Ireland, United States of America, Zimbabwe | 5-9 years | https://reliefweb.int/node/4242944 |
+| 2026-12-31 | 2026-12-16 | MARKET SYSTEMS TECHNICAL COORDINATOR | Oxfam | Syrian Arab Republic | 5-9 years | https://reliefweb.int/node/4242921 |
+| 2026-12-31 | 2026-12-15 | Human Resources Officer | Chemonics | Nigeria | 5-9 years | https://reliefweb.int/node/4242857 |
+| 2026-12-31 | 2026-12-15 | Especialista en Salud y Nutrición Comunitaria | GOAL | Honduras | 5-9 years | https://reliefweb.int/node/4242853 |
+| 2026-12-31 | 2026-12-15 | MHPSS Officer - Ankara | International Network For Aid Relief and Assistance | Türkiye | 3-4 years | https://reliefweb.int/node/4242810 |
+| 2026-12-31 | 2026-12-15 | Midline Evaluation Misereor Youth Development and Livelihoods Kismayu | American Friends Service Committee | Kenya, Somalia | 5-9 years | https://reliefweb.int/node/4242795 |
+| 2026-12-31 | 2026-12-15 | RACIDA – Nutrition Officer Terms of Reference (TOR)/JD | Rural Agency for Community Development and Assistance | Kenya | 3-4 years | https://reliefweb.int/node/4242752 |
 | 2026-12-31 | 2026-12-14 | FINANCE AND OPERATIONS MANAGER | Habitat for Humanity | Kenya | 5-9 years | https://reliefweb.int/node/4242566 |
 | 2026-12-31 | 2026-12-14 | Stagiaire – Appui au département des ressources techniques (stage de 6 mois) | Action Education | France | 0-2 years | https://reliefweb.int/node/4242563 |
 | 2026-12-31 | 2026-12-13 | Programme Supervisor | Humanity & Inclusion | occupied Palestinian territory | 5-9 years | https://reliefweb.int/node/4242479 |
@@ -1172,6 +1131,7 @@ Open postings only (date.closing >= 2026-12-15). Unique jobs: 776.
 | 2026-12-31 | 2026-09-18 | Storekeeper / Assistant Storekeeper | CTG (Committed To Good) | Pakistan | 3-4 years | https://reliefweb.int/node/4230463 |
 | 2026-12-31 | 2026-09-18 | Procurement Associate / Procurement Assistant | CTG (Committed To Good) | Pakistan | 5-9 years | https://reliefweb.int/node/4230462 |
 | 2026-12-31 | 2026-09-11 | National Technical Expert | Expertise France | Burundi | 5-9 years | https://reliefweb.int/node/4229471 |
+| 2026-12-31 | 2026-09-11 | Public Relations and Communication Officer | Adventist Development and Relief Agency International | Somalia | 5-9 years | https://reliefweb.int/node/4229444 |
 | 2026-12-31 | 2026-09-02 | EOD Diver Technical Advisor & Senior Mentor (Reserve Pool) | HAMAP Humanitaire | Ukraine | 3-4 years | https://reliefweb.int/node/4228063 |
 | 2026-12-31 | 2026-09-01 | Shelter Project Manager, Generic | Medair | — | 3-4 years | https://reliefweb.int/node/4227831 |
 | 2026-12-31 | 2026-09-01 | Health Project Manager, Generic | Medair | — | 3-4 years | https://reliefweb.int/node/4227830 |
@@ -1195,16 +1155,36 @@ Open postings only (date.closing >= 2026-12-15). Unique jobs: 776.
 | 2026-12-31 | 2025-01-09 | National Intern (full- or part-time) | Peace Brigades International | Kathmandu, Nepal | 0-2 years | https://reliefweb.int/node/4123686 |
 | 2026-12-31 | 2023-09-28 | Events and Campaigns Coordinator | Latin American Foundation for the Future | Cusco, Peru | 0-2 years | https://reliefweb.int/node/4001165 |
 | 2026-12-31 | 2023-09-28 | Fundraising Coordinator | Latin American Foundation for the Future | Cusco, Peru | 0-2 years | https://reliefweb.int/node/4001164 |
+| 2027-01-01 | 2026-12-18 | Shelter & Settlements and Infrastructure Advisor | Danish Refugee Council | — | 5-9 years | https://reliefweb.int/node/4243543 |
+| 2027-01-01 | 2026-12-17 | Senior Project Associate | International Organization for Migration | Philippines | 3-4 years | https://reliefweb.int/node/4243203 |
+| 2027-01-01 | 2026-12-16 | Mid-Term Evaluation Armenia | Sign of Hope | Armenia | 5-9 years | https://reliefweb.int/node/4243039 |
+| 2027-01-01 | 2026-12-16 | IT Service Desk Analyst II | Habitat for Humanity | United States of America | 3-4 years | https://reliefweb.int/node/4242876 |
 | 2027-01-01 | 2026-12-15 | Senior Director - Global Village | Habitat for Humanity | United States of America | 5-9 years | https://reliefweb.int/node/4242441 |
 | 2027-01-01 | 2026-12-11 | Supply Chain Officer | Danish Refugee Council | Tunisia | 3-4 years | https://reliefweb.int/node/4242370 |
 | 2027-01-01 | 2026-12-11 | HR Officer | Danish Refugee Council | Tunisia | 3-4 years | https://reliefweb.int/node/4242369 |
 | 2027-01-01 | 2026-12-03 | Data Coordinator | International Rescue Committee | United States of America | 0-2 years | https://reliefweb.int/node/4241246 |
-| 2027-01-01 | 2026-12-02 | Director, Technical Assistance & Innovation | Habitat for Humanity | United States of America | 5-9 years | https://reliefweb.int/node/4240788 |
+| 2027-01-02 | 2026-12-21 | Responsable médical de cellule F/H | Médecins Sans Frontières | France | 5-9 years | https://reliefweb.int/node/4243836 |
+| 2027-01-02 | 2026-12-16 | Vocational Education Engineering Advisor | Deutsche Gesellschaft für Internationale Zusammenarbeit (GIZ) GmbH | Syrian Arab Republic | 5-9 years | https://reliefweb.int/node/4243004 |
 | 2027-01-02 | 2026-12-15 | Field programme support officer, p4 | UN Relief and Works Agency for Palestine Refugees in the Near East | Syrian Arab Republic | 5-9 years | https://reliefweb.int/node/4242761 |
 | 2027-01-02 | 2026-12-11 | Senior Procurement Specialist and Procurement Specialist - Latin America | DT Global | Bolivia (Plurinational State of), Ecuador, Guatemala, Honduras, Suriname | 10+ years | https://reliefweb.int/node/4242328 |
 | 2027-01-02 | 2026-12-11 | Senior Procurement Specialist and Procurement Specialist - Solomon Islands | DT Global | Solomon Islands | 5-9 years | https://reliefweb.int/node/4242323 |
 | 2027-01-02 | 2026-12-03 | Pooling - Consultant: GIS and Spatial Data Specialist - Manila/Davao (Filipino Nationals Only) | Acción contra el Hambre España | Philippines | 3-4 years | https://reliefweb.int/node/4241066 |
 | 2027-01-02 | 2026-12-03 | Pooling - Consultant: Lead EO and Remote Sensing Expert - Manila/Davao (Filipino Nationals Only) | Acción contra el Hambre España | Philippines | 3-4 years | https://reliefweb.int/node/4241065 |
+| 2027-01-03 | 2026-12-22 | 24547 Senior Programme Coordinator (Transition and Recovery) (P) | International Organization for Migration | Somalia | 5-9 years | https://reliefweb.int/node/4243913 |
+| 2027-01-03 | 2026-12-21 | NTS/EORE Team Leader - Hasakah - قائد فريق التوعية بمخاطر الألغام والمسح الغير تقني - الحسكة | DanChurchAid | Syrian Arab Republic | 0-2 years | https://reliefweb.int/node/4243819 |
+| 2027-01-03 | 2026-12-21 | NTS/EORE Team Leader - Raqqa - قائد فريق التوعية بمخاطر الألغام والمسح الغير تقني - الرقة | DanChurchAid | Syrian Arab Republic | 0-2 years | https://reliefweb.int/node/4243817 |
+| 2027-01-03 | 2026-12-21 | NTS/EORE Team Leader - Latakia - قائد فريق التوعية بمخاطر الألغام والمسح الغير تقني - اللاذقية | DanChurchAid | Syrian Arab Republic | 0-2 years | https://reliefweb.int/node/4243814 |
+| 2027-01-03 | 2026-12-21 | NTS/EORE Team Member - Latakia - عضو فريق التوعية بمخاطر الألغام والمسح الغير تقني - اللاذقية | DanChurchAid | Syrian Arab Republic | 0-2 years | https://reliefweb.int/node/4243811 |
+| 2027-01-03 | 2026-12-21 | NTS/EORE Team Member - Hasakah - عضو فريق التوعية بمخاطر الألغام والمسح الغير تقني - الحسكة | DanChurchAid | Syrian Arab Republic | 0-2 years | https://reliefweb.int/node/4243809 |
+| 2027-01-03 | 2026-12-21 | NTS/EORE Team Member - Raqqa - عضو فريق التوعية بمخاطر الألغام والمسح الغير تقني - الرقة | DanChurchAid | Syrian Arab Republic | 0-2 years | https://reliefweb.int/node/4243808 |
+| 2027-01-03 | 2026-12-21 | Technical Coordinator, Public Health (Chiang Mai based) | Asian Disaster Preparedness Center | Thailand | 0-2 years | https://reliefweb.int/node/4243755 |
+| 2027-01-03 | 2026-12-18 | Advocacy and Communications Manager | Danish Refugee Council | Sudan | 5-9 years | https://reliefweb.int/node/4243538 |
+| 2027-01-03 | 2026-12-18 | Corporate Priority Strategic Coordinator (Maternity Cover) | Tearfund | — | 3-4 years | https://reliefweb.int/node/4243504 |
+| 2027-01-03 | 2026-12-17 | COORDINADOR DE CONSORCIO / MULTIPAIS | Humanity & Inclusion | Honduras, Peru | 10+ years | https://reliefweb.int/node/4243383 |
+| 2027-01-03 | 2026-12-17 | Team Leader Face to Face - Suisse Romande | Médecins Sans Frontières en Suisse | Switzerland | 0-2 years | https://reliefweb.int/node/4243241 |
+| 2027-01-03 | 2026-12-17 | MA Adviser to the Protection Cluster and HMA Chief of Party (M/F/X), Jordan | Humanity & Inclusion | Jordan | 5-9 years | https://reliefweb.int/node/4243231 |
+| 2027-01-03 | 2026-12-16 | Security Officer | Expertise France | Lebanon | 5-9 years | https://reliefweb.int/node/4243053 |
+| 2027-01-03 | 2026-12-15 | Projektmanager*in Humanitäre Hilfe in Teilzeit für 14 Monate | AWO International | Germany | N/A | https://reliefweb.int/node/4242770 |
 | 2027-01-03 | 2026-12-14 | Head of Programme - Chad | Danish Refugee Council | Chad | 5-9 years | https://reliefweb.int/node/4242680 |
 | 2027-01-03 | 2026-12-13 | Ocean Monitoring and Technical Assistant | Pacific Community | Fiji | 0-2 years | https://reliefweb.int/node/4242489 |
 | 2027-01-03 | 2026-12-11 | Chief of Staff - KE (Kenya Nationals Only) | JSI | Kenya | 5-9 years | https://reliefweb.int/node/4242432 |
@@ -1217,12 +1197,35 @@ Open postings only (date.closing >= 2026-12-15). Unique jobs: 776.
 | 2027-01-03 | 2026-12-04 | MALARIA TECHNICAL ADVISOR II | Catholic Relief Services | — | 5-9 years | https://reliefweb.int/node/4241419 |
 | 2027-01-03 | 2026-12-04 | Grants & reporting officer (jpo) mali | Terre des hommes | Mali | 0-2 years | https://reliefweb.int/node/4241408 |
 | 2027-01-03 | 2026-12-03 | Nature-Based Solutions (NbS) Consortia Coordinator | Danish Refugee Council | — | 5-9 years | https://reliefweb.int/node/4241192 |
+| 2027-01-03 | 2026-12-02 | Oficial MEAL - Santa Bárbara. Edo. Zulia. (Republicado) | Danish Refugee Council | Venezuela (Bolivarian Republic of) | 0-2 years | https://reliefweb.int/node/4241037 |
 | 2027-01-03 | 2026-11-27 | Risk-informed Early Action Partnership (REAP) - Consultant Roster | International Federation of Red Cross and Red Crescent Societies | — | N/A | https://reliefweb.int/node/4240253 |
 | 2027-01-03 | 2026-11-11 | 4 Field Officers (MPCA) - BARMM (Filipino Nationals Only) | Acción contra el Hambre España | Philippines | 0-2 years | https://reliefweb.int/node/4237883 |
 | 2027-01-03 | 2026-10-12 | Rwanda Senior Networks Technician | One Acre Fund | Rwanda | 3-4 years | https://reliefweb.int/node/4233637 |
 | 2027-01-03 | 2026-10-12 | Rwanda Audit Compliance Specialist (Fixed-term) | One Acre Fund | Rwanda | 3-4 years | https://reliefweb.int/node/4233634 |
 | 2027-01-03 | 2026-10-06 | Chargé·e de projets CDI (H/F) | Plan International | France | 3-4 years | https://reliefweb.int/node/4232895 |
 | 2027-01-03 | 2026-10-05 | Rwanda Master Data and Integration Specialist (Fixed-term) | One Acre Fund | Rwanda | 3-4 years | https://reliefweb.int/node/4232585 |
+| 2027-01-04 | 2026-12-21 | Call for expression of interest: Digital Skills Trainer (Consultancy) | Sightsavers | Kenya | 3-4 years | https://reliefweb.int/node/4243863 |
+| 2027-01-04 | 2026-12-21 | Consultancy to research and evidence | War Child Alliance | Netherlands | 5-9 years | https://reliefweb.int/node/4243853 |
+| 2027-01-04 | 2026-12-21 | Climate Resilience Technical Expert | Save the Children | Thailand | 5-9 years | https://reliefweb.int/node/4243823 |
+| 2027-01-04 | 2026-12-21 | MEAL Assistant (Monitoring, Evaluation, Accountability, and Learning) | Save the Children | Thailand | 0-2 years | https://reliefweb.int/node/4243821 |
+| 2027-01-04 | 2026-12-21 | Admin Officer-National-Damascus | Save the Children | Syrian Arab Republic | 5-9 years | https://reliefweb.int/node/4243807 |
+| 2027-01-04 | 2026-12-21 | Government Liaison Manager-National-Damascus | Save the Children | Syrian Arab Republic | 5-9 years | https://reliefweb.int/node/4243806 |
+| 2027-01-04 | 2026-12-21 | Executive Assistant-National-Damascus | Save the Children | Syrian Arab Republic | 5-9 years | https://reliefweb.int/node/4243805 |
+| 2027-01-04 | 2026-12-21 | Senior Finance Officer ( Re-advertised) | REACH Initiative | Syrian Arab Republic | 5-9 years | https://reliefweb.int/node/4243748 |
+| 2027-01-04 | 2026-12-21 | Project Manager, UNHCR - Livelihood (Alexandria) | Plan International | Egypt | 3-4 years | https://reliefweb.int/node/4243741 |
+| 2027-01-04 | 2026-12-21 | UNHCR Child Protection Project Manager (Cairo) | Plan International | Egypt | 3-4 years | https://reliefweb.int/node/4243740 |
+| 2027-01-04 | 2026-12-21 | Project Manager, Cairo Culinary Training Programme – DAPP | Plan International | Egypt | 5-9 years | https://reliefweb.int/node/4243739 |
+| 2027-01-04 | 2026-12-20 | Reporting, Compliance & Budgeting Coordinator - Damascus, Head Office | Oxfam | Syrian Arab Republic | 5-9 years | https://reliefweb.int/node/4243662 |
+| 2027-01-04 | 2026-12-18 | Country Director Afghanistan | Norwegian People's Aid | Afghanistan | 10+ years | https://reliefweb.int/node/4243482 |
+| 2027-01-04 | 2026-12-18 | Remote voluntary internships in Humanitarian Knowledge Management | Shelter Centre | — | N/A | https://reliefweb.int/node/4243474 |
+| 2027-01-04 | 2026-12-17 | Deputy Team Leader – UAE Government Engagement | Magenta FZE | United Arab Emirates | 10+ years | https://reliefweb.int/node/4243369 |
+| 2027-01-04 | 2026-12-17 | Chargé.e pédagogique sénior – Éducation et orientation (offre nationale) | Bibliothèques Sans Frontières | Chad | 5-9 years | https://reliefweb.int/node/4243330 |
+| 2027-01-04 | 2026-12-17 | Human trafficking into cyber-scam centres in South East Asia: An assessment of online recruitment targeting Ethiopians. | International Organization for Migration | — | 5-9 years | https://reliefweb.int/node/4243278 |
+| 2027-01-04 | 2026-12-17 | MHPSS Senior Specialist | War Child Alliance | — | 5-9 years | https://reliefweb.int/node/4243208 |
+| 2027-01-04 | 2026-12-16 | Subgerente de Preparación y Respuesta Humanitaria | Plan International | Dominican Republic | 5-9 years | https://reliefweb.int/node/4243116 |
+| 2027-01-04 | 2026-12-16 | Data Collectors | DT Global | Philippines | 0-2 years | https://reliefweb.int/node/4242959 |
+| 2027-01-04 | 2026-12-14 | Assistant(e) administratif(ve) et comptable | Société de Développement International | Democratic Republic of the Congo | 10+ years | https://reliefweb.int/node/4242704 |
+| 2027-01-04 | 2026-12-14 | Animateur / Animatrice de terrain | Société de Développement International | Democratic Republic of the Congo | 10+ years | https://reliefweb.int/node/4242703 |
 | 2027-01-04 | 2026-12-13 | L&D Partner | Médecins Sans Frontières en Suisse | Switzerland | 3-4 years | https://reliefweb.int/node/4242469 |
 | 2027-01-04 | 2026-12-11 | ASISTENTE WASH Caracas | Agency for Technical Cooperation and Development | Venezuela (Bolivarian Republic of) | 0-2 years | https://reliefweb.int/node/4242429 |
 | 2027-01-04 | 2026-12-11 | Manager Business Processes & Solutions - Supply Chain | Welthungerhilfe | Germany | 0-2 years | https://reliefweb.int/node/4242398 |
@@ -1239,19 +1242,58 @@ Open postings only (date.closing >= 2026-12-15). Unique jobs: 776.
 | 2027-01-04 | 2026-12-04 | Site and research manager -goualougo | Wildlife Conservation Society | Congo | 5-9 years | https://reliefweb.int/node/4241339 |
 | 2027-01-04 | 2026-12-04 | Chief Of Party - Global Fund Project | World Vision | Central African Republic | 10+ years | https://reliefweb.int/node/4241332 |
 | 2027-01-04 | 2026-11-03 | Specialist, PM | International Medical Corps | United States of America | 5-9 years | https://reliefweb.int/node/4236837 |
+| 2027-01-05 | 2026-12-18 | Regional Technical Specialist Economic Inclusion - CESAN Division | Humanity & Inclusion | — | 5-9 years | https://reliefweb.int/node/4243416 |
+| 2027-01-05 | 2026-12-18 | Regional Technical Specialist Disability Inclusion - CESAN Division | Humanity & Inclusion | — | 5-9 years | https://reliefweb.int/node/4243415 |
+| 2027-01-05 | 2026-12-18 | Senior Regional Supply Officer - CESAN Division | Humanity & Inclusion | — | 5-9 years | https://reliefweb.int/node/4243414 |
+| 2027-01-05 | 2026-12-18 | Regional Senior Finance Officer - CESAN Division | Humanity & Inclusion | — | 5-9 years | https://reliefweb.int/node/4243413 |
+| 2027-01-05 | 2026-12-18 | Regional Compliance and Audit Officer - CESAN Division | Humanity & Inclusion | — | 5-9 years | https://reliefweb.int/node/4243411 |
+| 2027-01-05 | 2026-12-17 | International Programme Coordinator | Catholic Agency for Overseas Development | United Kingdom of Great Britain and Northern Ireland | 5-9 years | https://reliefweb.int/node/4243355 |
+| 2027-01-05 | 2026-12-17 | Conservation Law Enforcement Advisor | Wildlife Conservation Society | Uganda | 10+ years | https://reliefweb.int/node/4243269 |
+| 2027-01-05 | 2026-12-16 | Skills Development and Partnerships Coordinator | DT Global | Philippines | 5-9 years | https://reliefweb.int/node/4242972 |
+| 2027-01-05 | 2026-12-16 | Education and Partnerships Coordinator | DT Global | Philippines | 5-9 years | https://reliefweb.int/node/4242961 |
+| 2027-01-05 | 2026-12-16 | Terms of Reference Comprehensive Organisational Readiness Assessment | SOS Children's Villages International | Somalia | 5-9 years | https://reliefweb.int/node/4242939 |
 | 2027-01-05 | 2026-12-15 | Colombia - Servicios de diseño e ilustración para campaña | COOPI - Cooperazione Internazionale | Colombia | 0-2 years | https://reliefweb.int/node/4242771 |
 | 2027-01-05 | 2026-12-15 | Colombia - Experto/a en Campañas de Difusión | COOPI - Cooperazione Internazionale | Colombia | 0-2 years | https://reliefweb.int/node/4242769 |
 | 2027-01-05 | 2026-12-15 | Housing, Land and Property Technical Working Group Coordinator Syria Damascus | Norwegian Refugee Council | Syrian Arab Republic | 3-4 years | https://reliefweb.int/node/4242763 |
 | 2027-01-05 | 2026-12-09 | Head of Finance | Conciliation Resources | United Kingdom of Great Britain and Northern Ireland | 5-9 years | https://reliefweb.int/node/4241995 |
+| 2027-01-05 | 2026-12-02 | Director of Team Coordination | Lifting Hands International | Greece | 0-2 years | https://reliefweb.int/node/4240893 |
 | 2027-01-05 | 2026-09-04 | Senior Portfolio Manager, NTDs | Christian Blind Mission | Cameroon, Central African Republic, Ethiopia, Germany, Kenya, Niger, Nigeria, Togo, Uganda, United Kingdom of Great Britain and Northern Ireland, United Republic of Tanzania, United States of America, Zambia | 10+ years | https://reliefweb.int/node/4228424 |
+| 2027-01-06 | 2026-12-18 | MEL Consultant - Impact reporting | ACAPS | — | 10+ years | https://reliefweb.int/node/4243467 |
+| 2027-01-06 | 2026-12-17 | Grants and Partnerships Manager Colombia | Norwegian Refugee Council | Colombia | 5-9 years | https://reliefweb.int/node/4243335 |
+| 2027-01-06 | 2026-12-17 | Consultant/cabinet/bureau pour la réalisation de l’étude sur la résilience, l’adaptation et la continuité des services de santé dans différents contex | Première Urgence Internationale | Mali | 5-9 years | https://reliefweb.int/node/4243311 |
+| 2027-01-06 | 2026-12-17 | Caseworker (Greek speaker) | Europe Cares | Greece | 0-2 years | https://reliefweb.int/node/4243265 |
+| 2027-01-06 | 2026-12-17 | Consortium Research Consultant | Trócaire | Lebanon | 5-9 years | https://reliefweb.int/node/4243209 |
+| 2027-01-06 | 2026-12-16 | Responsable Subventions et Reporting (Grants Manager) - Tchad | INTERSOS | Chad | 3-4 years | https://reliefweb.int/node/4243017 |
 | 2027-01-06 | 2026-12-15 | ICLA Project Manager North West Syria | Norwegian Refugee Council | Syrian Arab Republic | 3-4 years | https://reliefweb.int/node/4242829 |
 | 2027-01-06 | 2026-12-11 | Food and Market Systems Expert | Welthungerhilfe | Afghanistan | 5-9 years | https://reliefweb.int/node/4242395 |
 | 2027-01-06 | 2026-10-28 | RDC - Responsable département finance - Goma | Solidarités International | Democratic Republic of the Congo | 3-4 years | https://reliefweb.int/node/4236086 |
+| 2027-01-07 | 2026-12-18 | Protection from Violence (Community self protection) Adviser Sudan | Norwegian Refugee Council | Sudan | 5-9 years | https://reliefweb.int/node/4243558 |
+| 2027-01-07 | 2026-12-18 | Finance and Administrative Officer | Legal Action Worldwide | Bangladesh | 3-4 years | https://reliefweb.int/node/4243505 |
+| 2027-01-07 | 2026-12-18 | Programme Coordinator | Legal Action Worldwide | Bangladesh | 3-4 years | https://reliefweb.int/node/4243493 |
+| 2027-01-07 | 2026-12-18 | Coordinateur de Projet - Ebola - H/F | ALIMA | Democratic Republic of the Congo | 3-4 years | https://reliefweb.int/node/4243483 |
+| 2027-01-07 | 2026-12-17 | Strategic Coordination & Performance Manager | Acción contra el Hambre España | Sudan | 5-9 years | https://reliefweb.int/node/4243212 |
+| 2027-01-07 | 2026-12-17 | Monitoring, Evidence, Accountability & Learning Manager Syria | Norwegian Refugee Council | Syrian Arab Republic | 5-9 years | https://reliefweb.int/node/4243173 |
+| 2027-01-07 | 2026-12-16 | Human Resources Manager (National Position) | Nonviolent Peaceforce | Ukraine | 5-9 years | https://reliefweb.int/node/4243061 |
+| 2027-01-07 | 2026-12-16 | Health and Nutrition Specialist | Acción contra el Hambre España | Sudan | 5-9 years | https://reliefweb.int/node/4242919 |
 | 2027-01-07 | 2026-12-15 | Disaster Preparedness Specialist Syria | Norwegian Refugee Council | Syrian Arab Republic | 5-9 years | https://reliefweb.int/node/4242760 |
 | 2027-01-07 | 2026-12-09 | ADJOINT.E DIRECTEUR.TRICE PROGRAMMES - MADAGASCAR | Action contre la Faim France | Antananarivo, Madagascar | 5-9 years | https://reliefweb.int/node/4241844 |
 | 2027-01-07 | 2026-12-08 | Loango Gorilla Programme Manager | Wildlife Conservation Society | Gabon | N/A | https://reliefweb.int/node/4241754 |
 | 2027-01-07 | 2026-12-08 | REFERENT.E GENRE, DIVERSITE, INCLUSION ET PROTECTION - FRANCE | Action contre la Faim France | Montreuil, France | 3-4 years | https://reliefweb.int/node/4241744 |
 | 2027-01-07 | 2026-12-07 | Procurement Specialist | Mines Advisory Group | Syrian Arab Republic | 5-9 years | https://reliefweb.int/node/4241630 |
+| 2027-01-08 | 2026-12-21 | Coordinador/a de Programas | Agency for Technical Cooperation and Development | Venezuela (Bolivarian Republic of) | 3-4 years | https://reliefweb.int/node/4243888 |
+| 2027-01-08 | 2026-12-21 | Blended Finance Advisor, Kenya | DanChurchAid | Kenya | 5-9 years | https://reliefweb.int/node/4243804 |
+| 2027-01-08 | 2026-12-19 | Regional Economic Empowerment Advisor | Plan International Latin America and the Caribbean | Brazil, Colombia, Dominican Republic, Ecuador, El Salvador, Guatemala, Haiti, Honduras, Mexico, Paraguay, Peru | 3-4 years | https://reliefweb.int/node/4243634 |
+| 2027-01-08 | 2026-12-18 | Lead, Innovation Adoption | Habitat for Humanity | United States of America | 5-9 years | https://reliefweb.int/node/4243601 |
+| 2027-01-08 | 2026-12-18 | Country Monitoring, Evaluation, Accountability and Learning (MEAL) Assistant | Geneva Call | Ukraine | 0-2 years | https://reliefweb.int/node/4243472 |
+| 2027-01-08 | 2026-12-18 | Regional Epidemiologist (f/m/x) – Abidjan – MSF Belgium | Médecins Sans Frontières | Côte d'Ivoire | 3-4 years | https://reliefweb.int/node/4243465 |
+| 2027-01-08 | 2026-12-17 | Senior Director of US Policy & Advocacy - Washington D.C. | Prosper Global | United States of America | 10+ years | https://reliefweb.int/node/4243356 |
+| 2027-01-08 | 2026-12-17 | Regional Climate Advisor | Plan International Latin America and the Caribbean | Brazil, Colombia, Dominican Republic, Ecuador, El Salvador, Guatemala, Honduras, Mexico, Paraguay, Peru | 3-4 years | https://reliefweb.int/node/4243315 |
+| 2027-01-08 | 2026-12-17 | Bid Development Lead | Plan International | Kenya | 5-9 years | https://reliefweb.int/node/4243185 |
+| 2027-01-08 | 2026-12-17 | Country Programme Coordinator (Health) - Somalia | Norwegian Red Cross | Somalia | 5-9 years | https://reliefweb.int/node/4243157 |
+| 2027-01-08 | 2026-12-16 | Senior Training Manager - HQ | International NGO Safety Organisation | Netherlands | 3-4 years | https://reliefweb.int/node/4243033 |
+| 2027-01-08 | 2026-12-16 | Gender Coordinator | Diakonie Katastrophenhilfe | Mozambique | 5-9 years | https://reliefweb.int/node/4242953 |
+| 2027-01-08 | 2026-12-15 | Programme Officer - Community Health | SEED Madagascar | Madagascar | 0-2 years | https://reliefweb.int/node/4242779 |
+| 2027-01-08 | 2026-12-15 | Programme Manager - Community Health | SEED Madagascar | Madagascar | 3-4 years | https://reliefweb.int/node/4242778 |
 | 2027-01-08 | 2026-12-09 | Consultancy for Midterm Review of WWF GEF Climate Resilience Project in Nepal | World Wide Fund For Nature | — | 10+ years | https://reliefweb.int/node/4242052 |
 | 2027-01-08 | 2026-12-09 | ER Doctor for international humanitarian missions | Médecins Sans Frontières | — | 3-4 years | https://reliefweb.int/node/4242038 |
 | 2027-01-08 | 2026-12-09 | Surgeon for International Humanitarian Missions | Médecins Sans Frontières | — | 3-4 years | https://reliefweb.int/node/4242037 |
@@ -1268,8 +1310,20 @@ Open postings only (date.closing >= 2026-12-15). Unique jobs: 776.
 | 2027-01-08 | 2026-11-23 | Senior Conservation Research Assistant (Madagascar) | SEED Madagascar | Madagascar | 0-2 years | https://reliefweb.int/node/4239587 |
 | 2027-01-08 | 2026-11-23 | Programme Officer - Community Health | SEED Madagascar | Madagascar | 0-2 years | https://reliefweb.int/node/4239585 |
 | 2027-01-08 | 2026-11-23 | Programme Manager - Community Health | SEED Madagascar | Madagascar | 3-4 years | https://reliefweb.int/node/4239582 |
+| 2027-01-08 | 2026-11-13 | Senior Finance & Accounting Officer - Tanzania (Tanzania Nationals Only) Re-Advertised | JSI | United Republic of Tanzania | 5-9 years | https://reliefweb.int/node/4238208 |
 | 2027-01-08 | 2026-11-12 | Adjoint·e Directeur.trice Pays Supports - Goma - République Démocratique du Congo | Première Urgence Internationale | Democratic Republic of the Congo | 3-4 years | https://reliefweb.int/node/4238171 |
 | 2027-01-08 | 2026-10-13 | Nigeria Regional Warehouse Coordinator (Fixed-term) | One Acre Fund | Nigeria | 0-2 years | https://reliefweb.int/node/4233808 |
+| 2027-01-09 | 2026-12-18 | Chargé.e des Partenariats Entreprises F/H | Médecins Sans Frontières | France | 5-9 years | https://reliefweb.int/node/4243567 |
+| 2027-01-10 | 2026-12-21 | Deputy Director of Operations for Programme and Development – (Geneva, Switzerland) – Re-advertisement | Geneva Call | Switzerland | 10+ years | https://reliefweb.int/node/4243830 |
+| 2027-01-10 | 2026-12-21 | Deputy People & Workforce Director (f/m/x) – Brussels – MSF Belgium | Médecins Sans Frontières | Belgium | 5-9 years | https://reliefweb.int/node/4243801 |
+| 2027-01-10 | 2026-12-18 | Global Facility Locally Led Response Manager | Diakonie Katastrophenhilfe | Senegal | 5-9 years | https://reliefweb.int/node/4243510 |
+| 2027-01-10 | 2026-12-18 | Integrated Inception Assessment for Danida Programmes in Somalia and South Sudan | Save the Children Denmark | — | 5-9 years | https://reliefweb.int/node/4243459 |
+| 2027-01-10 | 2026-12-18 | Consultancy for Graphic Designing of Two Publications on Digital Inequality in Southeast Asia | Oxfam | — | 5-9 years | https://reliefweb.int/node/4243458 |
+| 2027-01-10 | 2026-12-18 | Consultancy for Copy Editing of Two Publications on Digital Inequality in Southeast Asia | Oxfam | — | 5-9 years | https://reliefweb.int/node/4243412 |
+| 2027-01-10 | 2026-12-17 | Demand planning and Stock Management Program Manager | Médecins Sans Frontières | — | 5-9 years | https://reliefweb.int/node/4243184 |
+| 2027-01-10 | 2026-12-16 | International Team Leader (Roster): Syria, Yemen and Lebanon | Near East Foundation | Jordan | 10+ years | https://reliefweb.int/node/4242955 |
+| 2027-01-10 | 2026-12-16 | Program Development and Quality Assurance Director | World Vision | Burundi | 10+ years | https://reliefweb.int/node/4242920 |
+| 2027-01-10 | 2026-12-15 | Institutional Partnerships Manager | Right To Play | United States of America | 5-9 years | https://reliefweb.int/node/4242822 |
 | 2027-01-10 | 2026-12-14 | Sexual Violence Program Activity Manager | Médecins Sans Frontières en Suisse | Chad, South Sudan, Ukraine | 3-4 years | https://reliefweb.int/node/4242644 |
 | 2027-01-10 | 2026-12-14 | Stagiaire en Fundraising | Médecins Sans Frontières en Suisse | Switzerland | 0-2 years | https://reliefweb.int/node/4242636 |
 | 2027-01-10 | 2026-12-14 | PROJECT PHARMACY MANAGER (m/f/d) | Médecins Sans Frontières | — | N/A | https://reliefweb.int/node/4242590 |
@@ -1289,6 +1343,11 @@ Open postings only (date.closing >= 2026-12-15). Unique jobs: 776.
 | 2027-01-10 | 2026-11-17 | Pacific Island Fisheries Professional (Coastal Fisheries Development and Livelihoods) | Pacific Community | New Caledonia (France) | 0-2 years | https://reliefweb.int/node/4238566 |
 | 2027-01-10 | 2026-11-16 | Earth Observation Science Specialist | Pacific Community | New Caledonia (France) | 10+ years | https://reliefweb.int/node/4238548 |
 | 2027-01-10 | 2026-10-12 | Responsable du Pôle Conformité et Finances CDI (H/F) | Plan International | France | 5-9 years | https://reliefweb.int/node/4233681 |
+| 2027-01-11 | 2026-12-21 | TRAUMA-INFORMED CARE FOR SURVIVORS OF SEXUAL VIOLENCE | Médecins Sans Frontières | — | N/A | https://reliefweb.int/node/4243862 |
+| 2027-01-11 | 2026-12-21 | RCA - Chef de Projet | COOPI - Cooperazione Internazionale | Central African Republic | 3-4 years | https://reliefweb.int/node/4243848 |
+| 2027-01-11 | 2026-12-21 | Human Resources Manager | Legal Action Worldwide | Switzerland | 5-9 years | https://reliefweb.int/node/4243754 |
+| 2027-01-11 | 2026-12-18 | Project Director | Save Ukraine | Ukraine | 5-9 years | https://reliefweb.int/node/4243390 |
+| 2027-01-11 | 2026-12-16 | Call for applications: roster of trainers for humanitarian action | Academy of the Ruhr-University Bochum | — | N/A | https://reliefweb.int/node/4243040 |
 | 2027-01-11 | 2026-12-14 | Psicologa e Operatrice di Accoglienza Spazio Donna Napoli | WeWorld | Italy | 3-4 years | https://reliefweb.int/node/4242583 |
 | 2027-01-11 | 2026-12-11 | Data Specialist, NVPPA | International Rescue Committee | United States of America | 3-4 years | https://reliefweb.int/node/4242438 |
 | 2027-01-11 | 2026-12-11 | Casework Program Manager | International Rescue Committee | United States of America | 3-4 years | https://reliefweb.int/node/4242367 |
@@ -1300,26 +1359,62 @@ Open postings only (date.closing >= 2026-12-15). Unique jobs: 776.
 | 2027-01-11 | 2026-12-02 | Organisational Capacity Assessment & Strengthening (OCAS) Consultant | Urgent Action Fund-Africa | — | 5-9 years | https://reliefweb.int/node/4240882 |
 | 2027-01-12 | 2026-12-14 | TENDER REGULATIONS CALL FOR TENDERS | Croix-Rouge Française | — | N/A | https://reliefweb.int/node/4242625 |
 | 2027-01-12 | 2026-12-14 | Intensive Case Management Caseworker | International Rescue Committee | United States of America | 0-2 years | https://reliefweb.int/node/4242616 |
+| 2027-01-13 | 2026-12-20 | PROTECTION OFFICER (THEMATIC AREAS), P3 | UN Relief and Works Agency for Palestine Refugees in the Near East | Syrian Arab Republic | 5-9 years | https://reliefweb.int/node/4243252 |
+| 2027-01-13 | 2026-12-16 | ToR: MEAL Technical Advisor – Field Monitoring & Quality Assurance | Caritas Switzerland | Ukraine | 5-9 years | https://reliefweb.int/node/4243042 |
 | 2027-01-13 | 2026-12-14 | CHARGE·E DE FINANCE REGIONAL - POOL AFRIQUE DE L'OUEST ET AUSTRALE - FRANCE | Action contre la Faim France | Montreuil, France | 3-4 years | https://reliefweb.int/node/4242604 |
 | 2027-01-13 | 2026-11-04 | Yemen - Deputy Country Director for Operations - Aden | Solidarités International | Yemen | 0-2 years | https://reliefweb.int/node/4237010 |
 | 2027-01-13 | 2026-10-28 | Nigeria Supply Chain Coordinator - Logistics & Delivery | One Acre Fund | Nigeria | 0-2 years | https://reliefweb.int/node/4235934 |
+| 2027-01-14 | 2026-12-16 | Nurse Anaesthetist - short mission | Doctors with Africa CUAMM | Pujehun, Sierra Leone | 3-4 years | https://reliefweb.int/node/4242989 |
+| 2027-01-14 | 2026-12-16 | ASSISTANTE OU ASSISTANT PARTENARIATS ENTREPRISES - FRANCE | Action contre la Faim France | Montreuil, France | 0-2 years | https://reliefweb.int/node/4242895 |
+| 2027-01-14 | 2026-12-15 | ANIMATRICE OU ANIMATEUR DE SENSIBILISATION - CENTREVAL DE LOIRE NORMANDIE | Action contre la Faim France | Orléans, France | 0-2 years | https://reliefweb.int/node/4242863 |
+| 2027-01-14 | 2026-12-15 | ANIMATRICE OU ANIMATEUR DE SENSIBILISATION - NORMANDIE | Action contre la Faim France | Rouen, France | 0-2 years | https://reliefweb.int/node/4242864 |
 | 2027-01-14 | 2026-12-15 | ANIMATRICE OU ANIMATEUR DE SENSIBILISATION - PARIS ÎLE DE FRANCE | Action contre la Faim France | Paris - 1er arrondissement, France | 0-2 years | https://reliefweb.int/node/4242819 |
-| 2027-01-14 | 2026-12-15 | ANIMATRICE OU ANIMATEUR DE SENSIBILISATION - NOUVELLE-AQUITAINE | Action contre la Faim France | Bordeaux, France | 0-2 years | https://reliefweb.int/node/4242818 |
 | 2027-01-14 | 2026-12-15 | ANIMATRICE OU ANIMATEUR DE SENSIBILISATION - NORMANDIE CENTRE VAL DE LOIRE | Action contre la Faim France | Paris - 1er arrondissement, France | 0-2 years | https://reliefweb.int/node/4242817 |
+| 2027-01-14 | 2026-12-15 | ANIMATRICE OU ANIMATEUR DE SENSIBILISATION - NOUVELLE-AQUITAINE | Action contre la Faim France | Bordeaux, France | 0-2 years | https://reliefweb.int/node/4242818 |
 | 2027-01-14 | 2026-12-15 | ANIMATRICE OU ANIMATEUR DE SENSIBILISATION - CENTRE VAL DE LOIRE NORMANDIE | Action contre la Faim France | Orléans, France | 0-2 years | https://reliefweb.int/node/4242816 |
+| 2027-01-14 | 2026-12-15 | Coordinateur(trice) des Services Support BURUNDI | Terre des hommes | Burundi | 5-9 years | https://reliefweb.int/node/4242787 |
+| 2027-01-14 | 2026-12-15 | Head of Project - Cotabato (Filipino Nationals Only) | Acción contra el Hambre España | Philippines | 3-4 years | https://reliefweb.int/node/4242757 |
+| 2027-01-14 | 2026-12-15 | Engineer - Cotabato (Filipino Nationals Only) | Acción contra el Hambre España | Philippines | 3-4 years | https://reliefweb.int/node/4242755 |
+| 2027-01-14 | 2026-12-15 | Consultant: MEAL Assistant - Siargao (Filipino Nationals Only) | Acción contra el Hambre España | Philippines | 0-2 years | https://reliefweb.int/node/4242754 |
 | 2027-01-14 | 2026-10-28 | Zambia Trial Supervisor (Fixed-Term) | One Acre Fund | Nigeria, Zambia | 0-2 years | https://reliefweb.int/node/4235938 |
 | 2027-01-14 | 2026-10-27 | Tupande Local Sales, Retail & Market Development Lead | One Acre Fund | Kenya | 3-4 years | https://reliefweb.int/node/4235707 |
 | 2027-01-14 | 2026-10-27 | Commercial Strategy Lead – High Value Crops | One Acre Fund | Kenya | 0-2 years | https://reliefweb.int/node/4235706 |
 | 2027-01-14 | 2023-04-26 | Volunteer legal caseworker | I Have Rights | Vathy, Samos, Greece | 0-2 years | https://reliefweb.int/node/3955831 |
+| 2027-01-15 | 2026-12-20 | ICLA Digital Transformation Coordinator | Norwegian Refugee Council | — | 3-4 years | https://reliefweb.int/node/4243666 |
+| 2027-01-15 | 2026-12-18 | Global Talent Mobility Manager | Habitat for Humanity | United States of America | 5-9 years | https://reliefweb.int/node/4243626 |
+| 2027-01-15 | 2026-12-17 | Project Manager, Disaster Risk Reduction Specialist | Miyamoto International | Philippines | 10+ years | https://reliefweb.int/node/4243384 |
+| 2027-01-15 | 2026-12-17 | Baseline Study in BenaTsemay, Southern Ethiopia Region, Ethiopia | Sign of Hope | Ethiopia | 5-9 years | https://reliefweb.int/node/4243301 |
+| 2027-01-15 | 2026-12-17 | ASSISTANTE OU ASSISTANT DÉVELOPPEUR.SE - FRANCE | Action contre la Faim France | Montreuil, France | 0-2 years | https://reliefweb.int/node/4243148 |
+| 2027-01-15 | 2026-12-16 | South Sudan Research and M&E Field Manager | STOOS CONSULTING | South Sudan | 3-4 years | https://reliefweb.int/node/4243111 |
+| 2027-01-15 | 2026-12-16 | ASSISTANT.E UNITÉ DE PRÉPARATION ET DE RÉPONSES AUX URGENCES - FRANCE | Action contre la Faim France | Montreuil, France | 0-2 years | https://reliefweb.int/node/4243092 |
+| 2027-01-15 | 2026-12-16 | Invitation to Tender - Provision of Office Premises | Christian Blind Mission | Kenya | 5-9 years | https://reliefweb.int/node/4242971 |
+| 2027-01-15 | 2026-12-15 | Regional Safeguarding Advisor, United States | International Rescue Committee | — | 5-9 years | https://reliefweb.int/node/4242868 |
+| 2027-01-15 | 2026-12-15 | Application Support Specialist, Digital Workplace Platforms | International Rescue Committee | Kenya | 0-2 years | https://reliefweb.int/node/4242866 |
+| 2027-01-15 | 2026-12-15 | AI Enablement Partner for the WAZZII Service Navigation Platform | Girl Effect | Kenya | 5-9 years | https://reliefweb.int/node/4242803 |
+| 2027-01-15 | 2026-12-15 | CPS Professional in Capacity Development and Peacebuilding (m/f/x) in Sierra Leone | Dienste in Übersee | Sierra Leone | 3-4 years | https://reliefweb.int/node/4242801 |
 | 2027-01-15 | 2026-12-14 | Insurance Legal Advisor | Médecins Sans Frontières | — | 5-9 years | https://reliefweb.int/node/4242624 |
 | 2027-01-15 | 2026-12-14 | Deputy Director - Palestine | International NGO Safety Organisation | Jordan | 5-9 years | https://reliefweb.int/node/4242588 |
 | 2027-01-15 | 2026-12-10 | Physical Infrastructure Program Specialist | US Department of State | Colombia | 10+ years | https://reliefweb.int/node/4242264 |
 | 2027-01-15 | 2026-12-09 | Call for Expression of Interest – roster for auditing, monitoring & evaluation services of AICS humanitarian programme in the DRC | Italian Agency for Development Cooperation | Democratic Republic of the Congo, Kenya, Somalia, United Republic of Tanzania | N/A | https://reliefweb.int/node/4242036 |
-| 2027-01-15 | 2026-12-04 | Education Technical Assistance Lead, Syria Education Programme III | Concern Worldwide | Syrian Arab Republic | 5-9 years | https://reliefweb.int/node/4241402 |
+| 2027-01-15 | 2026-12-02 | Director, Technical Assistance & Innovation | Habitat for Humanity | United States of America | 5-9 years | https://reliefweb.int/node/4240788 |
 | 2027-01-15 | 2026-11-20 | SYRIA - Field Coordinator - (M/F) - Aleppo | Solidarités International | Syrian Arab Republic | 5-9 years | https://reliefweb.int/node/4239283 |
 | 2027-01-15 | 2026-11-13 | SOUTH SUDAN - COUNTRY DIRECTOR (M/F) - JUBA | Solidarités International | South Sudan | 5-9 years | https://reliefweb.int/node/4238214 |
 | 2027-01-15 | 2026-10-16 | Logistics coordinator (F/M) - Syria | Médecins du Monde | Syrian Arab Republic | 3-4 years | https://reliefweb.int/node/4234282 |
 | 2027-01-15 | 2026-09-23 | Adjoint·e Directeur Pays aux Programmes Tchad-Cameroun – basé à N’Djaména | Première Urgence Internationale | Chad | 3-4 years | https://reliefweb.int/node/4230922 |
+| 2027-01-16 | 2026-12-18 | CHARGÉE OU CHARGÉ DE RESSOURCES HUMAINES-SUPPORT - FRANCE H/F | Action contre la Faim France | Montreuil, France | 3-4 years | https://reliefweb.int/node/4243399 |
+| 2027-01-16 | 2026-12-17 | RESPONSABLE PROGRAMME NUTRITION ET SANTÉ - RCA | Action contre la Faim France | Bossangoa, Central African Republic | 3-4 years | https://reliefweb.int/node/4243262 |
+| 2027-01-16 | 2026-12-17 | Country Finance Manager Lebanon | WeWorld | Lebanon | 5-9 years | https://reliefweb.int/node/4243245 |
+| 2027-01-16 | 2026-12-16 | Deputy Director of Programs | International Rescue Committee | Myanmar | 5-9 years | https://reliefweb.int/node/4243104 |
+| 2027-01-16 | 2026-12-16 | CPS Professional for Conflict Transfomation and Community Peacebuilding (f/m/x) in Mexico | Dienste in Übersee | Mexico | 3-4 years | https://reliefweb.int/node/4243035 |
+| 2027-01-17 | 2026-12-18 | Director of Training - HQ | International NGO Safety Organisation | Netherlands | 10+ years | https://reliefweb.int/node/4243551 |
+| 2027-01-17 | 2026-12-17 | COL_ITB_NDS_Material Hidraulico WASH_20261217 | Danish Refugee Council | Colombia | 3-4 years | https://reliefweb.int/node/4243374 |
+| 2027-01-17 | 2026-12-17 | FINANCE OFFICER - ACCOUNTANT, ICTJ BRUSSELS | International Center for Transitional Justice | Belgium | 5-9 years | https://reliefweb.int/node/4243371 |
+| 2027-01-17 | 2026-12-17 | Consultancy: Creative Brief-Bringing older people's experiences of climate and humanitarian crises to life | HelpAge International | — | 5-9 years | https://reliefweb.int/node/4243312 |
+| 2027-01-17 | 2026-12-17 | Evaluation of programme and local implementing partner organisation in Rwanda | Norwegian Nurses Organisation | — | 10+ years | https://reliefweb.int/node/4243289 |
+| 2027-01-17 | 2026-12-17 | Economy Recovery and Development (ERD) Coordinator | International Rescue Committee | Sudan | 5-9 years | https://reliefweb.int/node/4243235 |
+| 2027-01-17 | 2026-12-17 | Deputy Director of Operations | International Rescue Committee | Niger | 5-9 years | https://reliefweb.int/node/4243214 |
+| 2027-01-17 | 2026-12-17 | Armed Violence Reduction Specialist, Sudan (M/F/X) | Humanity & Inclusion | Sudan | 5-9 years | https://reliefweb.int/node/4243213 |
+| 2027-01-17 | 2026-12-16 | Senior Credit and Risk Manager | Near East Foundation | Jordan | 10+ years | https://reliefweb.int/node/4242956 |
 | 2027-01-17 | 2026-12-15 | Team Leader – Planning, Monitoring, Evaluation and Learning (PMEL) | Pacific Community | Fiji | 10+ years | https://reliefweb.int/node/4242726 |
 | 2027-01-17 | 2026-12-10 | Diversity, Equity and Inclusion Lead (f/m/x) – Brussels – MSF Belgium | Médecins Sans Frontières | Belgium | 5-9 years | https://reliefweb.int/node/4242242 |
 | 2027-01-17 | 2026-12-08 | Observer Programme Training Coordinator | Pacific Community | New Caledonia (France) | 5-9 years | https://reliefweb.int/node/4241684 |
@@ -1331,16 +1426,25 @@ Open postings only (date.closing >= 2026-12-15). Unique jobs: 776.
 | 2027-01-17 | 2026-10-28 | Switzerland Philanthropy Lead (Fixed-Term) | One Acre Fund | — | 5-9 years | https://reliefweb.int/node/4236103 |
 | 2027-01-17 | 2026-10-28 | DRC People Operations & Duty of Care Associate (Fixed-Term) | One Acre Fund | Democratic Republic of the Congo, Nigeria, Zambia | 5-9 years | https://reliefweb.int/node/4235942 |
 | 2027-01-17 | 2026-01-29 | Cash and Market Systems Specialist Mozambique Pemba | Norwegian Refugee Council | Mozambique | 5-9 years | https://reliefweb.int/node/4196274 |
+| 2027-01-18 | 2026-12-18 | Consultancy Services to Raise Company Staff Awareness on the Inclusion of Persons with Disabilities in the Workplace | European Committee for Agricultural Training | Kenya | 5-9 years | https://reliefweb.int/node/4243331 |
+| 2027-01-18 | 2026-12-16 | Finance Manager (United States) | CIVICUS | — | 3-4 years | https://reliefweb.int/node/4242906 |
+| 2027-01-18 | 2026-12-15 | Global Head Programme Implementation Support | Christian Blind Mission | Cameroon, Democratic Republic of the Congo, Ethiopia, Germany, Guatemala, Kenya, Niger, Nigeria, South Sudan, Togo, Uganda, United Kingdom of Great Britain and Northern Ireland, United Republic of Tanzania, United States of America, Zambia | 10+ years | https://reliefweb.int/node/4242811 |
 | 2027-01-18 | 2026-11-30 | ITT FY27-0230 Background Screening and Digital Right to Work | Plan International | — | 3-4 years | https://reliefweb.int/node/4240575 |
 | 2027-01-18 | 2026-11-17 | Human-AI Collaboration Designer | Habitat for Humanity | United States of America | 5-9 years | https://reliefweb.int/node/4238574 |
+| 2027-01-20 | 2026-12-17 | National Evaluation Team for the Endline Evaluation of the Rural Women Cultivating Change (RWCC) Project | Seed Change | Ethiopia, Kenya, United Republic of Tanzania | N/A | https://reliefweb.int/node/4243350 |
 | 2027-01-20 | 2026-10-28 | Rwanda District Senior Supervisor (Fixed-Term) | One Acre Fund | Kenya, Rwanda | 0-2 years | https://reliefweb.int/node/4236107 |
+| 2027-01-21 | 2026-12-21 | Tax Site Specialist | International Rescue Committee | United States of America | 0-2 years | https://reliefweb.int/node/4243893 |
 | 2027-01-22 | 2026-12-12 | Malawi Case Investigation & Compliance Specialist (Fixed-Term) | One Acre Fund | Malawi | 3-4 years | https://reliefweb.int/node/4242447 |
+| 2027-01-24 | 2026-12-18 | COLOMBIA - CONVOCATORIA PARA EL APOYO FINANCIERO A DOS PROYECTOS DE INVESTIGACIÓN EN ASUNTOS AMBIENTALES CON ENFOQUE DE GÉNERO EN LA AMAZONÍA | COOPI - Cooperazione Internazionale | Colombia | N/A | https://reliefweb.int/node/4243593 |
+| 2027-01-24 | 2026-12-17 | Fisheries Scientist (Age-Based Fisheries Science) | Pacific Community | New Caledonia (France) | 5-9 years | https://reliefweb.int/node/4243152 |
+| 2027-01-24 | 2026-12-17 | Statistics Governance Adviser | Pacific Community | Tonga | 10+ years | https://reliefweb.int/node/4243149 |
 | 2027-01-24 | 2026-12-11 | Pacific Island Fisheries Professional (ECo) | Pacific Community | New Caledonia (France) | 0-2 years | https://reliefweb.int/node/4242317 |
 | 2027-01-24 | 2026-12-08 | Team Leader - Information Knowledge and Awareness | Pacific Community | New Caledonia (France) | 10+ years | https://reliefweb.int/node/4241678 |
 | 2027-01-24 | 2026-12-08 | Graphic Design Officer | Pacific Community | New Caledonia (France) | 5-9 years | https://reliefweb.int/node/4241672 |
 | 2027-01-26 | 2026-10-26 | Medical coordinator (F/M) - Sudan | Médecins du Monde | Sudan | 3-4 years | https://reliefweb.int/node/4235576 |
 | 2027-01-27 | 2026-10-27 | Coordinateur de site et du consortium Fonds Humanitaire (F/H) - République Centrafricaine | Médecins du Monde | Central African Republic | 3-4 years | https://reliefweb.int/node/4235785 |
 | 2027-01-27 | 2026-10-27 | Coordinateur administratif adjoint MdM (F/H) - Consortium Fonds Humanitaire | Médecins du Monde | Central African Republic | 3-4 years | https://reliefweb.int/node/4235783 |
+| 2027-01-28 | 2026-12-18 | Gerente Regional convenio AECID Escuelas Seguras en El Salvador | Plan International | El Salvador, Guatemala, Honduras, Spain | 5-9 years | https://reliefweb.int/node/4243526 |
 | 2027-01-28 | 2026-12-01 | Non-Formal Education Activities Greece- Team 1 (VOICES) | Open Cultural Center | Greece | 0-2 years | https://reliefweb.int/node/4240774 |
 | 2027-01-28 | 2026-11-09 | SUDAN - FIELD COORDINATOR (M/F) - TAWILA | Solidarités International | Sudan | 3-4 years | https://reliefweb.int/node/4237539 |
 | 2027-01-28 | 2026-11-09 | SUDAN - CONSORTIUM COORDINATOR (M/F) - GENEINA | Solidarités International | Sudan | 0-2 years | https://reliefweb.int/node/4237528 |
@@ -1350,9 +1454,13 @@ Open postings only (date.closing >= 2026-12-15). Unique jobs: 776.
 | 2027-01-28 | 2026-10-29 | Burundi Stagiaires Charges des Operations Informatiques (Fixed-Term) | One Acre Fund | Burundi | 0-2 years | https://reliefweb.int/node/4236296 |
 | 2027-01-29 | 2026-12-14 | Senior Director, Finance, Grants, and Compliance | Partners in Health | Sierra Leone | 10+ years | https://reliefweb.int/node/4242659 |
 | 2027-01-29 | 2026-10-29 | Grants and compliance coordinator (F/M) - Yemen | Médecins du Monde | Yemen | 3-4 years | https://reliefweb.int/node/4236262 |
-| 2027-01-29 | 2026-10-29 | Deputy general coordinator in charge of programs (F/M) - Yemen | Médecins du Monde | Yemen | 3-4 years | https://reliefweb.int/node/4236257 |
 | 2027-01-30 | 2026-11-26 | Chief of Party - USDA Food for Peace Non-Emergency Program - El Salvador | Lutheran World Relief | El Salvador | 10+ years | https://reliefweb.int/node/4240029 |
 | 2027-01-30 | 2026-11-26 | Deputy Chief of Party - USDA Food for Peace Non-Emergency Program - El Salvador | Lutheran World Relief | El Salvador | 5-9 years | https://reliefweb.int/node/4240028 |
+| 2027-01-31 | 2026-12-18 | Compliance and Finance Advisor | People in Need | Ethiopia | 5-9 years | https://reliefweb.int/node/4243506 |
+| 2027-01-31 | 2026-12-17 | Chargé·e de gestion financière des programmes - H/F | Plan International | France | 3-4 years | https://reliefweb.int/node/4243230 |
+| 2027-01-31 | 2026-12-17 | Head of AI and Technology for HQ, based in Geneva | IMPACT Initiatives | Switzerland | 10+ years | https://reliefweb.int/node/4243130 |
+| 2027-01-31 | 2026-12-16 | COATnet 2027 Action-oriented Research “Capitalising on Grassroots Knowledge and Data: Emerging Trends, Forms and Experiences of Human Trafficking ” | Caritas | — | 5-9 years | https://reliefweb.int/node/4243055 |
+| 2027-01-31 | 2026-12-16 | CONSULTOR(A) TECNICO(A) EMT | International Rescue Committee | Venezuela (Bolivarian Republic of) | 5-9 years | https://reliefweb.int/node/4243029 |
 | 2027-01-31 | 2026-12-14 | Open Call for Syrian Experts | Siren Associates | Syrian Arab Republic | 5-9 years | https://reliefweb.int/node/4242622 |
 | 2027-01-31 | 2026-12-14 | Chargé·e de coordination et d'animation de la DIO (CDD) | Action Education | France | 3-4 years | https://reliefweb.int/node/4242562 |
 | 2027-01-31 | 2026-12-11 | Regional Sustainable Commodities Coordinator | Wildlife Conservation Society | Rwanda | 5-9 years | https://reliefweb.int/node/4242387 |
@@ -1409,6 +1517,8 @@ Open postings only (date.closing >= 2026-12-15). Unique jobs: 776.
 | 2027-01-31 | 2026-10-29 | Country Director – Yemen (based in Sanaa) | Première Urgence Internationale | Yemen | 3-4 years | https://reliefweb.int/node/4236267 |
 | 2027-01-31 | 2026-10-15 | Monitoring and Evaluation Advisor | All Hands and Hearts | occupied Palestinian territory | 5-9 years | https://reliefweb.int/node/4234091 |
 | 2027-01-31 | 2026-10-05 | Country Director Palestine - based in West Bank | Première Urgence Internationale | occupied Palestinian territory | 3-4 years | https://reliefweb.int/node/4232577 |
+| 2027-02-01 | 2026-12-17 | Consultancy: Governance and Distributed Network Advisory Services (For Companies) | Heifer International | — | N/A | https://reliefweb.int/node/4243381 |
+| 2027-02-01 | 2026-12-17 | Consultancy: Governance and Distributed Network Advisory Services (For Companies) | Heifer International | — | N/A | https://reliefweb.int/node/4243380 |
 | 2027-02-01 | 2026-11-06 | Uganda Field Operations Lead (Fixed-Term) | One Acre Fund | Uganda | 5-9 years | https://reliefweb.int/node/4237265 |
 | 2027-02-02 | 2026-11-17 | Zambia Actuarial & Risk Associate | One Acre Fund | Zambia | 5-9 years | https://reliefweb.int/node/4238595 |
 | 2027-02-02 | 2026-11-06 | Global Purchasing Data Coordinator | One Acre Fund | Kenya | 3-4 years | https://reliefweb.int/node/4237266 |
@@ -1427,6 +1537,7 @@ Open postings only (date.closing >= 2026-12-15). Unique jobs: 776.
 | 2027-02-11 | 2026-12-02 | SOUTH SUDAN - FIELD COORDINATIOR (M/F) - ULANG | Solidarités International | South Sudan | 3-4 years | https://reliefweb.int/node/4240917 |
 | 2027-02-11 | 2026-12-02 | Nigeria HSS Specialist | One Acre Fund | Nigeria | 3-4 years | https://reliefweb.int/node/4240828 |
 | 2027-02-11 | 2026-12-02 | Tupande Agricultural Research and Extension Associate (Fixed-Term) | One Acre Fund | Kenya | 5-9 years | https://reliefweb.int/node/4240827 |
+| 2027-02-11 | 2026-10-28 | Mozambique - Head of Finance and Administrative department (M/F) - PEMBA | Solidarités International | Mozambique | 3-4 years | https://reliefweb.int/node/4236056 |
 | 2027-02-14 | 2026-12-02 | Nigeria Learning and Development Coordinator | One Acre Fund | Nigeria, United Republic of Tanzania | 3-4 years | https://reliefweb.int/node/4240832 |
 | 2027-02-14 | 2026-12-02 | Tanzania Human Resource Senior Coordinator | One Acre Fund | Nigeria, United Republic of Tanzania | 3-4 years | https://reliefweb.int/node/4240830 |
 | 2027-02-14 | 2026-11-16 | Specialist Affiliate Support Center | Habitat for Humanity | United States of America | 3-4 years | https://reliefweb.int/node/4238288 |
@@ -1440,10 +1551,15 @@ Open postings only (date.closing >= 2026-12-15). Unique jobs: 776.
 | 2027-02-23 | 2026-12-12 | Tupande Zone Supervisor - Rift Region | One Acre Fund | Kenya | 3-4 years | https://reliefweb.int/node/4242449 |
 | 2027-02-23 | 2026-11-25 | Tupande Zone Supervisor - Rift Region | One Acre Fund | Kenya | 3-4 years | https://reliefweb.int/node/4239913 |
 | 2027-02-23 | 2026-11-23 | Human Resources Coordinator (F/M) - Afghanistan | Médecins du Monde | Afghanistan | 3-4 years | https://reliefweb.int/node/4239507 |
+| 2027-02-24 | 2026-12-16 | SUDAN - HEAD OF EMERGENCY DEPARTMENT (M/F) - GENEINA | Solidarités International | Sudan | 3-4 years | https://reliefweb.int/node/4243030 |
 | 2027-02-24 | 2026-12-12 | Rwanda Agricultural Soil Junior Scientist (Fixed-Term) | One Acre Fund | Rwanda | 3-4 years | https://reliefweb.int/node/4242450 |
 | 2027-02-25 | 2026-12-08 | SUDAN - LOGISTICS HEAD OF DEPARTMENT (M/F) - KHARTOUM | Solidarités International | Sudan | 3-4 years | https://reliefweb.int/node/4241780 |
 | 2027-02-25 | 2026-12-02 | TCA - RESPONSABLE DE DEPARTEMENT RH (H/F) - YAOUNDE | Solidarités International | Cameroon | 3-4 years | https://reliefweb.int/node/4240921 |
 | 2027-02-25 | 2026-12-02 | SUDAN -FINANCE HEAD OF DEPARTMENT (M/F) - Khartoum | Solidarités International | Sudan | 3-4 years | https://reliefweb.int/node/4240918 |
+| 2027-02-28 | 2026-12-21 | Children's Staff Attorney | International Rescue Committee | United States of America | 3-4 years | https://reliefweb.int/node/4242286 |
+| 2027-02-28 | 2026-12-17 | Program Manager, Education | International Rescue Committee | United States of America | 3-4 years | https://reliefweb.int/node/4243348 |
+| 2027-02-28 | 2026-12-16 | Director, Humanitarian Capital Mobilization | International Rescue Committee | United States of America | 10+ years | https://reliefweb.int/node/4242023 |
+| 2027-02-28 | 2026-12-16 | Crisis & Safety Coordinator | International Rescue Committee | United States of America | 3-4 years | https://reliefweb.int/node/4243120 |
 | 2027-02-28 | 2026-12-15 | Microsoft 365 Information Architect – SharePoint & Content Governance | International Rescue Committee | Kenya, United Kingdom of Great Britain and Northern Ireland | 5-9 years | https://reliefweb.int/node/4242707 |
 | 2027-02-28 | 2026-12-15 | Agronomist Consultant, High Value Crop (HVC) Production | One Acre Fund | Kenya | 3-4 years | https://reliefweb.int/node/4242798 |
 | 2027-02-28 | 2026-12-14 | Grants Coordinator | International Rescue Committee | South Sudan | 5-9 years | https://reliefweb.int/node/4242714 |
@@ -1487,8 +1603,13 @@ Open postings only (date.closing >= 2026-12-15). Unique jobs: 776.
 | 2027-03-11 | 2026-12-11 | Business Analyst / User Requirements and Institutional Readiness Specialist | CORUS International | Kenya | 5-9 years | https://reliefweb.int/node/4242409 |
 | 2027-03-11 | 2026-12-11 | Team Leader / Digital Platform and Systems Architecture Lead | CORUS International | Kenya | 10+ years | https://reliefweb.int/node/4242405 |
 | 2027-03-13 | 2026-12-14 | Chargé de financements bailleurs (F/H) - République Centrafricaine | Médecins du Monde | Central African Republic | 3-4 years | https://reliefweb.int/node/4242635 |
+| 2027-03-15 | 2026-12-16 | Tupande Zone Supervisor - Kabenes Zone | One Acre Fund | Kenya | 3-4 years | https://reliefweb.int/node/4243043 |
+| 2027-03-15 | 2026-12-15 | Project Manager | CORUS International | Burundi | 5-9 years | https://reliefweb.int/node/4242862 |
+| 2027-03-15 | 2026-12-15 | Finance coordinator (F/M) - Nigeria | Médecins du Monde | Nigeria | 3-4 years | https://reliefweb.int/node/4242804 |
+| 2027-03-16 | 2026-12-17 | Tupande Soko Avocado Oil Maintenance Senior Supervisor (Fixed-Term) | One Acre Fund | Kenya | 3-4 years | https://reliefweb.int/node/4243201 |
+| 2027-03-16 | 2026-12-16 | Head of Mission - Yemen | INTERSOS | Yemen | 5-9 years | https://reliefweb.int/node/4243079 |
+| 2027-03-31 | 2026-12-16 | Cooordinateur Logistique Madagascar H/F | Secours Islamique France | Madagascar | 3-4 years | https://reliefweb.int/node/4243058 |
 | 2027-03-31 | 2026-09-09 | Expresión de Interés para Organizaciones Nacionales | Danish Refugee Council | Venezuela (Bolivarian Republic of) | 3-4 years | https://reliefweb.int/node/4229160 |
-| 2027-03-31 | 2025-04-08 | COORDINATEUR LOGISTIQUE MADAGASCAR H/F | Secours Islamique France | Antananarivo, Madagascar | 3-4 years | https://reliefweb.int/node/4144576 |
 | 2027-04-30 | 2026-03-23 | Government Relations Advisor, Africa | Vital Strategies | Ethiopia, Ghana, Rwanda, United Republic of Tanzania | 5-9 years | https://reliefweb.int/node/4203722 |
 | 2027-05-30 | 2026-11-01 | Finance & HR Manager | MSF - Holland | — | 5-9 years | https://reliefweb.int/node/4236473 |
 | 2027-05-31 | 2026-12-02 | WASH and Shelter Programme Development Manager Nigeria Maiduguri | Norwegian Refugee Council | Nigeria | 5-9 years | https://reliefweb.int/node/4240924 |
@@ -1501,6 +1622,8 @@ Open postings only (date.closing >= 2026-12-15). Unique jobs: 776.
 | 2027-11-07 | 2026-11-28 | Project Officer – Food Security and Livelihoods (FSL) | Somali Lifeline Organization | Kenya | 3-4 years | https://reliefweb.int/node/4240381 |
 | 2027-11-07 | 2026-11-20 | Consultoría Veterinaria para apoyar en Acciones Anticipatorias de El Niño en el Sur del Lago, estado Zulia– DRC Venezuela | Danish Refugee Council | Venezuela (Bolivarian Republic of) | 0-2 years | https://reliefweb.int/node/4239149 |
 | 2027-11-20 | 2026-11-12 | External Auditor for JRS Project | Jesuit Refugee Service | South Sudan | N/A | https://reliefweb.int/node/4238131 |
+| 2027-12-03 | 2026-12-21 | Water Sanitation and Hygiene (WASH) Technical Support Consultant | CTG (Committed To Good) | Ethiopia | 10+ years | https://reliefweb.int/node/4243794 |
+| 2027-12-06 | 2026-12-17 | Programme Development and Quality Manager | Danish Refugee Council | Sudan | 5-9 years | https://reliefweb.int/node/4243313 |
 | 2027-12-06 | 2026-11-30 | Strengthening Inclusive Education Preparedness, Community Engagement, and Teacher Capacity for the Transition of SEND Learners to Designated Secondary | Adventist Development and Relief Agency International | Somalia | 5-9 years | https://reliefweb.int/node/4240503 |
 | 2027-12-06 | 2026-11-12 | Director, UNRWA Representative Office, Washington, DC, D1 | UN Relief and Works Agency for Palestine Refugees in the Near East | United States of America | 10+ years | https://reliefweb.int/node/4238068 |
 | 2027-12-08 | 2026-12-02 | Vice President, Research and Development | Nutrition International | Canada | 10+ years | https://reliefweb.int/node/4240938 |
@@ -1514,996 +1637,6 @@ Open postings only (date.closing >= 2026-12-15). Unique jobs: 776.
 
 ## Body snippets (unique jobs, by closing date)
 
-### Project Assistant (G3) - 2 Positions — International Organization for Migration — closes 2026-12-15
-https://reliefweb.int/node/4241434  
-Terms: migration, migration-data, displacement  
-**Introduction** Established in 1951, IOM is a Related Organization of the United Nations and the leading UN agency in the field of migration. Working closely with governmental, intergovernmental and non-governmental partners, IOM promotes humane and orderly migration for the benefit of all. It saves lives and protects people on the move, drives solutions to displacement, and facilitates pathways for regular migration, while providing services and advice to governments and migrants. IOM is committed to fostering a respectful, inclusive and supportive workplace where all employees can thrive pr…
-
-### National Migration Health Project Officer (MERLA) — International Organization for Migration — closes 2026-12-15
-https://reliefweb.int/node/4240826  
-Terms: migration, migration-data, data-me  
-Position Title : **National Migration Health Project Officer (MERLA)** Duty Station : IOM Philippines - Country Office (Cotabato City) Classification : National Officer, NO-A Type of Appointment : Fixed-Term, one year with possibility of extension Estimated Start Date : As soon as possible Closing Date : 15 December 2026 Under the overall supervision of the Head of Sub-Office (HoSO) in Cotabato and direct supervision of the Migration Health Programme Coordinator; and in close collaboration with the National Health Programme Coordinator, the successful candidate is responsible and accountable f…
-
-### Legal Worker — Ataa Humanitarian Relief Association — closes 2026-12-15
-https://reliefweb.int/node/4242107  
-Terms: migration-data, data-me  
-**Location**: Hama **Job summary** The Legal Worker is responsible for conducting legal awareness sessions and providing individual legal consultations to beneficiaries, particularly on civil status and property rights matters. The role also involves following up on cases and preparing related reports and documents, as well as verifying forms and documents related to property ownership and the permits required for project activities, while ensuring the confidentiality of information and the safety and privacy of beneficiaries. **Qualifications and education requirements**: - Bachelor's degree …
-
-### Field Mobilizer - SNFI — Ataa Humanitarian Relief Association — closes 2026-12-15
-https://reliefweb.int/node/4242106  
-Terms: migration-data, data-me  
-**Location**: Hama **Job summary** The Field Community Mobilizer is responsible for conducting awareness and discussion sessions, informing beneficiaries about available services and how to access them, collecting data, and contributing to field assessments. The role also involves coordinating with beneficiaries during project activities and participating in the distribution and documentation of assistance. **Qualifications and education requirements**: - least a high school diploma or an equivalent educational qualification. **Required Skills and Experience**: - Effective Communication - Prio…
-
-### Field Project Manager - SNFI — Ataa Humanitarian Relief Association — closes 2026-12-15
-https://reliefweb.int/node/4242105  
-Terms: migration-data, data-me  
-**Location**: Hama **Job summary** The Field Project Manager is responsible for coordinating and leading the project team, overseeing the implementation of project activities, and monitoring progress in accordance with approved plans and timelines. The role also involves coordinating with official authorities, community representatives, and service providers, following up on logistical, procurement, and documentation matters, and preparing periodic reports to ensure the achievement of project objectives and compliance with humanitarian principles and protection standards. **Qualifications and …
-
-### Oficial de Monitoreo, Evaluación, Rendición de Cuentas y Aprendizaje (Punto Focal Consorcio). — RET International — closes 2026-12-15
-https://reliefweb.int/node/4241969  
-Terms: migration-data, data-me  
-## **Antecedentes** RET está comprometido a trabajar en emergencias, en crisis prolongadas y en contextos frágiles para aliviar los sufrimientos más profundos, construir la resiliencia de las personas y mejorar su autosuficiencia. Somos una de las ONG líderes en ofrecer soluciones a medida y programas pertinentes para reducir las brechas y responder a las necesidades y retos reales de las comunidades. Asumimos un papel catalizador decisivo en el desarrollo sostenible. Nuestro objetivo es provocar un cambio positivo significativo que permita a jóvenes y mujeres jóvenes especialmente vulnerables…
-
-### Development Officer — International Detention Coalition — closes 2026-12-15
-https://reliefweb.int/node/4241592  
-Terms: migration-data, displacement, data-me  
-**Title:** Development Officer **Reports To:** Programmes Manager **Status:** FTE 0.8 - 4 days per week **Direct Reports:** None **Location:** Remote working, based in The Netherlands, Germany or the United Kingdom. You must have the right to work in the country for which you apply. IDC is unable to support work visa applications or relocation. **Languages:** Excellent communications skills in oral and written English **Compensation:** Per annum depending on skills and experience: ● €28,000 to €36,000 gross annually for 0.8 FTE (based on a full-time equivalent of €35,000 to €45,000) **Backgrou…
-
-### Project Lead / SBCC and Edutainment Specialist (Consultant) — Magenta FZE — closes 2026-12-15
-https://reliefweb.int/node/4241557  
-Terms: migration-data, data-me  
-***Project Lead / SBCC and Edutainment Specialist*** ***(Consultant)*** Location: confirmed at inception) Reporting Manager: Account Manager, UNFPA LACRO project Start date: On contract award by UNFPA (December 2026) Duration: Type: Deliverable-Based Agreement Remuneration: Application Deadline: 15 December 2026 Work Permissions: Must be able to work and invoice as an independent consultant from your country of residence In this role, you will lead a multi-country social and behaviour change campaign from audience research through to final production. You'll play a key part in shifting the gen…
-
-### Archival Research Internship — UN Relief and Works Agency for Palestine Refugees in the Near East — closes 2026-12-15
-https://reliefweb.int/node/4241544  
-Terms: migration-data, data-me  
-Under the supervision of the Senior Research and Partnership Officer in RSSD, the intern will support the implementation of the Digital Archive Project in-person in Amman, with a particular focus on: 1) Review and analyze digitized archival materials in line with established guidelines and objectives. 2) Extract, validate, and synthesize key information from archival sources to support the development of accurate and coherent written outputs. 3) Produce concise analytical briefs and summaries based on archival findings, ensuring clarity, consistency, and relevance for operational and research …
-
-### P&O Physiotherapist - Khan Shaykhon & Al Hbit , IDLIB – SYRIA ( Urgent recruitment ) — National Syrian Project for Prosthetic Limbs — closes 2026-12-15
-https://reliefweb.int/node/4241542  
-Terms: migration-data, data-me  
-**In cooperation between IDLIB Health Directorate and the Syrian Foundation for Prosthetics and Rehabilitation, we announce the availability of a job opportunity as follows:** **Position**: P&O Physiotherapist **Location** : Khan Shaykhon & Al Hbit - IDLIB – SYRIA **Duration** : 9 Months. **Closing date**: 15 Dec' 2026 **About NSPPL :** NSPPL was established in Feb 2013 by a group of Syrian doctors overseas to help people whose limbs were amputated as a result of the Syrian war and provide them with prosthetic limbs and appropriate rehabilitation. NSPPL is a non-profit organization that serves…
-
-### Infrastructure Lead — UN High Commissioner for Refugees — closes 2026-12-15
-https://reliefweb.int/node/4241430  
-Terms: migration-data, displacement, data-me  
-Title: Infrastructure Lead Duty station: Homebased Section/Unit: Technical Support Section, DEPS, HQ Geneva ICA Level: IICA-3 Corresponding level: P4 Duration: from 18/01/2027 to 31/12/2027 1\. General Background In line with the UNHCR strategic forward-looking protection and solutions priorities, sustainable responses and the Global Compact on Refugees, sustainable water supply responses support protection, dignity, access to basic rights and self-reliance by accelerating the inclusion of refugee-hosting areas within local and national water supply systems. This also upholds UNHCR’s commitmen…
-
-### Stakeholder Mapping and Identification of Potential Health Sector Engagement (only open for consultants located in Nepal) — German Doctors e.V. — closes 2026-12-15
-https://reliefweb.int/node/4241377  
-Terms: migration-data, data-me  
-## 1. Background The German Doctors e.V. (GD) is a non-governmental, charitable non-profit organization with legal capacity registered in Bonn, Germany, focusing on the provision of medical services for vulnerable people in regions with limited access to medical treatment. GD is currently working in eleven countries, supporting partner organizations in the implementation of medical projects with local teams, with a particular focus on Primary Health Care (PHC). Where possible and applicable, German volunteer doctors support the projects, working hand in hand with national staff at outpatient c…
-
-### RCPCH Nepal - International Clinical Mentor (neonatal / paediatric nurse volunteer) — Royal College of Paediatrics and Child Health — closes 2026-12-15
-https://reliefweb.int/node/4241283  
-Terms: migration-data, data-me  
-**Role Description for International Clinical Mentor (neonatal / paediatric nurse volunteer)** **Please note:** - **You must be available for deployment to Nepal in March 2027 for 5 months** - **This role description is for both neonatal / paediatric nurses and paediatricians. At the moment we only have a vacancy for a neonatal / paediatric nurse.** - **This is a volunteer role, but flights to and from your home location to Nepal and accommodation in Nepal will be paid for. You will also be given a monthly stipend of EUR 500 to cover local living expenses.** 1. **Programme Overview** The Royal…
-
-### Prosthetics and Orthotics Project Officer, Dadaab — Humanity & Inclusion — closes 2026-12-15
-https://reliefweb.int/node/4240725  
-Terms: migration-data, displacement, data-me  
-**Responsible to:-** Project Manager **Location:** Dadaab, Kenya (Non-family duty station) **Closing date for applications:** 15th December 2026 (Note : Due to the urgency of the position applications will be reviewed on a rolling basis) **THE ORGANIZATION** “Outraged by the injustice faced by people with disabilities and vulnerable populations, we aspire to a world of solidarity and inclusion, enriched by our differences, where everyone can live in dignity” Handicap International Federation, operating under the name Humanity & Inclusion (HI), is an independent and impartial aid and developmen…
-
-### Finance Officer (Payments & Treasury) — Medecins du Monde - Turkey / Dunya Doktorlari Dernegi — closes 2026-12-15
-https://reliefweb.int/node/4240495  
-Terms: migration-data, data-me  
-**Dünya Doktorları Derneği** **Medecins du Monde Turkey (MDM-T) /** **Dünya Doktorları Dernegi (DDD)** is a Turkish based humanitarian non-governmental organisation that facilitates access to healthcare for populations affected by armed conflict, violence, natural disasters, disease, famine, poverty and exclusion. Our organization collaborates with partners and key stakeholders to implement projects that facilitate access to primary and secondary-level healthcare services to respond to the medical needs of displaced population. DDD is the 16th member of the Doctors of the World International N…
-
-### Finance Officer (Acounting) — Medecins du Monde - Turkey / Dunya Doktorlari Dernegi — closes 2026-12-15
-https://reliefweb.int/node/4240494  
-Terms: migration-data, data-me  
-**Dünya Doktorları Derneği** **Medecins du Monde Turkey (MDM-T) /** **Dünya Doktorları Dernegi (DDD)** is a Turkish based humanitarian non-governmental organisation that facilitates access to healthcare for populations affected by armed conflict, violence, natural disasters, disease, famine, poverty and exclusion. Our organization collaborates with partners and key stakeholders to implement projects that facilitate access to primary and secondary-level healthcare services to respond to the medical needs of displaced population. DDD is the 16th member of the Doctors of the World International N…
-
-### Country Head Of Finance — Medecins du Monde - Turkey / Dunya Doktorlari Dernegi — closes 2026-12-15
-https://reliefweb.int/node/4240493  
-Terms: migration-data, data-me  
-**Dünya Doktorları Derneği** **Medecins du Monde Turkey (MDM-T) /** **Dünya Doktorları Dernegi (DDD)** is a Turkish based humanitarian non-governmental organisation that facilitates access to healthcare for populations affected by armed conflict, violence, natural disasters, disease, famine, poverty and exclusion. Our organization collaborates with partners and key stakeholders to implement projects that facilitate access to primary and secondary-level healthcare services to respond to the medical needs of displaced population. DDD is the 16th member of the Doctors of the World International N…
-
-### Program Coordinator — Islamic Relief — closes 2026-12-15
-https://reliefweb.int/node/4239982  
-Terms: migration-data, displacement, data-me  
-**JOB TITLE:** Program coordinator - Pro 0001 **DEPARTEMENT:** Program **BASE LOCATION:** IR Syria Office - Damascus **REPORTING TO:** Head of Programs **THE ORGANISATION:** Since 2012, Islamic Relief Syria, part of Islamic Relief Worldwide, has provided humanitarian and development assistance across Syria, reaching millions of people affected by conflict and displacement through emergency relief, food security and livelihoods, WASH, health, education, shelter and non-food assistance. As the context in Syria has evolved, Islamic Relief has adapted its programming from predominantly emergency r…
-
-### Director, Innovation and Continuous Analytics & Assurance (Internal Audit) — World Vision — closes 2026-12-15
-https://reliefweb.int/node/4239944  
-Terms: migration-data, data-me  
-With 75 years of experience, our focus is on helping the most vulnerable children overcome poverty and experience fullness of life. We help children of all backgrounds, even in the most dangerous places, inspired by our Christian faith. Come join our 33,000+ staff working in nearly 100 countries and share the joy of transforming vulnerable children’s life stories! **Here’s where you come in:** As **Director, Innovation and Continuous Analytics & Assurance (Internal Audit)**, you will drive innovation and data-driven transformation in audit practices, leading the integration of continuous analy…
-
-### Regional Accountant - ECA — Tearfund — closes 2026-12-15
-https://reliefweb.int/node/4239677  
-Terms: migration-data, data-me  
-We are seeking a qualified accountant with relevant post-qualification experience. The ideal candidate will have a strong background in financial reporting, financial accounting, and finance systems. Experience with institutional donors, capacity building, and working within an international organisation will be a distinct advantage. The Regional Accountant ensures high-quality, customer-focused accounting support for Tearfund's operations across the East and Central Africa region. Working closely with Tearfund's Global Finance team, the role plays a key part in maintaining financial integrity…
-
-### Lead Evaluator for Baseline Assessment of Multi-Year Grants for Human Rights Organisations — Fund for Global Human Rights — closes 2026-12-15
-https://reliefweb.int/node/4239067  
-Terms: migration-data, data-me  
-**Who We Are** The [Fund for Global Human Rights](https://fundhumanrights.org/) (FGHR) is an international nonprofit that invests in the power of human rights activism to expand justice, dignity, and fundamental freedoms around the world. Created in 2002 by a group of activists and donors, FGHR connects grassroots human rights defenders with flexible funding, long-term strategic support, and a global network of allies. Since its founding, FGHR has raised and invested over $166 million to human rights activists, organisations, and movements in more than 90 countries. **The Evaluation Initiative…
-
-### ICT Strategy & Digital Transformation Consultancy — Afghanaid — closes 2026-12-15
-https://reliefweb.int/node/4235124  
-Terms: migration-data, data-me  
-**Purpose & Scope of work** Afghanaid seeks to engage an independent ICT consultant or consulting firm to undertake a focused review of its ICT environment and develop a practical ICT Strategy and Digital Transformation Roadmap. The assignment will focus on strengthening operational resilience, cybersecurity, inter-office connectivity, systems integration, business continuity, and digital service delivery. The consultancy is expected to provide: a) Clear findings on the current ICT environment; b) Prioritised and practical recommendations; c) A high-level target ICT architecture and operating …
-
-### Case Coordination Caseworker — International Rescue Committee — closes 2026-12-15
-https://reliefweb.int/node/4234305  
-Terms: migration-data, displacement, data-me  
-The International Rescue Committee (IRC) responds to the world's worst humanitarian crises, helping to restore health, safety, education, economic wellbeing, and power to people devastated by conflict and disaster. Founded in 1933 at the call of Albert Einstein, the IRC is one of the world's largest international humanitarian non-governmental organizations (INGO), at work in more than 40 countries and 29 U.S. cities helping people to survive, reclaim control of their future and strengthen their communities. A force for humanity, IRC employees deliver lasting impact by restoring safety, dignity…
-
-### Project Director (Kenya Nationals Only) - Re-advertised — JSI — closes 2026-12-15
-https://reliefweb.int/node/4233241  
-Terms: migration-data, data-me  
-**Location:** Nairobi, Kenya **Employment Type:** Full-time **Company/Division:** [inSupply Health Limited](https://insupplyhealth.com/) **Reports to:** Chief Executive Officer **Expected Project Start:** 1 January 2027 **Organization Overview:** inSupply Health is an East African health advisory firm that designs people-centered, scalable, sustainable supply chain solutions. We focus on optimizing data visibility and use, workforce development, and continuous performance improvement. inSupply operates as a social enterprise, aiming to achieve business sustainability while advancing our social…
-
-### Tunisia M&E and Research Field Manager — STOOS CONSULTING — closes 2026-12-15
-https://reliefweb.int/node/4181604  
-Terms: migration-data, data-me  
-**About STOOS Consulting** STOOS Consulting is an international research and evaluation firm registered in Kenya, Tunisia, Libya, Iraq, Turkey, Ukraine, Sudan, South Sudan, and other countries. We specialize in delivering high-quality consulting services across sectors such as **livelihoods, health, education, protection, governance, climate resilience, and humanitarian response**. Our work is grounded in **evidence-based approaches, participatory methods, and strong ethical and inclusive research practices**. We support **NGOs, UN agencies, and international donors** with rigorous **research,…
-
-### Social Science Researcher - Volunteer — International Women's Initiative — closes 2026-12-15
-https://reliefweb.int/node/4122264  
-Terms: migration-data, data-me  
-**SOCIAL SCIENCE RESEARCHERS (SSR)** As a member of The Working Group research team, our Social Science Researchers (SSR) study the human rights liberties and suppressions of women and girls within each country to identify and address social issues. They implement and manage research projects, collect and analyse data, and report findings of said research. Their work helps shape IWI’s policy decisions, social reforms, and human interactions. **RESPONSIBILITIES** o Understand the needs of the project, i.e. the research questions it needs to answer; o Design an appropriate methodology to deliver…
-
-### People and Culture Manager (P-4), FT, #139589, Bunia, DR of the Congo- WCAR — UN Children's Fund — closes 2026-12-15
-https://reliefweb.int/node/4242103  
-Terms: displacement, data-me  
-UNICEF works in over 190 countries and territories to save children’s lives, defend their rights, and help them fulfill their potential, from early childhood through adolescence. At UNICEF, we are committed, passionate, and proud of what we do for as long as we are needed. Promoting the rights of every child is not just a job – it is a calling. UNICEF is a place where careers are built: we offer our staff diverse opportunities for professional and personal development that will help them reinforce a sense of purpose while serving children and communities across the world. We welcome everyone w…
-
-### Cleaner — Danish Refugee Council — closes 2026-12-15
-https://reliefweb.int/node/4240978  
-Terms: displacement  
-Danish Refugee Council, one of the world’s leading humanitarian NGOs, is currently looking for a highly qualified **Cleaner**. ## **About the job** Ensure that the office and other work areas are clean. The role contributes to the development of country strategies, which are translated into action plans and day-to-day tasks. A Cleaner is a service industry worker who ensures the workplace is always clean and sanitary. performing a range of duties, including dusting or mopping and sweeping floors. Making sure restrooms and common areas stay fresh by performing routine inspections every day at s…
-
-### Female Friendly Space Manager — Lifting Hands International — closes 2026-12-15
-https://reliefweb.int/node/4240898  
-Terms: displacement  
-**Lifting Hands International** is looking for a **Female Friendly Space Manager** to join our team in Greece, starting in **February 2027**, with a minimum six-month commitment. Applications will be reviewed on a rolling basis. **About Us** Lifting Hands International operates a community center in Serres, a small city about an hour away from Thessaloniki in Northern Greece. We work with a population of 1000+ asylum seekers and refugees at the local camps, providing regular aid distributions and a range of psychosocial support programs. **Role Profile** The Female Friendly Space (FFS) is a sa…
-
-### Country Director - Yemen — Humanity & Inclusion — closes 2026-12-15
-https://reliefweb.int/node/4240206  
-Terms: displacement  
-**Place:** Sana’a with regular travel to Aden, Mokha, Hajjah & Hodeidah - Yemen **Starting date:** 1st of March 2027 (1 month VISA process) **Duration of contract:** 18-24 months Humanity & Inclusion is an independent and impartial aid organisation working in situations of poverty and exclusion, conflict and disaster. The organisation works alongside people with disabilities and vulnerable populations, taking action and bearing witness in order to respond to their essential needs, improve their living conditions and promote respect for their dignity and fundamental rights. Since its creation i…
-
-### Responsable de la collecte, coordonnateurs régionaux et enquêteurs : collecte de données quantitatives au Maroc — Development Expertise Lab — closes 2026-12-15
-https://reliefweb.int/node/4242302  
-Terms: data-me  
-Development Expertise Lab ([https://www.devexpertiselab.com/](https://www.devexpertiselab.com/)) est un cabinet de recherche et de conseil en développement international. Development Expertise Lab (DEL) est spécialisé dans la collecte de données, l'analyse de données et les activités de recherche dans les pays en développement. Dans le cadre du développement de ses activités au Maroc, DEL constitue une équipe pour une collecte de données quantitatives en milieu rural, dans les provinces d'Essaouira, de Taroudant, de Tiznit et de Chtouka-Aït Baha. DEL recherche les profils suivants : - **1 post…
-
-### Oficial Senior de RRHH — Humanity & Inclusion — closes 2026-12-15
-https://reliefweb.int/node/4242053  
-Terms: data-me  
-## Objetivo general de la función Bajo la supervisión del Gerente Regional de Recursos Humanos, el Oficial Regional Senior de RR. HH. actúa como socio estratégico de las áreas y equipos bajo su responsabilidad, colaborando estrechamente con los líderes para alinear las iniciativas de talento con los objetivos organizacionales y las necesidades operativas de la región. El Oficial Senior promueve una cultura laboral positiva e inclusiva, impulsa estrategias de compromiso, bienestar, desarrollo y retención del talento, y proporciona asesoría especializada a los lideres de la región. Asimismo, con…
-
-### Oficial Senior de Finanzas — Humanity & Inclusion — closes 2026-12-15
-https://reliefweb.int/node/4242039  
-Terms: data-me  
-## Misión principal El/la responsable de Finanzas es responsable de liderar la estrategia financiera, garantizar el cumplimiento de los estándares de HI y de las normas locales en el ámbito financiero, así como de la estrategia y dirección financiera y de la gestión financiera operativa dentro de su ámbito de responsabilidad. ## Responsabilidades ## Estrategia y dirección \* Contribuye a la redacción, revisión e implementación de la sección financiera de la Estrategia Operativa (StratOp) dentro de su ámbito de responsabilidad y de acuerdo con las políticas financieras de HI. \* Supervisa la tr…
-
-### Venezuela: Oficial de Recuperación Comunitaria (Caracas) — Cruz Roja Venezolana — closes 2026-12-15
-https://reliefweb.int/node/4241755  
-Terms: data-me  
-La Cruz Roja Venezolana (CRV) es una organización humanitaria cuyo mandato es salvar vidas y mejorar las condiciones de las personas en situación de vulnerabilidad. Como parte del Movimiento Internacional de la Cruz Roja y la Medialuna Roja, brinda asistencia oportuna en emergencias, desastres y contextos de necesidad humanitaria. Guiada por sus Principios Fundamentales (Humanidad, Imparcialidad, Neutralidad, Independencia, Voluntariado, Unidad y Universalidad) la CRV actúa como auxiliar de los poderes públicos en el ámbito humanitario, trabajando para reducir el sufrimiento humano sin distinc…
-
-### Venezuela: Asistente de Servicios Generales (Caracas) — Cruz Roja Venezolana — closes 2026-12-15
-https://reliefweb.int/node/4241639  
-Terms: data-me  
-La Cruz Roja Venezolana (CRV) es una organización humanitaria cuyo mandato es salvar vidas y mejorar las condiciones de las personas en situación de vulnerabilidad. Como parte del Movimiento Internacional de la Cruz Roja y la Media Luna Roja, brinda asistencia oportuna en emergencias, desastres y contextos de necesidad humanitaria. Guiada por sus Principios Fundamentales—Humanidad, Imparcialidad, Neutralidad, Independencia, Voluntariado, Unidad y Universalidad—la CRV actúa como auxiliar de los poderes públicos en el ámbito humanitario, trabajando para reducir el sufrimiento humano sin distinci…
-
-### Media And communication Officer (Syria - Homs ) — MedGlobal — closes 2026-12-15
-https://reliefweb.int/node/4241514  
-Terms: data-me  
-**Job Title: Media And communication Officer** **Job location: Syria – Homs** **Report to: Syria Country Director** **Contract Type: Full Time** **Job Purpose:** To lead and execute the organization’s media and communication efforts by producing high-quality visual content, including professional photography, video production, graphic design, and interviews. The role aims to enhance the organization’s visibility and engagement across digital platforms through creative and technically sound media outputs. **Duties and Responsibilities:** \- Capture professional photography and videography of fi…
-
-### Stagiair(e) Partnerships & Events — War Child Holland — closes 2026-12-15
-https://reliefweb.int/node/4241187  
-Terms: data-me  
-## **Stagiair(e) Partnerships & Events** Netherlands - Amsterdam office Fulltime Stagiair/student 300 € per month [Apply for this job](https://war-child-alliance.jobs.personio.com/job/2916168/apply) ### **Wie zijn wij?** War Child Nederland bestaat uit ruim 50 gedreven professionals die verantwoordelijk zijn voor een groot deel van de inkomsten van War Child, alle fondsenwervende activiteiten in Nederland en voor de reputatie van de organisatie, zowel nationaal als in de 18 landen waar War Child actief is. War Child Nederland zoekt een: **Stagiair(e) Partnerships & Events** Periode (in overleg…
-
-### Créateurs.trices de contenu / Médias numériques partenaires pour le projet Media 4 Peace — Media in Cooperation and Transition — closes 2026-12-15
-https://reliefweb.int/node/4240374  
-Terms: data-me  
-## **1. Contexte** Media in Cooperation and Transition (MiCT) gGmbH lance un appel à candidatures pour le recrutement de dix (10) médias numériques ou créateurs et créatrices de contenu, à savoir trois (03) au Bénin, quatre (04) en Guinée-Bissau et trois (03) au Togo, afin de produire et de diffuser des contenus dans le cadre de la Phase II de « Media 4 Peace ». Media 4 Peace est mis en œuvre dans le cadre du Fonds pour la Stabilisation Régionale et le Développement (FRSD), mis en œuvre par la Commission de la CEDEAO et le ministère fédéral allemand de la Coopération économique et du Développe…
-
-### Finance Manager for International Programs (60–80%) — SWISSAID — closes 2026-12-15
-https://reliefweb.int/node/4240256  
-Terms: data-me  
-SWISSAID envisions a world without hunger, where even the poorest people can lead healthy, dignified and self-determined lives. As one of Switzerland’s most experienced development organisations, we develop sustainable, climate-just solutions to the global food crisis. We place particular emphasis on empowering women, especially women farmers, to overcome hunger for good. To strengthen our Finance team, we are looking for a: **Finance Manager for International Programs (60–80%)** **Focus on East Africa and Asia** *Starting February 1, 2027, or by mutual agreement* The position is based at our …
-
-### MISSION FRANCE - MÉDIATEUR.RICE EN SANTÉ – LITTORAL NORD — Médecins Sans Frontières — closes 2026-12-15
-https://reliefweb.int/node/4240032  
-Terms: data-me  
-Médecins Sans Frontières, association médicale humanitaire internationale créée en 1971, apporte une assistance médicale à des populations dont la vie est menacée : principalement en cas de conflits armés, mais aussi d'épidémies, de pandémies, de catastrophes naturelles ou encore d'exclusion des soins. La mission France recherche un.e médiateur.rice en santé projet Littoral Nord **CONTEXTE** Médecins Sans Frontières intervient en France auprès des personnes exilées confrontées aux conséquences sanitaires, psychologiques et sociales des violences liées aux parcours migratoires et aux ruptures d…
-
-### Humanitarian Advisor – Eastern Mediterranean Region — Christian Blind Mission — closes 2026-12-15
-https://reliefweb.int/node/4239892  
-Terms: data-me  
-## **About CBM** CBM (registered as CBM Christoffel-Blindenmission Christian Blind Mission e.V.) is an international development organisation committed to improving the quality of life of persons with disabilities in the persons communities of the world. Based on our Christian values and more than 100 years of professional expertise, we address poverty as a cause and a consequence of disability. We work in partnership to create an inclusive society for all. **About the role:** As Humanitarian Advisor, you will serve as the primary humanitarian focal point for assigned Country Offices and partn…
-
-### Spécialiste Accès Humanitaire et sécurité - CDD 3 mois - H/F/X — Humanity & Inclusion — closes 2026-12-15
-https://reliefweb.int/node/4239506  
-Terms: data-me  
-Vous souhaitez mettre vos compétences en accès et sécurité au service de nos programmes internationaux ? Rejoignez notre département Sécurité en tant que **Spécialiste Accès humanitaire et Sécurité.** Humanité & Inclusion / Handicap International - corécipiendaire du prix Nobel de la paix, est une organisation indépendante et impartiale œuvrant dans des situations de pauvreté et d'exclusion, de conflits et de catastrophes. Au travers de nos actions sur le terrain et de notre plaidoyer, nous répondons aux besoins essentiels des populations vulnérables, améliorons leurs conditions de vie et prom…
-
-### Coordonnateur(trice) National(e) des Finances — Jesuit Refugee Service — closes 2026-12-15
-https://reliefweb.int/node/4237679  
-Terms: data-me  
-**Lieu d’affectation :** Bureau National, N’Djamena, avec des missions régulières dans les bases terrain (environ 20 % du temps) **Rattachement hiérarchique :** Directeur National **Date de prise de poste :** début janvier 2027 **Durée de l’engagement :** 1 an, renouvelable sous réserve de la disponibilité des financements et d’une performance satisfaisante **À propos du JRS** Le Service Jésuite des Réfugiés (JRS) est une organisation catholique internationale et une œuvre de la Compagnie de Jésus. Fondé en 1980, il accompagne, sert et défend les droits des réfugiés et des personnes déplacées …
-
-### Head of Mission Mali (f/m/d) — arche noVa — closes 2026-12-15
-https://reliefweb.int/node/4236525  
-Terms: data-me  
-arche nova - initiative for people in need (AN) is an independent, non-religious, non-profit and non-governmental organisation (NGO) from Germany working in the fields of humanitarian aid, rehabilitation and development. The primary focus of our activities lies in Water, Sanitation and Hygiene (WaSH). Since 2013, AN has been working in Mali, implementing humanitarian and transitional aid projects in the sectors of WaSH, Food Security & Livelihoods (FSL) and DRR. The activities in Mali are managed through the AN Bamako office in close collaboration with the arche nova’s headquarters in Germany.…
-
-### Responsable Eau Hygiène et Assainissement (EHA) — Médecins Sans Frontières — closes 2026-12-15
-https://reliefweb.int/node/4234462  
-Terms: data-me  
-Médecins Sans Frontières, association médicale humanitaire internationale créée en 1971, apporte une assistance médicale à des populations dont la vie est menacée : principalement en cas de conflits armés, mais aussi d'épidémies, de pandémies, de catastrophes naturelles ou encore d'exclusion des soins. MSF recrute en urgence des Responsables Eau Hygiène et Assainissement, notamment dans le cadre des projets médicaux déployés face à l'épidémie Ebola en cours en République Démocratique du Congo. **Votre mission** En tant que responsable Eau Hygiène et Assainissement (EHA), vous avez pour mission…
-
-### Sudan - Field Coordinator (M/F) - Ed Daein — Solidarités International — closes 2026-12-15
-https://reliefweb.int/node/4233157  
-Terms: data-me  
-**Desired start date: 12/01/2027** **Duration of the mission: 6 Months** **Location: Ed Daein - Darfur** **SOLIDARITES INTERNATIONAL (SI)** is an international humanitarian aid association which, since more than 40 years, has been providing assistance to populations affected by armed conflicts and natural disasters by meeting their basic needs for food, water and shelter. Particularly committed to the fight against diseases linked to unsafe water, the leading cause of death in the world, SI's interventions provide expertise in the field of access to drinking water, sanitation and hygiene promo…
-
-### Técnico/a Sanitario/a. Campamentos Saharauis — Médicos del Mundo — closes 2026-12-15
-https://reliefweb.int/node/4232549  
-Terms: data-me  
-## Misión El puesto tiene por objeto apoyar en el diseño, desarrollo y supervisión de las acciones en apoyo a los programas de salud sexual y reproductiva (PNSR) y salud infantil (PISIS) de los proyectos que la organización desarrolla en los Campamentos de personas Refugiadas Saharauis enTindouf. ## Ámbito geográfico deIntervención Campamentos de Población Refugiada Saharaui, Tindouf, Argelia. ## Organigrama Trabajará bajo la supervisión técnica de la Coordinación Sanitaria y trabajará junto con todo el equipo de Médicos del Mundo en terreno para el logro de los objetivos. ## Responsabilidades…
-
-### Médecin Intensiviste et Support qualité des soins Basé.e à Dakar/ Sénégal — ALIMA — closes 2026-12-15
-https://reliefweb.int/node/4229191  
-Terms: data-me  
-**PRÉSENTATION ALIMA** **L’ESPRIT ALIMA :** La raison d’être d’ALIMA est de sauver des vies et de soigner les populations les plus vulnérables, sans aucune discrimination identitaire, religieuse ou politique, à travers des actions basées sur la proximité, l’innovation et l’alliance d’organisations et d’individus. Nous agissons avec humanisme, impartialité et dans le respect de l’éthique médicale universelle. Pour accéder aux patients et aux patientes, nous nous engageons à intervenir de façon neutre et indépendante. **LES VALEURS et PRINCIPES de notre action, inscrits au sein de notre CHARTE :…
-
-### Procurement Officer, IT Major Enterprise Renewals — International Rescue Committee — closes 2026-12-16
-https://reliefweb.int/node/4241815  
-Terms: migration-data, data-me  
-***This position is open to candidates with existing work authorization in the location where the position is advertised. Successful candidates will be hired on a local employment contract and according to local salary scale.*** **Background** The International Rescue Committee (IRC) responds to the world’s worst humanitarian crises, helping to restore health, safety, education, economic wellbeing, and power to people devastated by conflict and disaster. Founded in 1933 at the call of Albert Einstein, the IRC is one of the world’s largest international humanitarian non-governmental organizatio…
-
-### Global Fund Grant Finance Manager — World Vision — closes 2026-12-16
-https://reliefweb.int/node/4242353  
-Terms: migration-data, data-me  
-With 75 years of experience, our focus is on helping the most vulnerable children overcome poverty and experience fullness of life. We help children of all backgrounds, even in the most dangerous places, inspired by our Christian faith. Come join our 33,000+ staff working in nearly 100 countries and share the joy of transforming vulnerable children’s life stories! **Here’s where you come in:** As **Global Fund Grant Finance Manager**, you will manage the day-to-day financial operations of the WVI CAR Global Fund TB/HIV and Malaria GC8 grant (CAR-Z-WVI). You will lead grant accounting, month-en…
-
-### Admin Assistant -Moyale — Peace Winds Japan — closes 2026-12-16
-https://reliefweb.int/node/4242182  
-Terms: migration-data, displacement, data-me  
-**Job Title: - Admin Assistant -Moyale** **Reporting to: - Project Officer** **Duty Station: - Moyale, Marsabit County, Kenya** **Contract Duration: - 3 months – Fixed Term Contract** The Administration Assistant provides efficient administrative, documentation and coordination support to the Moyale field team. The role ensures that administrative processes, record-keeping, communication with the Nairobi office, and basic office and logistical support functions run smoothly, enabling the technical and operational staff (Project Officer, WASH Officer, Emergency Assistance Officer, Logistics Ass…
-
-### Field Assistant (2 Positions) — Peace Winds Japan — closes 2026-12-16
-https://reliefweb.int/node/4242181  
-Terms: migration-data, displacement, data-me  
-**Job Title: - Field Assistant (2 Positions)** **Reporting to: - Project Officer** **Duty Station: - Moyale, Marsabit County, Kenya** **Contract Duration: - 3 months – Fixed Term Contract** The Field Assistant provides operational and community-level support for the timely, accountable and inclusive delivery of water, sanitation, hygiene and essential supplies assistance. The role bridges the technical officers and the affected communities, ensuring accurate beneficiary targeting, smooth activity implementation, basic monitoring, and effective two-way communication with displaced people and ho…
-
-### FSL & Nutrition Programme Quality Specialist (Roving) — MENTOR Initiative — closes 2026-12-16
-https://reliefweb.int/node/4242018  
-Terms: migration-data, data-me  
-**Title:** FSL & Nutrition Programme Quality Specialist (Roving) **Country:** South Sudan **Work Base:** Field-based with regular travel between MENTOR project locations and periodic presence in Juba **Reporting to:** Consortium Lead (FSL & Nutrition Manager) **Contract Type:** International Consultancy (Subject to funding approval) **Overall Job Purpose** The MENTOR Initiative (MENTOR) is implementing WFP-funded Food Security and Nutrition programmes across South Sudan, including General Food Assistance (GFA), Cash-Based Transfers (CBT), Blanket Supplementary Feeding Programme (BSFP), Early R…
-
-### Country Director — Norwegian People's Aid — closes 2026-12-16
-https://reliefweb.int/node/4241152  
-Terms: migration-data, data-me  
-Are you an experienced international leader ready to shape the next phase of a substantial and diverse country programme? Norwegian People’s Aid (NPA) is looking for a Country Director to lead its Syria programme, which is at an important stage of development, integration and growth. Based in Syria, you will report to the Regional Director for the Middle East and North Africa at Head Office. **What we offer:** - Lead one of NPA’s priority country programmes and build on an established, funded portfolio spanning humanitarian mine action, civilian protection and community-led social cohesion eff…
-
-### Consultancy - Endline Study — Dr. Denis Mukwege Foundation — closes 2026-12-16
-https://reliefweb.int/node/4241117  
-Terms: migration-data, data-me  
-***Title:*** Consultant(s) for the final external evaluation of the project: Strengthening Survivor Leadership and Resilience to End Violence Against Women and Girls Through Survivor-Led Networks ***Location:*** Home-based assignment, with travel for data collection \*\*\*Duration of assignment:\*\*\*January to March 2027, with final deliverables expected by 31 March 2027 [**The full Terms of Reference for this consultancy is available here**](https://www.mukwegefoundation.org/wp-content/uploads/2026/12/261119_ToR-endling-FV.pdf) ## **Background** The Dr. Denis Mukwege Foundation (MF) is an in…
-
-### Logistics Assistant – Office Operations and Travel — Deutsche Gesellschaft für Internationale Zusammenarbeit (GIZ) GmbH — closes 2026-12-16
-https://reliefweb.int/node/4240908  
-Terms: migration-data, data-me  
-GIZ has been operating in Syria since 1976. It has thus established valuable contacts in civil society and garnered experience that is now crucial for supporting the country. From 2013 onwards, it worked without government involvement with the assistance of local non-governmental organisations. Despite the difficult conditions, GIZ has consistently contributed to improving people’s living conditions. In view of the developments since December 2024, which have led Syria into a decisive phase of transformation, GIZ reopened its Country Office in Damascus in 2026. It is currently implementing 15 …
-
-### Program Coordinator - Yemen — INTERSOS — closes 2026-12-16
-https://reliefweb.int/node/4240697  
-Terms: migration-data, displacement, data-me  
-INTERSOS is an independent humanitarian organization that assists the victims of natural disasters, armed conflicts and exclusion. Its activities are based on the principles of solidarity, justice, human dignity, equality of rights and opportunities, respect for diversity and coexistence, paying special attention to the most vulnerable people. **Terms of reference** **Job Title:** Program Coordinator **Code:** SR-35-10282 **Duty station:** Aden, with frequent visits to field locations **Starting date:** 18/01/2027 **Contract duration:** 6 months \*\*Reporting to:\*\*Head of Mission **Functiona…
-
-### Inclusive Leadership Senior Officer — Caritas — closes 2026-12-16
-https://reliefweb.int/node/4240542  
-Terms: migration-data, data-me  
-**Caritas Internationalis** is a global confederation of 162 Catholic organisations working in more than 200 countries and territories. As an expression of the Church’s mission, we serve the poor, vulnerable and excluded, regardless of race or religion, working together for a just world. Guided by the values and principles of [Catholic Social Teaching](https://www.caritas.org/who-we-are/catholic-social-teaching/) and inspired by the Gospel, we work with people facing poverty, exclusion, conflict and the effects of climate change. It’s not only about reacting when crises happen. We stay, we lis…
-
-### Project Manager - Ukraine — INTERSOS — closes 2026-12-16
-https://reliefweb.int/node/4240143  
-Terms: migration-data, data-me  
-INTERSOS is an independent humanitarian organisation that assists the victims of natural disasters, armed conflicts and exclusion. Its activities are based on the principles of solidarity, justice, human dignity, equality of rights and opportunities, respect for diversity and coexistence, paying special attention to the most vulnerable people. ## **TERMS OF REFERENCE** - **Job Title:** Project Manager - **Code:** SR-60-10353 - **Duty station:** Location to be confirmed once the project is approved: Odesa or Mykolaiv - **Starting date:** 01/02/2027 - **Contract duration:** 12 months - **Reporti…
-
-### Senior Grant Manager – Ebola Response — International Rescue Committee — closes 2026-12-16
-https://reliefweb.int/node/4238470  
-Terms: migration-data, data-me  
-The International Rescue Committee (IRC) responds to the world's worst humanitarian crises, helping to restore health, safety, education, economic wellbeing, and power to people devastated by conflict and disaster. Founded in 1933 at the call of Albert Einstein, the IRC is one of the world's largest international humanitarian non-governmental organizations (INGO), at work in more than 40 countries and 29 U.S. cities helping people to survive, reclaim control of their future and strengthen their communities. A force for humanity, IRC employees deliver lasting impact by restoring safety, dignity…
-
-### Senior Innovation Associate — Spark Microgrants — closes 2026-12-16
-https://reliefweb.int/node/4238129  
-Terms: migration-data, data-me  
-**ABOUT SPARK MICROGRANTS** Spark MicroGrants believes in a world where everyone lives with dignity and determines their own positive future. Spark has worked in 1000+ villages in 6 countries and has pioneered a community-driven development model in sub-Saharan Africa. Spark works with NGO and Government partners to scale the model’s adoption and impact on rural communities - on their own terms. Our model combines facilitated community meetings with a small, discretionary grant to catalyze local action and institution building. Read more about our [Approach](https://www.sparkmicrogrants.org/th…
-
-### Caseworker — International Rescue Committee — closes 2026-12-16
-https://reliefweb.int/node/4234380  
-Terms: migration-data, displacement, data-me  
-The International Rescue Committee (IRC) responds to the world's worst humanitarian crises, helping to restore health, safety, education, economic wellbeing, and power to people devastated by conflict and disaster. Founded in 1933 at the call of Albert Einstein, the IRC is one of the world's largest international humanitarian non-governmental organizations (INGO), at work in more than 40 countries and 29 U.S. cities helping people to survive, reclaim control of their future and strengthen their communities. A force for humanity, IRC employees deliver lasting impact by restoring safety, dignity…
-
-### Malawi Farmer Behavior & Extension Design Lead — One Acre Fund — closes 2026-12-16
-https://reliefweb.int/node/4232833  
-Terms: migration-data, data-me  
-## **About One Acre Fund** Founded in 2006, One Acre Fund equips 5.5 million smallholder farmers to make their farms more productive. Across nine countries that together are home to two-thirds of Africa's farmers, we provide high-quality farm supplies, tree seedlings, accessible credit, modern agronomic training, and a wide range of other agricultural services. On average, this model enables any farmer to increase their income and assets on supported land by more than 35 percent, while permanently improving their resilience. This is all made possible by our team of 9,000+ full-time staff, draw…
-
-### Tupande Export Logistics Senior Specialist — One Acre Fund — closes 2026-12-16
-https://reliefweb.int/node/4230931  
-Terms: migration-data, data-me  
-## **About One Acre Fund** Founded in 2006, One Acre Fund equips 5.5 million smallholder farmers to make their farms more productive. Across nine countries that together are home to two-thirds of Africa's farmers, we provide high-quality farm supplies, tree seedlings, accessible credit, modern agronomic training, and a wide range of other agricultural services. On average, this model enables any farmer to increase their income and assets on supported land by more than 35 percent, while permanently improving their resilience. This is all made possible by our team of 9,000+ full-time staff, draw…
-
-### Malawi Extension Lead — One Acre Fund — closes 2026-12-16
-https://reliefweb.int/node/4230643  
-Terms: migration-data, data-me  
-## **About One Acre Fund** Founded in 2006, One Acre Fund equips 5.5 million smallholder farmers to make their farms more productive. Across nine countries that together are home to two-thirds of Africa's farmers, we provide high-quality farm supplies, tree seedlings, accessible credit, modern agronomic training, and a wide range of other agricultural services. On average, this model enables any farmer to increase their income and assets on supported land by more than 35 percent, while permanently improving their resilience. This is all made possible by our team of 9,000+ full-time staff, draw…
-
-### Malawi Extension Lead — One Acre Fund — closes 2026-12-16
-https://reliefweb.int/node/4230256  
-Terms: migration-data, data-me  
-## **About One Acre Fund** Founded in 2006, One Acre Fund equips 5.5 million smallholder farmers to make their farms more productive. Across nine countries that together are home to two-thirds of Africa's farmers, we provide high-quality farm supplies, tree seedlings, accessible credit, modern agronomic training, and a wide range of other agricultural services. On average, this model enables any farmer to increase their income and assets on supported land by more than 35 percent, while permanently improving their resilience. This is all made possible by our team of 9,000+ full-time staff, draw…
-
-### Child Friendly Space Manager — Lifting Hands International — closes 2026-12-16
-https://reliefweb.int/node/4238865  
-Terms: displacement  
-**Lifting Hands International** is looking for a **Child Friendly Space Manager** to start **at the end of January** in Greece with a minimum six-month commitment. Applications will be reviewed on a rolling basis. **About Us** Lifting Hands International operates a community center in Serres, a small city about an hour from Thessaloniki in Northern Greece. We work with a population of 1000+ refugees & asylum seekers at the local camps, providing regular aid distributions and a range of psychosocial support programs. **Role Profile** The Child Friendly Space (CFS) is a safe space for children (…
-
-### Senior Proposal Writer and BD Quality Advisor — International Rescue Committee — closes 2026-12-16
-https://reliefweb.int/node/4241027  
-Terms: data-me  
-***This position is open to candidates with existing work authorization in the location where the position is advertised. Successful candidates will be hired on a local employment contract and according to local salary scale.*** IRC’s Crisis Response, Recovery & Development department (CRRD) leads and delivers the IRC’s work in crisis-affected contexts around the world. In FY24, we served over 36M crisis-affected people with high quality humanitarian programming. This was achieved by over 16,000 staff across 350 offices in 40+ countries, working to deliver more than 600 individual grants and c…
-
-### Assistant - Support to the Pharmaceutical Sector in Syria — Deutsche Gesellschaft für Internationale Zusammenarbeit (GIZ) GmbH — closes 2026-12-16
-https://reliefweb.int/node/4240913  
-Terms: data-me  
-**Job description** Deutsche Gesellschaft für Internationale Zusammenarbeit (GIZ) GmbH is a federal German enterprise and supports the German Government to achieve its policy objectives in international cooperation and sustainable development. The department International Services (InS) is an integral part of GIZ and provides its services to international clients such as the European Union (EU), bi- and multilateral organisations, national governments as well as private sector companies. GIZ has been operating in Syria since 1976. It has thus established valuable contacts in civil society and …
-
-### Caritas Identity and Mission Senior Officer — Caritas — closes 2026-12-16
-https://reliefweb.int/node/4240541  
-Terms: data-me  
-**Caritas Internationalis** is a global confederation of 162 Catholic organisations working in more than 200 countries and territories. As an expression of the Church’s mission, we serve the poor, vulnerable and excluded, regardless of race or religion, working together for a just world. Guided by the values and principles of [Catholic Social Teaching](https://www.caritas.org/who-we-are/catholic-social-teaching/) and inspired by the Gospel, we work with people facing poverty, exclusion, conflict and the effects of climate change. It’s not only about reacting when crises happen. We stay, we lis…
-
-### Project Coordinator — Medair — closes 2026-12-16
-https://reliefweb.int/node/4240013  
-Terms: data-me  
-**Starting Date / Initial Contract Details** January 2027. Full-time, 12 months. **Role Summary** The Project Coordinator leads and manages the implementation of field projects, ensuring strategic direction, management, and evaluation. Key responsibilities include team leadership, security oversight, liaison and negotiation with local authorities and stakeholders to achieve project objectives effectively. The role involves assessments, research, and partnership development in response to evolving needs and alignment to Medair’s mandate. He/ she may be requested to coordinate disaster emergency…
-
-### Finance Assistant — Muslim Hands International — closes 2026-12-16
-https://reliefweb.int/node/4238908  
-Terms: data-me  
-**Position Title: Finance Assistant** **Reports to: Treasury Manager** **Location: Remote** **Terms of Employment: Contract (12 Months Fixed Term Contract, with 6-Months Probation Period (Contract is Extendable and Renewable))** **Helping every pound make a difference!** Are you organised, confident with numbers and looking for a finance role where your work contributes to a meaningful cause? Muslim Hands is looking for a proactive and detail-focused **Finance Assistant** to join our Finance Team. You will play an important role in ensuring donations and financial transactions are processed ac…
-
-### 24066 Mental Health and Psychosocial Support (MHPSS) Officer (P) — International Organization for Migration — closes 2026-12-17
-https://reliefweb.int/node/4241425  
-Terms: migration, migration-data, displacement  
-In The Gambia, IOM implements a wide range of programmes aimed at strengthening migration governance, supporting migrant protection and sustainable reintegration, and enhancing community resilience. As part of these efforts, IOM is implementing the project titled “Strengthening the Reintegration of Returnees in The Gambia (STRONG) at the Community Level”, funded under the European Union’s Flexible Mechanism for Migration and Forced Displacement. The Project aims to strengthen sustainable reintegration of Gambian returnees by combining community-based reintegration (CBR) and enhanced access to …
-
-### 24067 Reintegration Officer (P) — International Organization for Migration — closes 2026-12-17
-https://reliefweb.int/node/4241421  
-Terms: migration, migration-data, displacement, data-me  
-In The Gambia, IOM implements a wide range of programmes aimed at strengthening migration governance, supporting migrant protection and sustainable reintegration, and enhancing community resilience. As part of these efforts, IOM is implementing the project titled “Strengthening the Reintegration of Returnees in The Gambia (STRONG) at the Community Level”, funded under the European Union’s (EU) Flexible Mechanism for Migration and Forced Displacement. The Project aims to strengthen sustainable reintegration of Gambian returnees by combining Community-Based Reintegration (CBR) and enhanced acces…
-
-### Community Outreach Worker_ Borno State — INTERSOS — closes 2026-12-17
-https://reliefweb.int/node/4242638  
-Terms: migration-data, data-me  
-Main Purpose Under the direct supervision of the community-based protection officer, The Community Outreach worker is responsible for establishing relationships with communities in the areas of intervention based on trust and cooperation. S/he will aim at strengthening existing community resources, increasing community protection capacities and facilitating continuous two-way communication between INTERSOS and communities. Additionally, the Outreach Worker is responsible for implementing community-based outreach activities to raise awareness, identify vulnerable individuals, support referrals,…
-
-### Protection Information Management Officer _Borno State — INTERSOS — closes 2026-12-17
-https://reliefweb.int/node/4242632  
-Terms: migration-data, data-me  
-**Main Purpose** Under the direct supervision of the Protection Coordinator and working closely with the MEAL department, the Protection Quality and Data Management Officer will be responsible for gathering and analysing at field level, data generated through protection interventions to enhance consistent, accurate reporting and develop evidence-based information to inform program development and adaptation. The position will play a crucial role in supporting INTERSOS to enhance analysis and reporting on the quality and impact of protection activities and contextual protection needs and gaps a…
-
-### Protection Monitors Team Leader_Borno State — INTERSOS — closes 2026-12-17
-https://reliefweb.int/node/4242589  
-Terms: migration-data, data-me  
-The Protection Monitors Team Leader Is responsible for ensuring the overall implementation of activities **to monitor and respond to the protection/human rights situation of people affected** in the area of concern, while meeting quality standards. **Supervise protection monitor teams’ day to day work**, providing support in conducting mobile field visits to villages, camps and other urban settlements, assessing the security situation and facilitating access whenever needed **RESPONSIBILITIES** **Reporting to:** **Hierarchical: Technical Manager – Protection &** Project Manager **Functional**:…
-
-### Senior Civil Engineer — RedR Australia — closes 2026-12-17
-https://reliefweb.int/node/4242288  
-Terms: migration-data, data-me  
-## About the Opportunity We are seeking an experienced **Senior Civil Engineer** based in Nadi, Fiji, for a minimum two-year engagement. This is an exciting opportunity for a senior engineering professional to lead and deliver airport and aviation-focused civil infrastructure projects across Fiji and the wider Pacific region. The successful candidate will bring strong technical engineering expertise, proven project delivery capabilities and the ability to engage effectively with clients, government authorities, contractors and multidisciplinary teams. The role will combine technical leadership…
-
-### Social Worker_ Borno State — INTERSOS — closes 2026-12-17
-https://reliefweb.int/node/4242561  
-Terms: migration-data, data-me  
-**Main Purpose** The Social Worker implements activities and/or trainings in INTERSOS centers and outreach working directly with women, men, youth and children in line with Intersos Community based PSS guidelines under the Leadership of the PSS team leader **Reporting to:** **Hierarchical:** PSS Team Leader **Functional**: PSS Team Leader **Tasks** **Generic Duties:** - Conduct a daily variety of structured activities (recreational, psychosocial and non-formal education) within the center or outside, catering to the needs of children of different ages and genders and accordingly to the center …
-
-### Community-based Protection Officer — INTERSOS — closes 2026-12-17
-https://reliefweb.int/node/4242501  
-Terms: migration-data, data-me  
-**Main Purpose** Under the direct supervision of the Protection Manager, and with technical support and collaboration with the Program Protection Referent, the Community-Based Protection Officer will be responsible for the management and implementation of community-based protection activities across project/s, including close monitoring and follow-up of activities, gathering of data and evidence-based information to inform program development and adaptation. The position will play a crucial role in supporting the roll out of INTERSOS Community-Based Protection Guidelines, guaranteeing adequate…
-
-### Protection & Gender Based Violence Officer - Nakivale Refugee Settlement (Uganda) — HEKS/EPER — closes 2026-12-17
-https://reliefweb.int/node/4242230  
-Terms: migration-data, displacement, data-me  
-**About HEKS/EPER:** HEKS/EPER (Swiss Church Aid) is a faith-based international development and humanitarian organization committed to justice, human dignity, and sustainable development. In Uganda and South Sudan, our work focuses on supporting marginalized communities and building resilience through a triple nexus approach that integrates humanitarian response, sustainable development, and peacebuilding. We promote a rights-based, participatory, and conflict-sensitive approach that upholds dignity, inclusion, and accountability to affected populations. For further information about HEKS/EPE…
-
-### Multi- purpose Cash Assistance (MPCA) Officer - Nakivale Refugee Settlement (Uganda) — HEKS/EPER — closes 2026-12-17
-https://reliefweb.int/node/4242224  
-Terms: migration-data, displacement, data-me  
-**About HEKS/EPER:** HEKS/EPER (Swiss Church Aid) is a faith-based international development and humanitarian organization committed to justice, human dignity, and sustainable development. In Uganda and South Sudan, our work focuses on supporting marginalized communities and building resilience through a triple nexus approach that integrates humanitarian response, sustainable development, and peacebuilding. We promote a rights-based, participatory, and conflict-sensitive approach that upholds dignity, inclusion, and accountability to affected populations. For further information about HEKS/EPE…
-
-### PROJECT ACCOUNTANT — The Day After — closes 2026-12-17
-https://reliefweb.int/node/4242051  
-Terms: migration-data, data-me  
-**Overview of The Day After** The Day After (TDA) is an independent, Syrian-led civil society organization working to support a democratic transition in Syria. Since 2012, TDA has contributed to transition planning and has since shifted toward implementing programs that promote rule of law, good governance, constitutional reform, and civic engagement. TDA works closely with Syrian civil society actors, policymakers, and international stakeholders to develop evidence-based policy recommendations that support inclusive and sustainable governance in Syria. **Position Details** - **Position:** Pro…
-
-### PROJECT COORDINATOR - WASL PROJECT — The Day After — closes 2026-12-17
-https://reliefweb.int/node/4242048  
-Terms: migration-data, data-me  
-**Overview of The Day After** The Day After (TDA) is an independent, Syrian-led civil society organization working to support a democratic transition in Syria. Since 2012, TDA has contributed to transition planning and has since shifted toward implementing programs that promote rule of law, good governance, constitutional reform, and civic engagement. TDA works closely with Syrian civil society actors, policymakers, and international stakeholders to develop evidence-based policy recommendations that support inclusive and sustainable governance in Syria. **Position Details** - **Organization:**…
-
-### Lake Chad Emergency Project Manager (national contract) — Lutheran World Federation — closes 2026-12-17
-https://reliefweb.int/node/4241714  
-Terms: migration-data, data-me  
-Location: Liwa, Lac Tchad **Contract type: Fixed-Term National Contract (UPDATED)** Contract duration: 8 months Reports to: Program Coordinator Start date: January 2027 **Candidates must have valid residency and authorization to work in Chad.** **Lutheran World Federation (LWF) World Service (WS)** World Service is the humanitarian and development arm of the Lutheran World Federation. We are a widely recognized, international, faith-based organization working in over 20 countries. We are particularly known for our timely, compassionate, and professional humanitarian work, and for our field pre…
-
-### National Resource Development Advisor, South Asia and Pacific — World Vision — closes 2026-12-17
-https://reliefweb.int/node/4241545  
-Terms: migration-data, data-me  
-With 75 years of experience, our focus is on helping the most vulnerable children overcome poverty and experience fullness of life. We help children of all backgrounds, even in the most dangerous places, inspired by our Christian faith. Come join our 33,000+ staff working in nearly 100 countries and share the joy of transforming vulnerable children’s life stories! **Here’s where you come in:** As **National Resource Development Advisor, South Asia and Pacific**, you will strengthen sustainable local fundraising across World Vision South Asia Pacific by advising national offices on market intel…
-
-### Finance Coordinator — Nonviolent Peaceforce — closes 2026-12-17
-https://reliefweb.int/node/4241220  
-Terms: migration-data, data-me  
-**Job Title:** Finance Coordinator **Department:** Operations **Division:** Finance **Duty Station:** Tawila Sudan with travel to other locations **Technical Line Manager:** Head of Finance and Operations **Administrative Line Manager:** Head of Finance and Operations **Line Management Responsibility:** Finance Officer and Assistant **Position Type:** Full-time (National applicants only) **Nonviolent Peaceforce (NP)** is a dynamic, international non-governmental organisation. We work with people affected by violent conflicts to enhance their security and dignity through Unarmed Civilian Protec…
-
-### Senior Policy Advisor — Development Aid — closes 2026-12-17
-https://reliefweb.int/node/4241211  
-Terms: migration-data, data-me  
-We are working on behalf of our client, a globally recognized think tank with more than thirty years of experience solving our greatest sustainable development challenges. Our client provides deep expertise across critical policy areas with a collaborative approach to research, advice, and hands-on support that delivers real-world results. The organization comprises a diverse team of over three hundred experts working from offices in Canada and Switzerland, as well as other locations worldwide, including Indonesia. Our client is seeking a Senior Policy Advisor to join its ten-member Energy Pro…
-
-### Funding and Programme Coordination Manager — ForAfrika — closes 2026-12-17
-https://reliefweb.int/node/4241158  
-Terms: migration-data, data-me  
-ForAfrika is an African-founded and led organisation with over 40 years of impact across the continent. We partner with communities through our integrated development continuum: saving lives and building resilience to reach self-sufficiency through our Humanitarian & Development work and unlocking commercial viability through our Social Enterprise activities. We are Africans, delivering African-led solutions for Africa, and we stand by our promise: we’re committed to the long run, until the job is done and communities are enabled to thrive. **Background** Registered with the federal HAC in Sud…
-
-### Responsable des activités épidémiologiques F/H - Pool d'Urgence MSF OCP — Médecins Sans Frontières — closes 2026-12-17
-https://reliefweb.int/node/4240355  
-Terms: migration-data, data-me  
-Médecins Sans Frontières (MSF) is an international, independent, medical humanitarian organization created in 1971 that delivers emergency aid to people affected by armed conflict, epidemics, healthcare exclusion and natural disasters. Your main mission is assessing, implementing and maintaining the epidemiological surveillance systems/monitoring (if needed) according to MSF protocols, standards and procedures in order to contribute to appropriate evidence-based decision making using well managed health data in outbreak and emergency MSF programmes. **Main responsabilites** - Carrying out key …
-
-### Tupande Contract Management Specialist (Fixed-Term) — One Acre Fund — closes 2026-12-17
-https://reliefweb.int/node/4239236  
-Terms: migration-data, data-me  
-## **About One Acre Fund** Founded in 2006, One Acre Fund equips 5.5 million smallholder farmers to make their farms more productive. Across nine countries that together are home to two-thirds of Africa's farmers, we provide high-quality farm supplies, tree seedlings, accessible credit, modern agronomic training, and a wide range of other agricultural services. On average, this model enables any farmer to increase their income and assets on supported land by more than 35 percent, while permanently improving their resilience. This is all made possible by our team of 9,000+ full-time staff, draw…
-
-### Midwife Activity Manager - Ebola Emergency Pool - Mandatory French proficiency — Médecins Sans Frontières — closes 2026-12-17
-https://reliefweb.int/node/4238859  
-Terms: migration-data, data-me  
-**MIDWIFE ACTIVITY MANAGER – EBOLA EMERGENCY POOL** **PURPOSE** Defining, coordinating, monitoring all midwife and maternity related activities in a project area, according to **MSF** policies, protocols and standards in order to provide a high-quality Mother and Child Health (MCH) care to the population. **WHO WE ARE LOOKING FOR: A SENIOR MIDWIFE ACTIVITY MANAGER IN THE DEMOCRATIC REPUBLIC OF THE CONGO – EBOLA EMERGENCY RESPONSE** - Available for deployment within the next 3 months for your first rotation of 12-16 weeks, followed by a mandatory 21-day post-deployment monitoring period. - Fren…
-
-### Mental Health Activity Manager - Ebola Emergency Pool - Mandatory French proficiency — Médecins Sans Frontières — closes 2026-12-17
-https://reliefweb.int/node/4238858  
-Terms: migration-data  
-**MENTAL HEALTH ACTIVITY MANAGER – EBOLA EMERGENCY POOL** **PURPOSE** Defining, coordinating and monitoring all mental health related activities in the project area including management of staff, ensuring the quality of care and analysing statistics and reports, according to MSF protocols in order to provide the most appropriate support for patients **WHO WE ARE LOOKING FOR A MENTAL HEALTH ACTIVITY MANAGER IN THE DEMOCRATIC REPUBLIC OF THE CONGO – EBOLA EMERGENCY RESPONSE** - Available for deployment within the next 3 months for your first rotation of 12-16 weeks, followed by a mandatory 21-da…
-
-### Safeguarding and Human Resources Investigator- Africa Region — Prosper Global — closes 2026-12-17
-https://reliefweb.int/node/4238739  
-Terms: migration-data, data-me  
-**Location**: Africa Region, Asia, Middle East and Europe (AMEE) where Proper Global offices have presence. **Position Status**: Full-Time **Salary Level:** National Salary scale **Risk Level**: **x☐ Level 3** ☐Level 2 ☐Level 1 (**Level 3**: Frequent contact with participants, direct contact with children, access to sensitive data, and/or high level of accountability. **Level 2:** Some contact with participants; unplanned non-direct contact with children. **Level 1**: Likely to have no contact with participants or sensitive data) **About Prosper Global** Barely enough is not enough for anyone.…
-
-### Retention Marketing Manager — International Rescue Committee — closes 2026-12-17
-https://reliefweb.int/node/4238626  
-Terms: migration-data, data-me  
-The International Rescue Committee (IRC) responds to the world's worst humanitarian crises, helping to restore health, safety, education, economic wellbeing, and power to people devastated by conflict and disaster. Founded in 1933 at the call of Albert Einstein, the IRC is one of the world's largest international humanitarian non-governmental organizations (INGO), at work in more than 40 countries and 29 U.S. cities helping people to survive, reclaim control of their future and strengthen their communities. A force for humanity, IRC employees deliver lasting impact by restoring safety, dignity…
-
-### Senior Accounting Specialist — IDinsight — closes 2026-12-17
-https://reliefweb.int/node/4238594  
-Terms: migration-data, data-me  
-## **About IDinsight** *We're a global data and evidence advisory, working with governments, philanthropies, and non-profits to improve lives at scale, using technology and AI where they can deliver the most impact.* IDinsight is a global nonprofit that equips leaders with the data, evidence and technology to improve lives at scale. We partner with governments, NGOs, multilaterals, and funders to support decisions at every stage of their impact journey – from bold pilots to nationwide scale-ups. Our teams bring rigorous evidence and practical insights so leaders can make informed decisions tha…
-
-### Program Quality and Design Coordinator — Global Support and Development — closes 2026-12-17
-https://reliefweb.int/node/4238505  
-Terms: migration-data, data-me  
-**\*\*\* Unable to provide sponsorship at this time. Only considering persons eligible to work in the United States.** Global Support and Development (GSD) is seeking an experienced **Program Quality and Design Coordinator**. This is an **on-site** position located in **Charlotte, North Carolina** with up to **30%** international travel. Are you ready to architect programs that save lives and build long-term disaster resilience? If you are a disaster risk and evaluation expert who thrives on co-creating Theories of Change, scaling innovative readiness frameworks, and mentoring teams to turn da…
-
-### Program Quality Evaluator — Global Support and Development — closes 2026-12-17
-https://reliefweb.int/node/4238503  
-Terms: migration-data, data-me  
-**\*\*\* Unable to provide sponsorship at this time. Only considering persons eligible to work in the United States.** Global Support and Development (GSD) is seeking an experienced **Program Quality Evaluator**. This is an **on-site** position located in **Charlotte, North Carolina** with up to **30%** international travel. Are you a data detective who gets excited by messy field reality, elegant Theories of Change, and using evidence to drive real-world impact? If you know your way around both experimental designs and cutting-edge AI tools—and you’d rather spend your time translating complex…
-
-### MOZAMBIQUE - DEPUTY COUNTRY DIRECTOR FOR PROGRAMS (M/F) - CABO DELGADO — Solidarités International — closes 2026-12-17
-https://reliefweb.int/node/4234654  
-Terms: migration-data, displacement, data-me  
-## ABOUT US **Desired start date: ASAP** **Duration of the mission: 6 months** **Location: CABO DELGADO** **SOLIDARITES INTERNATIONAL (SI)** is an international humanitarian aid association which, since more than 40 years, has been providing assistance to populations affected by armed conflicts and natural disasters by meeting their basic needs for food, water and shelter. Particularly committed to the fight against diseases linked to unsafe water, the leading cause of death in the world, SI's interventions provide expertise in the field of access to drinking water, sanitation and hygiene prom…
-
-### Tupande Transport and Dispatch Senior Supervisor — One Acre Fund — closes 2026-12-17
-https://reliefweb.int/node/4230894  
-Terms: migration-data, data-me  
-## About One Acre Fund Founded in 2006, One Acre Fund equips 5.5 million smallholder farmers to make their farms more productive. Across nine countries that together are home to two-thirds of Africa's farmers, we provide high-quality farm supplies, tree seedlings, accessible credit, modern agronomic training, and a wide range of other agricultural services. On average, this model enables any farmer to increase their income and assets on supported land by more than 35 percent, while permanently improving their resilience. This is all made possible by our team of 9,000+ full-time staff, drawn fr…
-
-### (2) Responsable de Programmes Desk - Siège Dakar - H/F / (2) Programs Manager, Desk - Dakar Headquarters - M/F — ALIMA — closes 2026-12-17
-https://reliefweb.int/node/4240302  
-Terms: displacement, data-me  
-## ALIMA recrute deux Responsables de Programmes Desk (H/F) Siège Dakar, Sénégal · CDI de droit sénégalais · Déplacements terrain fréquents (30 %) · Prise de poste : 2027 Vous souhaitez mettre votre expertise opérationnelle au service de projets humanitaires à fort impact et contribuer aux orientations stratégiques d’une organisation médicale internationale ? Rejoignez-nous ! Au sein de la Direction des opérations, ALIMA ouvre deux postes de Responsable de Programmes, chacun à la tête d’un Desk couvrant quatre pays d’intervention. Vous serez le lien entre le siège, les équipes de coordination …
-
-### Country Protection Manager — Danish Refugee Council — closes 2026-12-17
-https://reliefweb.int/node/4240295  
-Terms: displacement, data-me  
-Danish Refugee Council, one of the world’s leading humanitarian NGOs, is currently looking for a highly qualified Country Protection Manager for DRC Sudan. This role has a country focus and ensures compliance to DRC procedures and guidelines within the country. The role contributes to the development of country strategies, which are translated into action plans and day-to-day tasks. The role provides technical support and guidance to field staff. This role is based in Khartoum **About the job** The Country Protection Manager has the overall responsibility for providing technical and programmat…
-
-### WATER AND SANITATION MANAGER - CONSTRUCTION (M/F/D) — Médecins Sans Frontières — closes 2026-12-17
-https://reliefweb.int/node/4238906  
-Terms: displacement, data-me  
-**CONTEXT** MSF is supporting the re-opening of a public maternity hospital in Haiti. The project focuses on restoring a 3,000 sq m medical facility in Port-au-Prince, to deliver critical Sexual and Reproductive Health (SRH) care. **MAIN PURPOSE** As a water and sanitation Manager & Construction working with MSF, you can help ensure access to lifesaving healthcare for people in need. Our water and sanitation experts design and manage water and sanitation projects in addition to supervising and training staff. **ACCOUNTABILITIES** ***Wastewater Treatment Plant (WWTP / MBBR / ABR) Implementation…
-
-### NIGERIA - GRANTS & PARTNERSHIP HEAD OF DEPARTMENT (M/F) - ABUDJA — Solidarités International — closes 2026-12-17
-https://reliefweb.int/node/4235522  
-Terms: displacement, data-me  
-## About us **Desired start date: 15/12/2026** **Duration of the mission: 12 months** **Location: ABUJA** **SOLIDARITES INTERNATIONAL (SI)** is an international humanitarian aid association which, since more than 40 years, has been providing assistance to populations affected by armed conflicts and natural disasters by meeting their basic needs for food, water and shelter. Particularly committed to the fight against diseases linked to unsafe water, the leading cause of death in the world, SI's interventions provide expertise in the field of access to drinking water, sanitation and hygiene prom…
-
-### Safety Manager (Deputy Head of Safety) (re-advertisement) — Danish Refugee Council — closes 2026-12-17
-https://reliefweb.int/node/4222327  
-Terms: displacement  
-**Danish Refugee Council (DRC)** is a leading protection agency with a mandate to protect, advocate and promote durable solutions for displacement affected populations. DRC has been operating in Ukraine since 2014, currently DRC employs over 800 staff in Ukraine and implements emergency response in the Protection, Livelihoods, Shelter/NFIs and Humanitarian Disarmament and Peacebuilding (humanitarian mine action) sectors, using direct interventions, support to duty bearers and civil society organizations (CSOs), and partnerships with CSOs. DRC will continue and adapt its durable solutions portf…
-
-### RFP SFL-GMB-RFP-2026-004 Consultancy Services: Development of a Special Target Enterprise Regulation for Gambia Investment and Export Promotion Agency — Shelter for Life — closes 2026-12-17
-https://reliefweb.int/node/4241650  
-Terms: data-me  
-Shelter For Life International (SFL), headquartered in Minnesota, USA, is an international relief and development organization with over 40 years of experience in providing sustainable development and humanitarian assistance in developing countries around the world. **Project background:** Shelter For Life International (SFL) is implementing the CROP-H Project using a market-based approach in partnership with multiple stakeholders across the horticulture value chain. This five-year United States Department of Agriculture (USDA) Food for Progress (FFPr) Project in The Gambia aims to increase fo…
-
-### ENERGY MANAGER (BASED IN SUDAN-DARFUR) — Médecins Sans Frontières — closes 2026-12-17
-https://reliefweb.int/node/4241181  
-Terms: data-me  
-**MAIN PURPOSES** Planning, coordinating and monitoring all logistics activities in the project related to electricity according to MSF protocols and standards in order to ensure an optimal running of the project. **ACCOUNTABILITIES** - In collaboration with the Project Coordinator and the Logistics / Technical Logistics Coordinator, planning, establishing and reviewing the electrical activities in the mission/project, including its annual budget, in order to identify and give a response to the needs of the mission and the targeted population. - Monitoring and ensuring the implementation of th…
-
-### COORDINATEUR.TRICE PROJET RECHERCHE – EBOLA Nord Kivu - H/F — ALIMA — closes 2026-12-17
-https://reliefweb.int/node/4240309  
-Terms: data-me  
-**PRÉSENTATION ALIMA EN RDC** Le 15 mai 2026, les autorités de la République démocratique du Congo ont déclaré une nouvelle flambée de maladie à virus Ebola dans la province de l’Ituri. Le virus identifié appartient à l’espèce Bundibugyo ebolavirus, pour laquelle aucun vaccin ni traitement spécifique n’a démontré d’efficacité à ce jour. Cette situation souligne l'importance de la recherche clinique afin d'évaluer rapidement des stratégies de prévention et de prise en charge adaptées à ce variant. La génération de données scientifiques robustes est essentielle pour orienter la réponse de santé …
-
-### Regional Proposal Development Officer — Tearfund — closes 2026-12-17
-https://reliefweb.int/node/4240098  
-Terms: data-me  
-Tearfund is looking for a Regional **Proposal Development Officer** for its East & Central Africa (ECA) Region to play a vital role in our mission of following Jesus where the need is greatest, responding to crises, and partnering with local churches to bring restoration to those living in poverty. The Regional **Proposal Development Officer** is responsible for providing hands-on capacity to six Country Programmes—Burundi, Rwanda, DRC, CAR, South Sudan, and Ethiopia—to develop high-quality, competitive proposals for institutional donors, foundations, and private companies, as well as multi-co…
-
-### République Démocratique du Congo : Chargée MEAL et Développement de Projets Consortium – Kinshasa — Agency for Technical Cooperation and Development — closes 2026-12-17
-https://reliefweb.int/node/4238635  
-Terms: data-me  
-**CDD | 6 mois | ASAP** ## Acted ***Qui sommes-nous*** Acted travaille avec 19 millions de personnes dans 43 pays au carrefour de l’humanitaire, du développement, et des programmes climatiques et environnementaux. Grâce à une connaissance poussée des contextes et l’adoption de technologies émergentes, nous sauvons des vies, allégeons les souffrances, et protégeons et restaurons notre planète. Travaillant avec un écosystème croissant de partenaires locaux, nationaux et internationaux, nous poursuivons un objectif commun : un monde 3Zéro : Zéro Exclusion, Zéro Carbone, Zéro Pauvreté. ***Qui cher…
-
-### Programme Coordinator Delegate (m/f/d) — Austrian Red Cross — closes 2026-12-17
-https://reliefweb.int/node/4237909  
-Terms: data-me  
-The Austrian Red Cross (AutRC) is seeking an experienced and committed **Programme Coordinator** to join the Joint Delegation of the Austrian and Finnish Red Cross (AutRC/FinRC) in Kyiv, Ukraine. Working closely with the Ukrainian Red Cross Society (URCS) and partners within the International Red Cross and Red Crescent Movement, you will help translate humanitarian priorities into effective programmes supporting conflict-affected communities. **Your mission** - Serve as the primary AutRC/FinRC counterpart to URCS programme departments, including health and social care, civil protection and dis…
-
-### Internship at USCRI El Salvador — Habesha Project — closes 2026-12-18
-https://reliefweb.int/node/4212302  
-Terms: migration, migration-data, data-me  
-**About United States Committee for Refugees and Immigrants** The U.S. Committee for Refugees and Immigrants (USCRI), established in 1911, is a nongovernmental, not-for-profit international organization dedicated to addressing the needs and rights of refugees and immigrants. **About the REDII Bridges of Life Program** The REDII Bridges of Life Project is an initiative of USCRI El Salvador, implemented in collaboration with Ministry of Foreign Affairs of El Salvador, aimed at supporting the sustainable reintegration of returned migrants through technical-vocational training, psychosocial suppor…
-
-### Internship at USCRI México — Habesha Project — closes 2026-12-18
-https://reliefweb.int/node/4211513  
-Terms: migration, migration-data, displacement, data-me  
-**About the internship program** USCRI Mexico internship program seeks for people who have different profiles to support the team in different areas of the organization. The applicants will be matched to an area or program based on their motivations, interests, previous experiences, academic background and skills. ## **Areas and responsibilities** The responsibilities will be related to the specific area of the internship, the following is a brief description of the intern's role in each area. - **Strategic Development and Engagement:** The Strategic Development and Engagement (SDE) area ensur…
-
-### PSS/Case management Team Leader_ Borno State — INTERSOS — closes 2026-12-18
-https://reliefweb.int/node/4242655  
-Terms: migration-data, data-me  
-**Main Purpose** Under the direct supervision of the Project Manager and the technical supervision of the MHPSS Specialist (in case of absence, Program Protection Referent) , the PSS Team Leader will be primarily responsible for ensuring the overall implementation of activities to address mental health and psychosocial needs while meeting quality standards. The PSS Team Leader will directly supervise the day-to-day work of the PSS Workers / Social Workers and Psychologists working in their district(s). They will also provide weekly/monthly reports to the Program Protection Referent. **Reportin…
-
-### Psychologist_ Borno State — INTERSOS — closes 2026-12-18
-https://reliefweb.int/node/4242645  
-Terms: migration-data, data-me  
-**Main Purpose** Provide specialized services and individual psychological support for people with moderate to severe mental and/or emotional disorders in the different areas of intervention. Provide technical support to protection staff to implement sound psychosocial support (PSS) activities for children and adults. **Reporting to:** **Hierarchical:** PSS Team Leader **Functional**: PSS Team Leader / MHPSS specialist (if the PSS team leader is not technical) **Tasks** - Collaborate with the Protection Project Referent and MHPSS Specialist for the development of the project’s overall PSS comp…
-
-### Program Manager, New Water Access — Water for Good — closes 2026-12-18
-https://reliefweb.int/node/4242234  
-Terms: migration-data, data-me  
-**Position Summary:** The Program Manager, New Water Access leads Water for Good's delivery of new water infrastructure in Berbérati and the surrounding intervention areas, including boreholes, solar-powered piped systems, and water, sanitation, and handwashing facilities at schools and health centers. The role manages the engineering, drilling, design and construction, and monitoring and evaluation teams, and is accountable for delivering work on schedule, within budget, and to Water for Good, government, and donor standards. The Program Manager works closely with the Finance, Human Resources…
-
-### National Protection Officer — Nonviolent Peaceforce — closes 2026-12-18
-https://reliefweb.int/node/4242125  
-Terms: migration-data, data-me  
-**Job Title:** National Protection Officer **Department:** Programming **Division:** Programme Implementation **Duty Station:** Tawi-tawi **Area of Responsibility (AoR):** Tawi-tawi **Line Manager:** Field Coordinator **Line Management Responsibility:** None **Position Type/Level of Effort:** Full-time (100%) **Nonviolent Peaceforce (NP)** is a dynamic, international non-governmental organisation. We work with people affected by violent conflicts to enhance their security and dignity through Unarmed Civilian Protection (UCP). We work to reduce violence, protect civilians in countries affected …
-
-### Field Officer – Laboratory Application — Mission for Essential Drugs and Supplies — closes 2026-12-18
-https://reliefweb.int/node/4241792  
-Terms: migration-data, data-me  
-Mission for Essential Drugs and Supplies (MEDS) is a faith-based health solutions provider founded by an ecumenical partnership of the Kenya Conference of Catholic Bishops (KCCB) and the Christian Health Association of Kenya (CHAK). The Organization’s core mandate is being a reliable provider for quality and affordable Health Products and Technologies, Quality Assurance and Health Systems Strengthening Services. MEDS was established in 1986 and serves clients spread throughout Kenya, other regions in Africa and beyond. The position will report to the Medical Equipment and Devices Supervisor an…
-
-### Medical Equipment and Devices Supervisor — Mission for Essential Drugs and Supplies — closes 2026-12-18
-https://reliefweb.int/node/4241789  
-Terms: migration-data, data-me  
-Mission for Essential Drugs and Supplies (MEDS) is a faith-based health solutions provider founded by an ecumenical partnership of the Kenya Conference of Catholic Bishops (KCCB) and the Christian Health Association of Kenya (CHAK). The Organization’s core mandate is being a reliable provider for quality and affordable Health Products and Technologies, Quality Assurance and Health Systems Strengthening Services. MEDS was established in 1986 and serves clients spread throughout Kenya, other regions in Africa and beyond. The position will report to the Business Development and Marketing Manager …
-
-### Senior Vice President, Programming Quality & Technical Support — Feed the Children — closes 2026-12-18
-https://reliefweb.int/node/4241415  
-Terms: migration-data, data-me  
-**Position purpose:** The Senior Vice President, Programming Quality & Technical Support will lead how Feed the Children designs, funds, measures and continuously improves programming across Africa, Asia and Latin America. Founded in 1979 and headquartered in Oklahoma City, Feed the Children reached 14.9 million people in the U.S. and abroad in FY25 and distributed 75.1 million pounds of food and resources; its international programs operate in 8 countries, and 98% of international staff are local nationals. As the organization's technical authority and program quality leader, the SVP will set…
-
-### Pedagogical Manager — Médecins Sans Frontières — closes 2026-12-18
-https://reliefweb.int/node/4241403  
-Terms: migration-data, data-me  
-Médecins Sans Frontières (MSF) is an international medical humanitarian organization that provides assistance to people affected by conflict, epidemics, disasters, or exclusion from healthcare. MSF Academy for Healthcare is a training initiative by Médecins Sans Frontières that builds the skills and competencies of medical and paramedical workers in crisis-affected regions. The MSF Academy for Healthcare (hereinafter referred to as “MSF Academy”) focuses on strengthening the skills and competencies of healthcare workers in MSF projects, with the will to have a long-term impact on the quality o…
-
-### CDDU - SYRIA - Program Coordinator — La Chaîne de l'Espoir — closes 2026-12-18
-https://reliefweb.int/node/4241374  
-Terms: migration-data, data-me  
-**About La Chaine de l'Espoir** La Chaîne de l’Espoir (CDE) is a French non-profit organization founded in 1994. Its mission is to ensure that every woman and child has access to the medical care they need, regardless of where they are born. Specialized in pediatric and cardiac surgery, CDE delivers surgical care to those who cannot access it locally, strengthens hospitals and trains medical teams in partner countries, and supports education and primary healthcare for women and children, in close partnership with local medical networks. **PROGRAM IN SYRIA** La Chaîne de l'Espoir has been prese…
-
-### Deputy Safety Advisor (Kenya nationals only) — International NGO Safety Organisation — closes 2026-12-18
-https://reliefweb.int/node/4241244  
-Terms: migration-data, data-me  
-**Organisation Background** Founded in 2011, the International NGO Safety Organisation (INSO) is an international non-governmental organisation that supports humanitarian aid workers by establishing safety coordination platforms in insecure contexts. INSO provides registered NGOs with free services, including real-time incident tracking, analytical reports, safety data and mapping, crisis management support, staff orientations, and training. INSO works in 26 of the world’s most insecure countries and is headquartered in The Hague, the international city of peace and justice. **INSO Kenya** INS…
-
-### Finance Manager -DRC — International NGO Safety Organisation — closes 2026-12-18
-https://reliefweb.int/node/4241222  
-Terms: migration-data, data-me  
-**Organisation Background** Founded in 2011, the International NGO Safety Organisation (INSO) is an international non-governmental organisation that supports humanitarian aid workers by establishing safety coordination platforms in insecure contexts. INSO provides registered NGOs with free services, including real-time incident tracking, analytical reports, safety data and mapping, crisis management support, staff orientations, and training. INSO works in 26 of the world’s most insecure countries and is headquartered in The Hague, the international city of peace and justice. **INCO DRC** We ha…
-
-### Monitoring, Evaluation and Research Specialist — Société de Développement International — closes 2026-12-18
-https://reliefweb.int/node/4240820  
-Terms: migration-data, data-me  
-## About the assignment Société de Développement International Inc. (SDI Inc.) is a Canadian organization specialised in socio-economic studies, evaluations and large-scale surveys, working mainly in Africa. SDI Inc. has been shortlisted by the Ministry of Transport and Public Works of Malawi to submit a proposal for the end of project completion evaluation of a regional trade and connectivity project financed by the World Bank (IDA). The project supports Malawi and Mozambique in increasing regional trade coordination, reducing trade costs and time, developing regional value chains and improvi…
-
-### International Trade Facilitation Expert — Société de Développement International — closes 2026-12-18
-https://reliefweb.int/node/4240817  
-Terms: migration-data, data-me  
-## About the assignment Société de Développement International Inc. (SDI Inc.) is a Canadian organization specialised in socio-economic studies, evaluations and large-scale surveys, working mainly in Africa. SDI Inc. has been shortlisted by the Ministry of Transport and Public Works of Malawi to submit a proposal for the end of project completion evaluation of a regional trade and connectivity project financed by the World Bank (IDA). The project supports Malawi and Mozambique in increasing regional trade coordination, reducing trade costs and time, developing regional value chains and improvi…
-
-### Team Leader — Société de Développement International — closes 2026-12-18
-https://reliefweb.int/node/4240816  
-Terms: migration-data, data-me  
-## About the assignment Société de Développement International Inc. (SDI Inc.) is a Canadian organization specialised in socio-economic studies, evaluations and large-scale surveys, working mainly in Africa. SDI Inc. has been shortlisted by the Ministry of Transport and Public Works of Malawi to submit a proposal for the end of project completion evaluation of a regional trade and connectivity project financed by the World Bank (IDA). The project supports Malawi and Mozambique in increasing regional trade coordination, reducing trade costs and time, developing regional value chains and improvi…
-
-### Senior Investigator — DT Global — closes 2026-12-18
-https://reliefweb.int/node/4240626  
-Terms: migration-data, data-me  
-## Job Brief Open to applicants based in Australia. Ability to travel internationally at short notice. **About DT Global Asia Pacific** At DT Global Asia Pacific, we aim to positively impact people’s lives through delivery excellence. As a leading implementing partner across Asia and the Pacific, we co-create locally led solutions in partnership with governments, communities, and stakeholders. We bring together talented teams and deep regional expertise to deliver initiatives that promote inclusive economic growth, essential services, and resilient, secure communities. With over 1,500 staff, e…
-
-### SEP Commodity & Distributions Manager — World Relief — closes 2026-12-18
-https://reliefweb.int/node/4240620  
-Terms: migration-data, displacement, data-me  
-**ORGANIZATION SUMMARY:** World Relief is a global humanitarian organization whose mission is to boldly engage the world’s greatest crises. The organization was founded in the aftermath of World War II to respond to the urgent humanitarian needs of war-torn Europe. Since then, for 80 years, across 100 countries, World Relief has partnered with communities to build a world where families thrive and communities flourish. Today, organizational programming focuses on humanitarian and disaster response, community strengthening and resilience, and refugee & immigrant services and advocacy. **POSITIO…
-
-### KNOWLEDGE MANAGEMENT OFFICER — 11.11.11; African Agricultural Technology Foundation — closes 2026-12-18
-https://reliefweb.int/node/4240529  
-Terms: migration-data, data-me  
-**About AATF** The African Agricultural Technology Foundation (AATF) is an African-led, not-for-profit organization, founded in 2003, that facilitates public–private partnerships to deliver innovative agricultural technologies to smallholder farmers in Sub-Saharan Africa. Through product development, seed systems and work on the enabling environment, AATF helps improve food security, nutrition, resilience and livelihoods. **The Role** AATF sees knowledge management (KM) as a strategic function: it strengthens organizational learning, improves project effectiveness, supports evidence-based deci…
-
-### HR SPECIALIST/ HOMERE REFERENT — Médecins Sans Frontières — closes 2026-12-18
-https://reliefweb.int/node/4240361  
-Terms: migration-data, data-me  
-**Médecins Sans Frontières,** founded in 1971, is an international medical humanitarian organization that provides emergency medical assistance to people affected by conflict, epidemics, disasters or exclusion from health care. Our teams are made up of tens of thousands of medical professionals, logistics, administrative and various other professions, all guided by our medical ethics and our principles of impartiality, independence and neutrality. **MSF WaCA,** created in 2019, is the first MSF headquarters in Africa, and responds to the desire to reinvent the MSF movement after 50 years of hu…
-
-### Global Donor Engagement Officer — International Rescue Committee — closes 2026-12-18
-https://reliefweb.int/node/4238959  
-Terms: migration-data, data-me  
-The International Rescue Committee (IRC) responds to the world's worst humanitarian crises, helping to restore health, safety, education, economic wellbeing, and power to people devastated by conflict and disaster. Founded in 1933 at the call of Albert Einstein, the IRC is one of the world's largest international humanitarian non-governmental organizations (INGO), at work in more than 40 countries and 29 U.S. cities helping people to survive, reclaim control of their future and strengthen their communities. A force for humanity, IRC employees deliver lasting impact by restoring safety, dignity…
-
-### Protection Specialist — International Rescue Committee — closes 2026-12-18
-https://reliefweb.int/node/4238857  
-Terms: migration-data, data-me  
-The International Rescue Committee (IRC) responds to the world's worst humanitarian crises, helping to restore health, safety, education, economic wellbeing, and power to people devastated by conflict and disaster. Founded in 1933 at the call of Albert Einstein, the IRC is one of the world's largest international humanitarian non-governmental organizations (INGO), at work in more than 40 countries and 29 U.S. cities helping people to survive, reclaim control of their future and strengthen their communities. A force for humanity, IRC employees deliver lasting impact by restoring safety, dignity…
-
-### Emergency Health Manager — Medair — closes 2026-12-18
-https://reliefweb.int/node/4238738  
-Terms: migration-data, data-me  
-## Starting Date / Initial Contract Details ASAP. Full-time, 12 Months ## Role Summary Under the supervision of the Emergency Health Project Manager, the Emergency Health Manager supports the day-to-day implementation of Medair's Ebola response activities. The role focuses on technical oversight, supervision of field teams, quality assurance, monitoring, reporting, and strengthening health facility and community capacity in Ebola prevention and response. ## Project Overview Medair's Ebola response supports key outbreak pillars including Infection Prevention and Control (IPC), surveillance, ref…
-
-### Recruitment Partner — Medair — closes 2026-12-18
-https://reliefweb.int/node/4238736  
-Terms: migration-data, data-me  
-## Starting Date / Initial Contract Details January 2027. Full-time, open-ended contract ## Role Summary The Recruitment Partners implement Medair’s international recruitment strategy by proactively sourcing, screening, and selecting suitable candidates for all vacant and up-coming positions. This role contributes to the talent pipeline development, manages recruitment systems, and collaborates with key stakeholders to ensure effective hiring aligned with Medair’s values and operational needs. ## Project Overview Medair’s global HR function enables effective humanitarian programming by ensurin…
-
-### Administrative Assistant, Global Board Engagement — International Rescue Committee — closes 2026-12-18
-https://reliefweb.int/node/4234682  
-Terms: migration-data, data-me  
-The International Rescue Committee (IRC) responds to the world's worst humanitarian crises, helping to restore health, safety, education, economic wellbeing, and power to people devastated by conflict and disaster. Founded in 1933 at the call of Albert Einstein, the IRC is one of the world's largest international humanitarian non-governmental organizations (INGO), at work in more than 40 countries and 29 U.S. cities helping people to survive, reclaim control of their future and strengthen their communities. A force for humanity, IRC employees deliver lasting impact by restoring safety, dignity…
-
-### Staff Auditor — Habitat for Humanity — closes 2026-12-18
-https://reliefweb.int/node/4233708  
-Terms: migration-data, data-me  
-**Opportunity Type:** Regular **Summary:** Habitat for Humanity International (HFHI) is currently seeking a talented professional for the role of a Staff Auditor. The Staff Auditor will help evaluate the adequacy and effectiveness of the internal controls of various departments at HFHI's headquarters, HFHI's international area offices, and selected programs of Habitat's U.S. and international organizations. This position will be remotely based within the US and will require 40-60% domestic and/or international travel. **Key Responsibilities:** - Assist with the planning, execution, and reporti…
-
-### Psychosocial Counsellor Intern — Center for Victims of Torture — closes 2026-12-18
-https://reliefweb.int/node/4241548  
-Terms: displacement  
-**Position Summary:** The internship is designed to provide practical learning opportunities and professional exposure to psychosocial counseling, trauma-informed care, and mental health support for survivors of torture, conflict, and related trauma. Under the close guidance and supervision of the Psychotherapist Trainer and Counseling Staff, the intern will have the opportunity to observe, participate in, and support the delivery of psychosocial interventions for individuals, families, groups, and communities. The internship will provide an opportunity to translate academic knowledge into pra…
-
-### Coordinateur(trice) ECRC (Exclusivement réservé aux nationaux) — Danish Refugee Council — closes 2026-12-18
-https://reliefweb.int/node/4241488  
-Terms: displacement  
-**Titre du poste** : **Coordinateur(trice) ECREC** **Managé par** : **Cheffe des Programmes** **Relevant de** : **N/A** **Lieu d'affectation** : **Garoua-Boulaï, avec déplacements réguliers vers Yaoundé** **Zone d'opération** : **Régions Adamaoua, Est, Extrême Nord, et Nord-Ouest** **Période d'emploi** : **1 an renouvelable** **Type de contrat (expatrié/national/stagiaire)** : **Contrat national** **Salaire et avantages sociaux** : **Non-Management, band G** **Introduction** Le Conseil Danois pour les Réfugiés (DRC) porte assistance aux réfugiés et aux personnes déplacées à travers le monde : …
-
-### Programs Director — World Relief — closes 2026-12-18
-https://reliefweb.int/node/4240629  
-Terms: displacement, data-me  
-Are you a person of compassion? An advocate for justice? Someone who stands up for the rights of the vulnerable and speaks out for the marginalized, the exploited and the forgotten? Do you believe in our calling as Christians to welcome the least of these and love our neighbor? If you answered ‘yes’, to any of the above, World Relief, and millions of people around the world need you. At this pivotal moment in time, we are rapidly expanding and growing our team to meet the increasing needs of our world. We are looking for people who want to use their gifts and talents to make a real and tangibl…
-
-### RESPONSABLE LOGISTIQUE PROJET ITURI BUNIA - RDC - H/F — ALIMA — closes 2026-12-18
-https://reliefweb.int/node/4241351  
-Terms: data-me  
-**PRÉSENTATION ALIMA** **L’ESPRIT ALIMA :** La raison d’être d’ALIMA est de sauver des vies et de soigner les populations les plus vulnérables, sans aucune discrimination identitaire, religieuse ou politique, à travers des actions basées surla proximité, l’innovation et l’alliance d’organisations et d’individus. Nous agissons avec humanisme, impartialité et dans le respect de l’éthique médicale universelle. Pour accéder aux patients et aux patientes, nous nous engageons à intervenir de façon neutre et indépendante. **LES VALEURS et PRINCIPES de notre action, inscrits au sein de notre CHARTE :*…
-
-### Agent(e) de communications, RDC — IMPACT Transforming Natural Resource Management — closes 2026-12-18
-https://reliefweb.int/node/4241277  
-Terms: data-me  
-**Lieu :** Kolwezi, RDC **Sous la supervision de :** Responsable du Programme, RDC **Date de clôture: 18 décembre 2026** **Statut:** Temps plein. Contrat CDD de douze mois, avec la possibilité de prolongation sur base de disponibilité des financements et d’une évaluation de performance. **À propos d’IMPACT** IMPACT transforme la gestion des ressources naturelles dans les régions où la sécurité et les droits de la personne sont menacés. Nous nous employons à analyser et à concevoir des approches de gestion des ressources naturelles dans une triple optique de renforcement de la sécurité, de déve…
-
-### MOVILIZADOR/A COMUNITARIO/A Caracas - Venezuela. — Agency for Technical Cooperation and Development — closes 2026-12-18
-https://reliefweb.int/node/4240808  
-Terms: data-me  
-**OBJETIVO DEL TRABAJO** Bajo la supervisión del Oficial de ASH y Gerente de proyecto él/la Movilizador/a comunitario/a se encargará de ejecutar diversas actividades del proyecto, bajo los componentes de ASH (Agua, Saneamiento e Higiene). Será responsable de realizar acompañamiento y visitas a comunidades vulnerables y dictar sensibilizaciones en diversos temas. Además, brindara el apoyo necesario al equipo para implementar todas las actividades del proyecto llevado a cabo por Acted. **FUNCIONES** - Prestar un apoyo estrecho al Gerente y Oficial del proyecto en la elaboración de una estrategia…
-
-### Circular Economy Specialist - Kenya — CESVI — closes 2026-12-18
-https://reliefweb.int/node/4240333  
-Terms: data-me  
-## Work Context CESVI is an Italian humanitarian and development organisation with a regional coordination office in Nairobi. In Kenya, CESVI combines emergency response and long-term development to strengthen community resilience. Its sectoral approach covers food security and livelihoods, particularly among agricultural communities; protection; water, sanitation and hygiene (WASH); circular economy; and disaster risk reduction (DRR). CESVI works closely with communities, local authorities and partner organisations to promote inclusive and sustainable solutions. AGRIPACT – Lombardy–Kenya Part…
-
-### Responsable des activités de santé mentale (psychologues & psychiatres) — Médecins Sans Frontières — closes 2026-12-18
-https://reliefweb.int/node/4234717  
-Terms: data-me  
-Médecins Sans Frontières, association médicale humanitaire internationale créée en 1971, apporte une assistance médicale à des populations dont la vie est menacée : principalement en cas de conflits armés, mais aussi d'épidémies, de pandémies, de catastrophes naturelles ou encore d'exclusion des soins. MSF recrute en urgence des Responsables d'activités de santé mentale, notamment dans le cadre des projets médicaux déployés face à l'épidémie Ebola en cours en République Démocratique du Congo (maj octobre 2026). IMPORTANT : la durée de mission sur ce contexte est inférieure à 6 mois, de l'ordre…
-
-### Para Vet - Deir ez-Zor, Al-Mayadin, Al-Bukamal, Tabni & Al-Kasra — IYD International Humanitarian Relief Association — closes 2026-12-19
-https://reliefweb.int/node/4242488  
-Terms: migration-data, data-me  
-- Job Title: Para-Vet - Job Code: - Department: Programs - Direct Manager: Project Officer in Syria - Technical Supervisor: Project Officer in Syria - Number of Reports: - Job Grade: **Job Purpose** Follow up on the health care of the animals (Cows, Sheep, Poultry, Fish), in addition to conducting the tech assessment, registration, and evaluation. **Key Responsibilities** 1. Support the vets' team while conducting the required tech assessments. 2. Support the vets' team while conducting tech registration for the breeders. 3. Support the vets' team while conducting tech evaluation for the anima…
-
-### Media and Communication Officer — Hand in Hand for Aid and Development — closes 2026-12-19
-https://reliefweb.int/node/4242467  
-Terms: migration-data, data-me  
-**Vacancy Ref:** HIHFAD-2026-199 **Job Title:** Media and Communication Officer **Department:** Media and Communication **Direct report to:** Media and Communication Senior Officer **Job Location:** Homs and ready for travel to cover the organization’s events. **Job type:** Full time **Closing date:** 19 / 12 / 2026 > **About HiHFAD** Hand in Hand for Aid and Development (HiHFAD) is a Non-Profit, Non-Governmental, Charitable Incorporated Organization registered in the United Kingdom and in Türkiye (TR: İyilik İçin El Ele Derneği) that provides high standards in humanitarian and relief services…
-
-### Re-advertsiment: Orphans and Child Welfare Coordinator — International Association for Relief and Development — closes 2026-12-19
-https://reliefweb.int/node/4242100  
-Terms: migration-data, data-me  
-## **About ONSUR:** The International Association for Relief and Development (ONSUR) is a non-governmental organization established in early 2012 and registered in Syria. ONSUR is dedicated to implementing relief and development projects that empower local communities and promote a dignified life for vulnerable populations. , the organization operates through a network of execution offices in Syria, Lebanon, Iraq, Turkey, and Yemen. ONSUR delivers humanitarian assistance and sustainable development initiatives in conflict-affected regions, with a focus on transparency, community engagement, an…
-
-### WASH Sector Sub-National Co-Coordinator Syria Aleppo — Norwegian Refugee Council — closes 2026-12-19
-https://reliefweb.int/node/4241559  
-Terms: migration-data, displacement, data-me  
-**Background** The Syria WASH Sector, led by UNICEF, seeks to deliver a coordinated, effective, and principled humanitarian WASH response. At the sub-national level, a coordination platform has been established in Aleppo to serve Aleppo and Idleb governorates. NRC has been selected as the NGO Co-Lead, complementing UNICEF's leadership by representing NGOs, fostering inclusivity, and supporting efficient coordination. NRC will host the WASH Sub-National Sector Co-Coordinator on a full-time basis. The Co-Coordinator will report to NRC for all contractual and administrative arrangements and will …
-
-### Sub-National Shelter (NFI Sector ) Co-Coordinator Syria Homs — Norwegian Refugee Council — closes 2026-12-19
-https://reliefweb.int/node/4241555  
-Terms: migration-data, displacement, data-me  
-**Background** The Shelter/NFI Sector in Syria is led by UNHCR as Sector Lead Agency, supported by a National Co-Coordinating Partner. Sub-National hubs – Central/Coastal (Homs), Northwest (Aleppo) and South (Sweida) – operate under the umbrella of the National Sector. Each Sub-National Co-Coordinator is provided by a designated Co-Coordinating Partner under a Memorandum of Understanding (MoU) with UNHCR, and works in close, co-equal partnership with the UNHCR Sub-National Coordinator to ensure a well-coordinated, inclusive and effective Shelter/NFI response in the hub area. The Sub-National S…
-
-### Compliance and data security analyst — Laterite — closes 2026-12-19
-https://reliefweb.int/node/4239115  
-Terms: migration-data, data-me  
-**We're hiring** **Compliance and data security analyst** **LOCATION: Amsterdam, Netherlands** 0.8 FTE / 32 hours per week **GROSS SALARY RANGE: EUR 33,446-38,275** Laterite is looking for a Compliance and Data Security Analyst to help our research teams meet privacy, information-security and client obligations. You will improve how we manage compliance, set up missing processes and work with colleagues across our country offices to put agreed actions into practice. **This position is open to candidates of all nationalities who have the legal right to work in the Netherlands. Please note that …
-
-### Foundation Relations Manager — MAGNA — closes 2026-12-19
-https://reliefweb.int/node/4237923  
-Terms: migration-data, data-me  
-**WHO YOU ARE** You're someone who people can rely on, and you're always there when they need a helping hand. You're looking for a new position where you can make a difference in your life, the lives of others, and the world. In return, you seek an organization that appreciates your individuality and supports you as a member of a diverse and talented team. **WHO WE ARE** MAGNA is a private, non-profit, international humanitarian organization whose objective is to provide medical aid to populations in crisis. MAGNA organizes humanitarian medical projects to help people in need, whether through …
-
-### Field HR Manager - Chad — EMERGENCY — closes 2026-12-19
-https://reliefweb.int/node/4218077  
-Terms: migration-data  
-As part of the launch of a new intervention in Chad, EMERGENCY is looking for a Field HR Manager with an **excellent knowledge of French**—an essential requirement for operating in the local context—and availability for a **mission of at least 6 months starting from August 2026.** The Field HR Manager is responsible for implementing and developing the HR function within the new intervention context, ensuring the correct application of EMERGENCY’s policies and procedures while contributing to their adaptability and structuring based on the local context. During the project’s startup phase, the …
-
-### Director of Team Coordination — Lifting Hands International — closes 2026-12-19
-https://reliefweb.int/node/4240893  
-Terms: displacement, data-me  
-**Lifting Hands International** is looking for a **Director of Team Coordination** to join our team in Greece, starting at **the end of February 2027**, with a minimum six-month commitment. Applications will be reviewed on a rolling basis. **About Us** Lifting Hands International operates a community center in Serres, a small city about an hour away from Thessaloniki in Northern Greece. We work with a population of 1000+ asylum seekers and refugees at the local camps, providing regular aid distributions and a range of psychosocial support programs. **Role Profile** As the Director of Team Coor…
-
-### Head of Support Services Mozambique — WeWorld — closes 2026-12-19
-https://reliefweb.int/node/4239301  
-Terms: displacement  
-**Position:** Head of Support Services Mozambique **Reports to**: Country Representative **Location**: Maputo, Mozambique (with field visits to operational areas) **Application deadline**: 19/12/2026 **Starting date**: ASAP **Family duty station**: YES **R&R**: NO **Type of contract**: Expatriate (International) **Working context** WeWorld has been active in Mozambique since 2000, implementing programmes focused on education, food security, climate resilience, disaster risk reduction (DRR), and humanitarian assistance, particularly in response to natural disasters and conflict-induced displace…
-
-### Field Volunteer – Women's Empowerment & Self-Defense in Athens — EmpowerVan — closes 2026-12-19
-https://reliefweb.int/node/4233604  
-Terms: displacement  
-## **About EmpowerVan** [EmpowerVan](http://www.empowervan.org) is a non-profit organization dedicated to empowering women and girls on the move through self-defense and empowerment training. Our mission is to enable them to lead autonomous lives free from violence. We currently operate programs in refugee camps and shelters for unaccompanied minors in Greece. There, we have a fully furnished van with martial arts equipment, that we drive to refugee camps, in order to teach self-defense to the people living there. We also go to shelters for unaccompanied minors and other spaces in Athens, to e…
-
-### REQUEST FOR QUOTATIONS Premises Insurance service for ILO Offices in Iraq (Baghdad and Erbil) — International Labour Organization — closes 2026-12-19
-https://reliefweb.int/node/4241945  
-Terms: data-me  
-Description of the Requirements RFQ/483/2026/MBA/ROAS-Iraq-OSU- REQUEST FOR QUOTATIONS Premises Insurance service for ILO Offices in Iraq (Baghdad and Erbil) (a) Introduction The International Labour Organization (ILO) is a specialized agency of the United Nations dedicated to promoting social justice, decent work, and internationally recognized labour rights. The ILO offices, based in Erbil& Baghdad Iraq, seeks to procure comprehensive insurance services for its office premises, contents, assets, cash in the safe, third-party liabilities. The objective of this assignment is to safeguard ILO a…
-
-### Spécialiste Protection genre et inclusion — Humanity & Inclusion — closes 2026-12-19
-https://reliefweb.int/node/4238251  
-Terms: data-me  
-Lieu : Antananarivo, Madagascar Date souhaitée de démarrage : Janvier 2027 Durée de contrat : 12 mois En raison de l'urgence de ce recrutement, nous encourageons les candidat.es intéressé.es à soumettre leur candidature dès que possible. Nous examinerons les candidatures de manière continue. Handicap International / Humanity & Inclusion (HI) est une association de solidarité internationale indépendante et impartiale, qui intervient dans les situations de pauvreté et d’exclusion, de conflits et de catastrophes. Œuvrant aux côtés des personnes handicapées et vulnérabilisées, elle agit et témoign…
-
-### Migration Governance and Coordination Mechanism — International Organization for Migration — closes 2026-12-20
-https://reliefweb.int/node/4242062  
-Terms: migration, migration-data, data-me  
-Position Title : **Migration Governance and Coordination Mechanism** Duty Station : IOM Philippines Country Office (Zamboanga) Classification: Consultant Type of Appointment: Consultancy Estimated Start Date: ASAP Closing Date : 20 December 2026 **Project Context and Scope** For centuries, cross-border mobility between the islands of Basilan, Sulu, and Tawi-Tawi (BaSulTa) and Sabah, has been shaped by longstanding maritime connections, trade, kinship ties, and employment opportunities in the agricultural, industrial, and service sectors. For many Filipinos, particularly those from coastal and …
-
-### Data collector - Deir ez-Zor, Al-Mayadin, Al-Bukamal, Tabni & Al-Kasra — IYD International Humanitarian Relief Association — closes 2026-12-20
-https://reliefweb.int/node/4242660  
-Terms: migration-data, data-me  
-**Job Purpose** The Enumerator is supervised by MEAL Officer in the field, and he/she will be responsible for the below mentioned tasks. **Key Responsibilities** 1. Collecting the required data and ensuring its quality. 2. Completing the missing data if required. 3. Carry out all kinds of questionnaires, surveys and assessments required. 4. Preparing reports on work activity and the results of field visits. 5. Any other duties that may be assigned from time by supervisors **Qualification (Education/Work Experience)** 1. **Essential:** - Minimum of high school. - Proven experience in NGOs work.…
-
-### Solutions Associate (Inclusion and Self-reliance) — UN High Commissioner for Refugees — closes 2026-12-20
-https://reliefweb.int/node/4242357  
-Terms: migration-data, displacement, data-me  
-Operational Context The UNHCR Zambia Multicounty Office oversees refugee operations in Zambia, Zimbabwe, and Malawi. Across the three operations, UNHCR is advancing a strategic shift towards government-led approaches that strengthen the integrated delivery of protection and solutions for refugees, asylum-seekers, and other forcibly displaced populations. This approach seeks to progressively embed refugee responses within national systems and development frameworks, promoting inclusion, self-reliance, social cohesion, and sustainable solutions while reinforcing national ownership and leadership…
-
-### CONSULTANCY FOR STRENGTHENING INCLUSIVE WATER GOVERNANCE, PRO-POOR TARIFF SYSTEMS AND SUSTAINABLE MANAGEMENT OF RENEWABLE ENERGY-POWERED WATER SERVICE — Adventist Development and Relief Agency International — closes 2026-12-20
-https://reliefweb.int/node/4242096  
-Terms: migration-data, data-me  
-**REQUEST FOR CONSULTANTS** The Adventist Development and Relief Agency (ADRA) is a global humanitarian organization with a mission to work with people in poverty and distress to create just and positive changes. ADRA Somalia belongs to the worldwide network, comprised of more than 130 supporting and implementing country offices. ADRA Somalia is seeking **CONSULTANCY FOR STRENGTHENING INCLUSIVE WATER GOVERNANCE, PRO-POOR TARIFF SYSTEMS AND SUSTAINABLE MANAGEMENT OF RENEWABLE ENERGY-POWERED WATER SERVICES IN SOMALIA.** ## 1. Background and Context The Advancing Circular Technologies for Infrast…
-
-### Shelter and Social Infrastructure Consultant (Field Engineering) — International Organization for Migration — closes 2026-12-20
-https://reliefweb.int/node/4242063  
-Terms: migration-data, displacement, data-me  
-Position Title : **Shelter and Social Infrastructure Consultant (Field Engineering)** Duty Station : IOM Philippines Country Office (Marawi) Classification: Consultant Type of Appointment: Consultancy Estimated Start Date: ASAP Closing Date : 20 December 2026 **Project Context and Scope** The UPLIFT-BARMM project aims to contribute to durable solutions for displacement and strengthen resilience among communities affected by conflict and disasters in the Bangsamoro Autonomous Region in Muslim Mindanao (BARMM), with particular attention to Marawi Siege survivors who continue to face displacement…
-
-### Senior Operations Advisor - Amman (national applicants only) — International NGO Safety Organisation — closes 2026-12-20
-https://reliefweb.int/node/4241242  
-Terms: migration-data, data-me  
-**Organisation Background** Founded in 2011, the International NGO Safety Organisation (INSO) is an international non-governmental organisation that supports humanitarian aid workers by establishing safety coordination platforms in insecure contexts. INSO provides registered NGOs with free services, including real-time incident tracking, analytical reports, safety data and mapping, crisis management support, staff orientations, and training. INSO works in 26 of the world’s most insecure countries and is headquartered in The Hague, the international city of peace and justice. **Job Summary** We…
-
-### Relationship Officer – Legacies — Médecins Sans Frontières en Suisse — closes 2026-12-20
-https://reliefweb.int/node/4240492  
-Terms: migration-data, data-me  
-**Join MSF OCG as a Relationship Officer – Legacies!** **We are looking for passionate candidates ready to contribute to our humanitarian mission.** **Below, you will find the job details and the qualifications we are looking for.** ## Inclusivity and Diversity at MSF Do your qualifications and experience not exactly match all requirements of the job? At MSF OCG, we are committed to an inclusive culture that supports and amplifies the diverse voices of our staff members. We strive to create workplaces where teams of people with diverse backgrounds, characteristics, perspectives, ideas and expe…
-
-### Climate & Environment Coordinator — Médecins Sans Frontières en Suisse — closes 2026-12-20
-https://reliefweb.int/node/4240343  
-Terms: migration-data, data-me  
-**Join MSF OCG as a Climate & Environment Coordinator !** **We are looking for passionate candidates ready to contribute to our humanitarian mission.** **Below, you will find the job details and the qualifications we are looking for.** ## Inclusivity and Diversity at MSF Do your qualifications and experience not exactly match all requirements of the job? At MSF OCG, we are committed to an inclusive culture that supports and amplifies the diverse voices of our staff members. We strive to create workplaces where teams of people with diverse backgrounds, characteristics, perspectives, ideas and e…
-
-### Financial Manager — Institute for University Co-operation — closes 2026-12-20
-https://reliefweb.int/node/4239556  
-Terms: migration-data, data-me  
-**Application Deadline:** 20.12.26 **Availability:** January 2027 **Project Duration:** 36 months **Contract duration:** 12 months renewable **Contract Type:** Co.co.co. **Duty station:** to be decided, regular travel to project countries and project site (Italy, Jordan, Greece, Tunisia, Lebanon, Türkiye) **Gross annual salary:** 35.000 - 50.000 gross per year **Terms of Reference – Financial Manager** ICU is seeking a *Financial Manager* responsible for ensuring the sound and efficient financial management of the **Interreg NEXT MED** project funded by the **European Union**: SWITCHOFF - Prom…
-
-### Independent Evaluation Expert Consultancy Services — Center for Operational Analysis and Research — closes 2026-12-20
-https://reliefweb.int/node/4239206  
-Terms: migration-data, data-me  
-**Scope of Services** **Nature of Services:** Independent Evaluation Expert Consultancy Services **Type of Contract:** Services will be provided on a day-rate basis against specific project assignments, with the applicable scope, deliverables, estimated level of effort, and fees agreed in writing between COAR and the Consultant. **Level of Effort:** Assignment-based and strictly as mutually agreed in writing for specific tasks and deliverables. No minimum number of days, fixed working hours, or continuing level of effort is guaranteed or required. **Place of Performance:** Such location as det…
-
-### Sterile Processing Project Manager — Mercy Ships — closes 2026-12-20
-https://reliefweb.int/node/4238956  
-Terms: migration-data, data-me  
-**Who We Are** Mercy Ships is a global faith-based charity that uses hospital ships to bring life-changing surgeries and transformational medical training to people in some of the most challenging contexts along the African coast. For over 40 years, Mercy Ships has been delivering lasting hope and healing through safe surgical care, while working alongside partners and stakeholders to strengthen local healthcare systems in more than 55 countries. Since the inception of this dream by founders Don and Deyon Stephens in 1978, Mercy Ships has served more than 2.7 million direct beneficiaries witho…
-
-### Oficial de Cadena de Suministros - Caracas . — Danish Refugee Council — closes 2026-12-20
-https://reliefweb.int/node/4242250  
-Terms: displacement, data-me  
-El Consejo Dánes para refugiados es una de las ONG humanitarias líderes en el mundo, que trabaja en más de 40 países para brindar asistencia y protección adecuadas a refugiados, solicitantes de asilo, desplazados internos, retornados, personas en movimiento y población local vulnerable/comunidades de acogida. Actualmente, DRC está buscando un **Oficial de Cadena de Suministros** altamente calificado con sede en **Caracas**, Venezuela. **Acerca del trabajo:** DRC está administrando sus operaciones en Venezuela, bajo la dirección de la oficina de país en Caracas y tres oficinas de campo ubicadas…
-
-### Humanitarian Access and Safety Manager Syria — Norwegian Refugee Council — closes 2026-12-20
-https://reliefweb.int/node/4240634  
-Terms: displacement, data-me  
-**Background** As the Syrian crisis has entered its 14th year, a record-level 16.7 million people, over 71% of the population, is in need of humanitarian assistance. Almost half are children. The fall of the former government, in December 2024, has sparked hope for the country’s future and those in need of aid. However, ongoing conflict, economic collapse and record-high humanitarian needs persist throughout the country, coinciding with unprecedented cuts to humanitarian aid globally at a time where aid resources for Syria were already stretched thin. The Norwegian Refugee Council (NRC) has be…
-
-### P&O Partner Team Lead — Norwegian Refugee Council — closes 2026-12-20
-https://reliefweb.int/node/4240335  
-Terms: displacement, data-me  
-**What we’re looking for:** Are you an experienced People and Organisation (P&O) leader with a passion for developing people, strengthening organisational effectiveness, and driving impactful HR solutions in complex humanitarian environments? NRC is looking for a **People and Organisation Partner Lead** to provide leadership and strategic P&O support across the **MENA and ESA regions**. As part of NRC’s Global Team, you will play a key role in ensuring the delivery of responsive, consistent, and high-quality P&O services across the organisation. Working within a global matrix structure, you wi…
-
-### Oficial WASH Shelter & Infrastructure - Maracaibo — Danish Refugee Council — closes 2026-12-20
-https://reliefweb.int/node/4242207  
-Terms: data-me  
-El Consejo Dánes para refugiados es una de las ONG humanitarias líderes en el mundo, que trabaja en más de 40 países para brindar asistencia y protección adecuadas a refugiados, solicitantes de asilo, desplazados internos, retornados, personas en movimiento y población local vulnerable/comunidades de acogida. Actualmente, DRC está buscando un **Oficial WASH Shelter & Infrastructure** altamente calificado con sede en **Maracaibo, Edo. Zulia.** **Acerca del trabajo:** DRC está administrando sus operaciones en Venezuela, bajo la dirección de la oficina de país en Caracas y tres oficinas de campo …
-
-### Oficial WASI (WASH, Shelter & Infrastructure) - La Guaira — Danish Refugee Council — closes 2026-12-20
-https://reliefweb.int/node/4242014  
-Terms: data-me  
-El Consejo Dánes para refugiados es una de las ONG humanitarias líderes en el mundo, que trabaja en más de 40 países para brindar asistencia y protección adecuadas a refugiados, solicitantes de asilo, desplazados internos, retornados, personas en movimiento y población local vulnerable/comunidades de acogida. Actualmente, DRC está buscando un **Oficial WASI (WASH, Shelter & Infrastructure)** altamente calificado con sede en La Guaira, Venezuela. **ACERCA DEL TRABAJO** DRC está administrando sus operaciones en Venezuela, bajo la dirección de la oficina de país en Caracas y tres oficinas de camp…
-
-### Consultancy for Strengthening Procurement Capacity, Guidelines and Operational Procedures — Arbeiter-Samariter-Bund Deutschland e.V. — closes 2026-12-20
-https://reliefweb.int/node/4241742  
-Terms: data-me  
-**1. Background** Arbeiter-Samariter-Bund (ASB) is a German non-governmental organization with more than 300 branches across Germany, responding to emergencies and supporting development efforts worldwide. ASB has been active in Ukraine since 2014 and officially registered ASB Ukraine as a separate subdivision in 2016. Since the beginning of the conflict in 2014, ASB has been implementing humanitarian interventions in the country, significantly scaling up its operations following Russia’s full-scale invasion in February 2022 to address the growing and diverse needs of war-affected populations.…
-
-### Coordonnateur(trice) Adjoint(e) Programmes / MEAL — Jesuit Refugee Service — closes 2026-12-20
-https://reliefweb.int/node/4240562  
-Terms: data-me  
-**Lieu d’affectation :** Abéché, avec des missions régulières dans les bases terrain (environ 30 % du temps) **Rattachement hiérarchique :** Coordonnateur National Programmes **Date de prise de poste :** janvier 2027 **À propos du JRS** Le Service Jésuite des Réfugiés (JRS) est une organisation catholique internationale et une œuvre de la Compagnie de Jésus. Fondé en 1980, il accompagne, sert et défend les droits des réfugiés et des personnes déplacées de force dans plus de 50 pays. Le JRS est présent au Tchad depuis 2006. Il y mène des programmes d’éducation, de protection de l’enfance, de co…
-
-### COL_RFP_BOG1_ Consultoría Implementación SAMI Mexico_20261130 — Danish Refugee Council — closes 2026-12-20
-https://reliefweb.int/node/4240555  
-Terms: data-me  
-El Consejo Danés para Refugiados (DRC) es una de las principales ONG humanitarias del mundo, que trabaja en más de 40 países para proporcionar asistencia con un enfoque basado en derechos para los refugiados, solicitantes de asilo, desplazados internos, repatriados/retornados y migrantes. MMC es una red global dedicada a la recopilación de datos, investigación, análisis y desarrollo de políticas y programas sobre migración mixta. MMC busca fortalecer la comprensión de la migración mixta, contribuir a políticas y respuestas basadas en evidencia y apoyar respuestas de protección eficaces para la…
-
-### COL_RFP_BOG1_ Consultoría Implementación SAMI Costa Rica_20261130 — Danish Refugee Council — closes 2026-12-20
-https://reliefweb.int/node/4240553  
-Terms: data-me  
-El Consejo Danés para Refugiados (DRC) es una de las principales ONG humanitarias del mundo, que trabaja en más de 40 países para proporcionar asistencia con un enfoque basado en derechos para los refugiados, solicitantes de asilo, desplazados internos, repatriados/retornados y migrantes. MMC es una red global dedicada a la recopilación de datos, investigación, análisis y desarrollo de políticas y programas sobre migración mixta. MMC busca fortalecer la comprensión de la migración mixta, contribuir a políticas y respuestas basadas en evidencia y apoyar respuestas de protección eficaces para la…
-
-### Climate Change and Health Consultant — International Planned Parenthood Federation — closes 2026-12-20
-https://reliefweb.int/node/4239836  
-Terms: data-me  
-**Role Objectives.** To lead the integration of climate resilience, adaptation and climate-informed humanitarian action, with a focus on SRH and SGBV, across IPPF Humanitarian's strategy, systems, tools and documentation (from strategic roadmaps and policies to operational guidance and procedures) and Member Affiliates programming, in alignment with the SPRINT V program, the IPPF Climate Crisis and SRHR Framework, the full disaster management cycle and external guidance, and to lead implementation of the strategy by providing hands-on technical support to selected Member Associations. Specific…
-
-### Spécialiste Accès Humanitaire et sécurité - Hispanophone - H/F/X — Humanity & Inclusion — closes 2026-12-20
-https://reliefweb.int/node/4239495  
-Terms: data-me  
-Vous souhaitez mettre vos compétences en accès et sécurité au service de nos programmes internationaux ? Rejoignez notre département Sécurité en tant que **Spécialiste Accès humanitaire et Sécurité.** Humanité & Inclusion / Handicap International - corécipiendaire du prix Nobel de la paix, est une organisation indépendante et impartiale œuvrant dans des situations de pauvreté et d'exclusion, de conflits et de catastrophes. Au travers de nos actions sur le terrain et de notre plaidoyer, nous répondons aux besoins essentiels des populations vulnérables, améliorons leurs conditions de vie et prom…
-
-### CHARGE-E DE PROJET POLE RESSOURCES - FRANCE — Action contre la Faim France — closes 2026-12-20
-https://reliefweb.int/node/4239310  
-Terms: data-me  
-About : Action contre la Faim Créée en 1979, Action contre la Faim est une organisation non gouvernementale internationale qui lutte contre la faim dans le monde. Sa charte des principes humanitaires - indépendance, neutralité, non-discrimination, accès libre et direct aux victimes, professionnalisme, transparence - fonde son identité depuis 45 ans. Sa mission est de sauver des vies en éliminant la faim par la prévention, la détection et le traitement de la sous-nutrition, en particulier pendant et après les situations d'urgence liées aux conflits et aux catastrophes naturelles. Action contre …
-
-### Coordinateur·trice Financier·e – République Centrafricaine - H/F — ALIMA — closes 2026-12-20
-https://reliefweb.int/node/4239100  
-Terms: data-me  
-**PRÉSENTATION ALIMA** **L’ESPRIT ALIMA :** La raison d’être d’ALIMA est de sauver des vies et de soigner les populations les plus vulnérables, sans aucune discrimination identitaire, religieuse ou politique, à travers des actions basées surla proximité, l’innovation et l’alliance d’organisations et d’individus. Nous agissons avec humanisme, impartialité et dans le respect de l’éthique médicale universelle. Pour accéder aux patients et aux patientes, nous nous engageons à intervenir de façon neutre et indépendante. **LES VALEURS et PRINCIPES de notre action, inscrits au sein de notre CHARTE :*…
-
-### Chargé(e) de communication Opérations Siège Dakar - H/F — ALIMA — closes 2026-12-20
-https://reliefweb.int/node/4237934  
-Terms: data-me  
-**PRÉSENTATION DE L’ONG** ALIMA (The Alliance for International Medical Action) est une ONG humanitaire médicale internationale, créée en 2009. Elle offre des soins de santé de qualité aux populations vulnérables confrontées à des crises sanitaires, des [épidémies](https://alima.ngo/decouvrir/expertises/epidemies-maladies-emergentes/) ou des catastrophes naturelles. ALIMA intervient lors des crises humanitaires, dans les [zones de conflits](https://alima.ngo/conflits-populations-deplacees/), [d’épidémies](https://alima.ngo/decouvrir/expertises/epidemies-maladies-emergentes/) et de malnutrition…
-
-### REDSS - Editorial Development, Design and Publication — Danish Refugee Council — closes 2026-12-21
-https://reliefweb.int/node/4241646  
-Terms: migration, migration-data, displacement, data-me  
-ReDSS is a secretariat working on behalf of 14 international and national NGOs responding to forced displacement in East Africa, the Horn of Africa and the Great Lakes region. ReDSS was established in 2015 in response to a desire by the NGO community to be more proactive in shaping durable solutions policy and programming in the region. Our team works both at regional and country level and focusses on the translation of evidence and research into policies and programmes that can better deliver for displacement-affected communities. This is achieved through a range of activities, including conv…
-
-### Consultancy - A cross-country assessment of the implementation of health and vulnerability screening — Médecins du Monde - Belgique — closes 2026-12-21
-https://reliefweb.int/node/4241615  
-Terms: migration, migration-data, displacement, data-me  
-[***Further details are available here***](https://jobpage.cvwarehouse.com/?companyGuid=14dacb70-fd86-419f-baa7-a286e0565aac&lang=fr-FR&job=407163&q=Consultancy-A-cross-country-assessment-of-the-implementation-of-health-and-vulnerability-screening&api=false) ## Background and project context Médecins du Monde (MdM) is an independent medical organisation providing and advocating for access to healthcare. The organisation provides medical assistance to vulnerable groups in more than 65 countries. It aims for universal health coverage, where everyone can access care without barriers (financial, c…
-
-### MEAL Officer — The Day After — closes 2026-12-21
-https://reliefweb.int/node/4242485  
-Terms: migration-data, data-me  
-**Overview of The Day After** The Day After (TDA) is an independent, Syrian-led civil society organization working to support a democratic transition in Syria. Since 2012, TDA has contributed to transition planning and has since shifted toward implementing programs that promote rule of law, good governance, constitutional reform, and civic engagement. TDA works closely with Syrian civil society actors, policymakers, and international stakeholders to develop evidence-based policy recommendations that support inclusive and sustainable governance in Syria. **Project Background** TDA leads a conso…
-
-### Media Officer — The Day After — closes 2026-12-21
-https://reliefweb.int/node/4242483  
-Terms: migration-data, data-me  
-**Overview of The Day After** The Day After (TDA) is an independent, Syrian-led civil society organization working to support a democratic transition in Syria. Since 2012, TDA has contributed to transition planning and has since shifted toward implementing programs that promote rule of law, good governance, constitutional reform, and civic engagement. TDA works closely with Syrian civil society actors, policymakers, and international stakeholders to develop evidence-based policy recommendations that support inclusive and sustainable governance in Syria. **Project Background** TDA leads a conso…
-
-### Project Manager, UZHF (Re-advertisement) — Plan International — closes 2026-12-21
-https://reliefweb.int/node/4241950  
-Terms: migration-data, data-me  
-**THE ORGANISATION** Plan International is an independent development and humanitarian organisation/charity/non-profit that advances children’s rights and equality for girls. We believe in the power and potential of every child but know this is often suppressed by poverty, violence, exclusion and discrimination. And it is girls who are most affected. Working together with children, young people, supporters and partners, we strive for a just world, tackling the root causes of the challenges girls and vulnerable children face. We support children’s rights from birth until they reach adulthood an…
-
-### Palestine Case Manager (F/M/X) — Médecins Sans Frontières — closes 2026-12-21
-https://reliefweb.int/node/4241811  
-Terms: migration-data, data-me  
-Médecins Sans Frontières (MSF) is an international, independent, medical humanitarian organization created in 1971 that delivers emergency aid to people affected by armed conflict, epidemics, healthcare exclusion and natural disasters. Given the current genocide in the Gaza Strip, MSF has opened an Information-Help Desk to centralize requests coming from current MSF Gaza Staff expressing their wish to leave the Gaza Strip. Its aim is to facilitate access to information about potential legal pathways out of the country, to ensure that their choices are as informed as possible and that they can …
-
-### Technical Coordinator — MENTOR Initiative — closes 2026-12-21
-https://reliefweb.int/node/4241595  
-Terms: migration-data, displacement, data-me  
-**Title**: Technical Coordinator **Country**: South Sudan **Work Base**: MENTOR base in Juba with frequent travel to MENTOR field bases **Reporting to**: Country Director South Sudan – The MENTOR Initiative, and technically to the HQ Programme Manager. **Overall Job Purpose** The MENTOR Initiative (MENTOR) is a specialised NGO focused on disease control. In South Sudan, MENTOR delivers neglected tropical disease (NTD) mass drug administration (MDA) for trachoma, onchocerciasis (river blindness) and lymphatic filariasis (LF) in conflict-affected and hard-to-reach communities, in support of the …
-
-### Project Manager in Odessa — AVSI Foundation – ETS — closes 2026-12-21
-https://reliefweb.int/node/4241447  
-Terms: migration-data, data-me  
-? ROOTS is a 36-month initiative funded by the Italian Development Cooperation and led by the Autonomous Region Friuli Venezia Giulia, in partnership with Odesa Oblast, Puglia Region and AVSI. It supports the recovery of the agro-production sector in Odesa Oblast through better water management, value-chain development, vocational training and employment for young people, women and veterans. **AVSI** leads the vocational training and employability component and supports local agricultural businesses. **Aim of the position**: The **Project Manager** leads **AVSI**’s component of ROOTS in Odesa …
-
-### Disaster Preparedness Policy, Governance & Coordination Expert MoEDM Damascus, Syria — Norwegian Capacity — closes 2026-12-21
-https://reliefweb.int/node/4241629  
-Terms: displacement, data-me  
-**Introduction** NORCAP works to improve aid to better protect and empower people affected by crisis and climate change. We do this by providing expertise and solutions to humanitarian, development and peacebuilding partners, because we believe working together is the best way to reduce needs, risks and vulnerability over time. We seek and promote more effective ways of working at the global level and in the field. NORCAP’s aim is not only to reduce needs, but also to create choice and opportunity for vulnerable people. NORCAP works with and through our partners to improve aid in two complemen…
-
-### Awards and Subawards Coordinator, “Finance Unit”. — CARE — closes 2026-12-21
-https://reliefweb.int/node/4242434  
-Terms: data-me  
-**Job Title: Awards and Subawards Coordinator, “Finance Unit”.** **Work Location: Qamishli, Aleppo, or Damascus** **Advertisement** **Position Summary** The Awards & Subawards Coordinator, with the support of the Awards & Sub Awards Manager, is responsible for the full life cycle management of CARE Syria's awards and sub-awards, covering both pre- and post-award budgeting/proposal development and the management of partner sub-awards. On the awards and budgeting side, the position works closely with program staff and other stakeholders in the proposal development process, ensuring that proposal…
-
-### Tirocinio Extracurriculare - HR Intern and Volunteering Area — WeWorld — closes 2026-12-21
-https://reliefweb.int/node/4241935  
-Terms: data-me  
-**Ruolo**: Tirocinio Extracurriculare - HR Intern and Volunteering Area **Dipartimento/Area**: Risorse Umane & Inclusività Organizzativa **Riporta a**: Coordinatrice Area Tirocini e Volontariato **Sede**: Bologna, Via Francesco Baracca 3 **Tipo di tirocinio**:Extracurriculare **Durata**: 6 mesi **Candidarsi entro**: 21/12/2026 **Inizio previsto**: 1° febbraio 2026 **Rimborso spese**: 600 euro/mese **Modalità**: ibrida (3 giorni in presenza, 2 giorni in smart working) WeWorld è un’organizzazione italiana no profit e indipendente che da 50 anni difende i diritti di tutte le persone per costruire…
-
-### Specialist, Programs - GUARD — International Medical Corps — closes 2026-12-21
-https://reliefweb.int/node/4241799  
-Terms: data-me  
-**JOB SUMMARY** The Program Specialist will provide central coordination support for GUARD, working across global, regional, and country workstreams to help ensure activities are planned, tracked, implemented, and reported in line with the approved workplan. With a technical and programmatic background, the Specialist will support coordination between International Medical Corps (IMC) teams and consortium partners, follow up on deliverables, consolidate inputs for donor reporting, and help maintain clear information flow across readiness, response, M/E, and operational activities. The role wil…
-
-### UN(E) CHEF DE PROJET URGENCE /RRM — Acción contra el Hambre España — closes 2026-12-21
-https://reliefweb.int/node/4241435  
-Terms: data-me  
-**UN·E CHEF·FE DE PROJET URGENCES/RRM – HODH CHARGUI (BASSIKOUNOU)** Créée en 1979, Action contre la Faim (ACF) est une organisation non gouvernementale internationale qui lutte contre la faim et les situations mettant en danger les populations. Présente dans plus de 46 pays, elle compte aujourd'hui plus de 5 000 collaborateurs engagés dans la lutte contre la faim à travers le monde. Dans un contexte marqué par les déplacements de populations, les crises humanitaires et les besoins croissants des communautés vulnérables, Action contre la Faim renforce son dispositif de réponse rapide aux urgen…
-
-### Education Project Manager CAR Bouar — Norwegian Refugee Council — closes 2026-12-21
-https://reliefweb.int/node/4240926  
-Terms: data-me  
-**Contexte** La République centrafricaine continue de faire face à d’importants besoins humanitaires, de protection et de relèvement, résultant de plusieurs années de conflit, de déplacements de populations et d’un accès limité aux services de base. NRC est présent en RCA depuis 2014 et continue de mettre en œuvre ses programmes à travers une présence réduite mais stratégique. Les principaux secteurs programmatiques qui seront renforcés au cours de la prochaine période comprennent **l’Information, le Conseil et l’Assistance juridique (ICLA), l’Éducation, les Abris et l’Eau, l’Hygiène et l’Assa…
-
-### CHEFFE OU CHEF DE PROJET FINANCE SI - FRANCE — Action contre la Faim France — closes 2026-12-21
-https://reliefweb.int/node/4231008  
-Terms: data-me  
-About : Action contre la Faim Créée en 1979, Action contre la Faim est une organisation non gouvernementale internationale qui lutte contre la faim dans le monde. Sa charte des principes humanitaires - indépendance, neutralité, non-discrimination, accès libre et direct aux victimes, professionnalisme, transparence - fonde son identité depuis 45 ans. Sa mission est de sauver des vies en éliminant la faim par la prévention, la détection et le traitement de la sous-nutrition, en particulier pendant et après les situations d'urgence liées aux conflits et aux catastrophes naturelles. Action contre …
-
 ### 24359 Associate Monitoring and Evaluation Officer (P) — International Organization for Migration — closes 2026-12-22
 https://reliefweb.int/node/4241855  
 Terms: migration, migration-data, data-me  
@@ -2513,6 +1646,36 @@ Under the overall supervision of the Chief of Mission from the Coordination Offi
 https://reliefweb.int/node/4241735  
 Terms: migration, migration-data, displacement, data-me  
 ## **Organizational Context** The International Federation of Red Cross and Red Crescent Societies (IFRC) is the world’s largest humanitarian network, with 191 member National Red Cross and Red Crescent Societies. IFRC uses the Triple R – response, resilience and respect – to deliver on Strategy 2030. IFRC responds to disasters and crises, ensuring timely, coordinated and locally led humanitarian action. IFRC supports its members in building community resilience in the areas of climate and environment, health and wellbeing, and migration and displacement. IFRC promotes respect for our fundamen…
+
+### Legal Counselor - Afrin — IYD International Humanitarian Relief Association — closes 2026-12-22
+https://reliefweb.int/node/4243110  
+Terms: migration-data, data-me  
+**The general objective of the job:** Raising legal awareness among various segments of society about civil status and housing, land and property issues by providing legal awareness sessions, in addition to facilitating and enhancing the processes of documentation and obtaining legal documents, also providing legal support and individual and group consultations through organizing special sessions for women, men and children. They will also work to monitor cases and prepare periodic reports, with full commitment to child protection principles and the child protection policy. **Main responsibili…
+
+### Design of ISF Stations Works — UN Development Programme — closes 2026-12-22
+https://reliefweb.int/node/4243018  
+Terms: migration-data, data-me  
+**POSITION INFORMATION** - **Organization:** UNDP Lebanon Through Stars Orbit Consultants and Management Development - **VA No.: UNDP/LBN/VA26/252** - **Position Title**: Design of ISF stations works - **Duty Station:** ISF stations of Nabatieh, Jdeideh and Saida, with occasional meetings at UNDP offices if needed - **Duration:** 2 Months (without exceeding 11 working days per month) - **Vacancy Date of Issue: 09 December 2026** - **Vacancy Closure Date: 21 December 2026** - **National or International consultancy:** National consultancy To review the full Terms of Reference (TOR), please foll…
+
+### FSL Technical Assistant (Infrastructure Rehabilitation) — CARE — closes 2026-12-22
+https://reliefweb.int/node/4242916  
+Terms: migration-data, data-me  
+**Job Title: FSL Technical Assistant (Infrastructure Rehabilitation)** **Work Location: Raqqa & Der Azzor** Advertisement **Position Summary** The FSL Technical Assistant (Infrastructure Rehabilitation) supports the implementation of livelihoods and resilience interventions in Raqqa and Deir ez-Zor. Under the supervision of the FSL Officer, The FSL Technical Assistant conducts infrastructure assessments, supports project implementation, supervises contractors, monitors rehabilitation works, and ensures compliance with technical standards. The role serves as the main field focal point between C…
+
+### FSL Officer — CARE — closes 2026-12-22
+https://reliefweb.int/node/4242915  
+Terms: migration-data, data-me  
+**Job Title: FSL Officer** **Work Location: Raqqa** Advertisement **Position Summary** The FSL Program Officer will support the planning, implementation, monitoring, and reporting of Food Security and Livelihoods (FSL) projects across Northeast Syria. The position is responsible for the effective delivery of agriculture, market systems development, small and medium enterprise (SME) support, vocational training (VT), employment promotion, resilience, and women’s economic empowerment activities. The officer will ensure quality implementation of project activities, provide technical support to fi…
+
+### FSL Assistant — CARE — closes 2026-12-22
+https://reliefweb.int/node/4242914  
+Terms: migration-data, data-me  
+**Job Title: FSL Assistant** **Work Location: one in Raqqa, and one in Der Azzor** Advertisement **Position Summary** The FSL Assistant will support the planning, implementation, monitoring, and reporting of Food Security and Livelihood (FSL) activities across Northeast Syria. The position will contribute to agriculture, livestock, value chain development, SME support, and Cash for Work (CFW) interventions through community engagement, beneficiary registration, field monitoring, data collection, coordination with stakeholders, and support to project implementation. The role ensures quality imp…
+
+### MEAL Officer- Garissa — Islamic Relief Kenya — closes 2026-12-22
+https://reliefweb.int/node/4242841  
+Terms: migration-data, data-me  
+**Islamic Relief Kenya** **Job Title: MEAL Officer** **Reporting To: MEAL Coordinator** **Base Location: Garissa 100%** **Posted Date: 15th December 2026** **Background** Islamic Relief (IR) is an international non-governmental humanitarian organization registered in the United Kingdom (Registration No. 328158) and in Kenya with the NGO Coordination Board (Registration No. OP.218/051/2004/0374/3386). Committed to alleviating poverty and ending the suffering of the world’s most vulnerable populations, Islamic Relief serves all people regardless of race, religion, or gender. The organization pro…
 
 ### HR & Admin Assistant(Syria - Azaz) — MedGlobal — closes 2026-12-22
 https://reliefweb.int/node/4242560  
@@ -2583,6 +1746,31 @@ About : Action contre la Faim Créée en 1979, Action contre la Faim est une org
 https://reliefweb.int/node/4241109  
 Terms: migration, migration-data, displacement  
 **“Climbing Beyond Barriers” Project Assistant** **Project management and climbing coach** *3 to 6 months, starting January 2027 - Internship - Yoga and Sports with Refugees (YSR) LESVOS* **Internship with Yoga and Sport with Refugees** Embark on a transformative journey with Yoga and Sport with Refugees Lesvos through our dynamic internship program. This unique opportunity blends academic learning with hands-on experience in a grassroots organisation dedicated to supporting refugees. As an intern, you will engage in project-based work and actively participate in our community outreach initiat…
+
+### Baseline Assessment for FP for Men and Boys Engagement — Pathfinder International — closes 2026-12-23
+https://reliefweb.int/node/4243386  
+Terms: migration-data, data-me  
+**Background** Pathfinder International seeks a qualified research firm or consultant team to conduct the baseline assessment for **Engaging Men & Boys in Nigeria: Implementation Phase,** a 36-month, Gates Foundation-funded investment in Niger and Nasarawa States. This assignment covers the full baseline. Because the project works mainly by shifting the behavioural and social norms that shape men's support for family planning (FP), the baseline combines a household survey of married men, exit interviews with women attending FP, ANC and PNC services, focus group discussions with religious and t…
+
+### Senior Legal Aid Advisor at the Ministry of Justice in Lebanon — UN Development Programme — closes 2026-12-23
+https://reliefweb.int/node/4243178  
+Terms: migration-data, data-me  
+**POSITION INFORMATION** - **Organization:** UNDP Lebanon Through Stars Orbit Consultants and Management Development - **VA No.: UNDP/LBN/VA26/260** - **Position Title**: Senior Legal Aid Advisor at the Ministry of Justice in Lebanon - **Duty Station:** Beirut - **Duration:** 6 months (with a total of 48 working days) - **Vacancy Date of Issue: 16 December 2026** - **Vacancy Closure Date: 23 December 2026** - **National or International consultancy:** National consultancy To review the full Terms of Reference (TOR), please follow link: [https://drive.google.com/file/d/1Df8tJJCkXESpXRtTKqyYaJG8…
+
+### Intern Finance & Control — War Child Alliance — closes 2026-12-23
+https://reliefweb.int/node/4243066  
+Terms: migration-data, data-me  
+## **War Child is looking for** Intern Finance & Control *“A*nalytical, structured and detail-oriented with a strong interest in finance’*”* 4-5 days per week for a period of 6 months You are interested in working in an international organization and eager to develop yourself in finance and control within the NGO sector. You are analytical, structured, and have a strong eye for detail. You enjoy working with data, processes, and improving systems, and you communicate clearly with different stakeholders. As an intern in this role, you will support the Finance, IT & Risk Management department, c…
+
+### Interim Head of Finance — War Child Alliance — closes 2026-12-23
+https://reliefweb.int/node/4243037  
+Terms: migration-data, data-me  
+## **War Child is looking for** War Child is looking for a: **Interim Head of Finance** ## **About the role** The Head of Finance and Country Operations plays a critical leadership role within the War Child Alliance, providing strategic financial oversight, ensuring organisational financial and operational health, and safeguarding financial and operational integrity and managing risks across all entities. The role also will heavily contribute to the strategic and accountable allocation and utilization of financial and technical resources at the organization’s disposal. ## **What you will do** …
+
+### Senior Legal Aid Advisor at the Ministry of Justice in Lebanon — UN Development Programme — closes 2026-12-23
+https://reliefweb.int/node/4243023  
+Terms: migration-data, data-me  
+**POSITION INFORMATION** - **Organization:** UNDP Lebanon Through Stars Orbit Consultants and Management Development - **VA No.: UNDP/LBN/VA26/260** - **Position Title**: Senior Legal Aid Advisor at the Ministry of Justice in Lebanon - **Duty Station:** Beirut - **Duration:** 6 months (with a total of 48 working days) - **Vacancy Date of Issue: 16 December 2026** - **Vacancy Closure Date: 23 December 2026** - **National or International consultancy:** National consultancy To review the full Terms of Reference (TOR), please follow link: [https://drive.google.com/file/d/1Df8tJJCkXESpXRtTKqyYaJG8…
 
 ### ODMCU Internship (2 vacancies) — International Organization for Migration — closes 2026-12-23
 https://reliefweb.int/node/4242115  
@@ -2664,6 +1852,11 @@ https://reliefweb.int/node/4239127
 Terms: displacement  
 Danish Refugee Council, one of the world’s leading humanitarian NGOs, is seeking a highly qualified and experienced global protection coordinator to join the dynamic and ambitious global protection team (GPT). **About the job** The Global Protection Coordinator will be part of the global protection team and contribute to and enable DRC to continue developing and advancing its expertise, competencies, and role as a leading protection actor. The position is responsible for delivering technical advice and support to country offices in East Africa, Myanmar and Bangladesh to ensure high-quality pro…
 
+### Gerente nacional de Logística y Cadena de Suministro - Venezuela — CESVI — closes 2026-12-23
+https://reliefweb.int/node/4243059  
+Terms: data-me  
+**Antecedentes de la Operación** Cesvi es una asociación laica e independiente fundada en Italia en 1985 que trabaja por la solidaridad mundial y el ideal de la justicia social a través de acciones humanitarias de desarrollo. El mismo nombre CESVI, Cooperazione e Sviluppo (Cooperación y Desarrollo), expresa su filosofía de acción, basada en la promoción del protagonismo de sus beneficiarios en favor de su propio progreso, a fin de que la ayuda internacional no se reduzca a una acción temporánea benéfica, sino que promueva un auténtico desarrollo sostenible de las poblaciones más necesitadas. *…
+
 ### Senior Business Development Manager — BBC Media Action — closes 2026-12-23
 https://reliefweb.int/node/4241342  
 Terms: data-me  
@@ -2674,6 +1867,11 @@ https://reliefweb.int/node/4240509
 Terms: data-me  
 Tearfund is seeking an experienced and passionate Programme Director to join our committed Iraq team. This role offers an exciting opportunity to support and enhance the quality and impact of our programmes in Iraq. The Iraq Programme Director (PD) oversees the conceptualisation and development of programmes, and is responsible for ensuring programmatic quality in addition to the effective management of grants. The position manages a team of programme staff at the CO level and is responsible for ensuring programmatic quality standards are met, including through robust MEAL processes, capitalis…
 
+### RESPONSABLE PROGRAMME SMSP - RDC — Action contre la Faim France — closes 2026-12-23
+https://reliefweb.int/node/4239632  
+Terms: data-me  
+About : Action contre la Faim Créée en 1979, Action contre la Faim est une organisation non gouvernementale internationale qui lutte contre la faim dans le monde. Sa charte des principes humanitaires - indépendance, neutralité, non-discrimination, accès libre et direct aux victimes, professionnalisme, transparence - fonde son identité depuis 45 ans. Sa mission est de sauver des vies en éliminant la faim par la prévention, la détection et le traitement de la sous-nutrition, en particulier pendant et après les situations d'urgence liées aux conflits et aux catastrophes naturelles. Action contre …
+
 ### CHARGE-E DE PROJET POLE RESSOURCES - FRANCE — Action contre la Faim France — closes 2026-12-23
 https://reliefweb.int/node/4239634  
 Terms: data-me  
@@ -2681,11 +1879,6 @@ About : Action contre la Faim Créée en 1979, Action contre la Faim est une org
 
 ### ADJOINT-E CHARGE-E DE PROJET POLE RESSOURCES - FRANCE — Action contre la Faim France — closes 2026-12-23
 https://reliefweb.int/node/4239633  
-Terms: data-me  
-About : Action contre la Faim Créée en 1979, Action contre la Faim est une organisation non gouvernementale internationale qui lutte contre la faim dans le monde. Sa charte des principes humanitaires - indépendance, neutralité, non-discrimination, accès libre et direct aux victimes, professionnalisme, transparence - fonde son identité depuis 45 ans. Sa mission est de sauver des vies en éliminant la faim par la prévention, la détection et le traitement de la sous-nutrition, en particulier pendant et après les situations d'urgence liées aux conflits et aux catastrophes naturelles. Action contre …
-
-### RESPONSABLE PROGRAMME SMSP - RDC — Action contre la Faim France — closes 2026-12-23
-https://reliefweb.int/node/4239632  
 Terms: data-me  
 About : Action contre la Faim Créée en 1979, Action contre la Faim est une organisation non gouvernementale internationale qui lutte contre la faim dans le monde. Sa charte des principes humanitaires - indépendance, neutralité, non-discrimination, accès libre et direct aux victimes, professionnalisme, transparence - fonde son identité depuis 45 ans. Sa mission est de sauver des vies en éliminant la faim par la prévention, la détection et le traitement de la sous-nutrition, en particulier pendant et après les situations d'urgence liées aux conflits et aux catastrophes naturelles. Action contre …
 
@@ -2698,6 +1891,11 @@ Terms: migration, migration-data, data-me
 https://reliefweb.int/node/4242736  
 Terms: migration, migration-data, displacement  
 Position Title : **Associate Programme Officer – Irregular Migration and Regional Priorities** Duty Station : **Bangkok, Thailand** Classification : **Consultancy, Category A** Type of Appointment : **Consultant Contract** Desired Start Date : **As soon as possible** Closing Date : **24 December 2026 (11.59 PM/ Bangkok Time)** Reference Code : **CFA24513/2026** Established in 1951, IOM is the leading inter-governmental organization in the field of migration and works closely with governmental, intergovernmental and non-governmental partners. IOM is dedicated to promoting humane and orderly mig…
+
+### Logistics and Security Coordinator — MENTOR Initiative — closes 2026-12-24
+https://reliefweb.int/node/4243500  
+Terms: migration-data, displacement, data-me  
+**Title:** Logistics and Security Coordinator – South Sudan **Work base:** Juba, with regular travel to field bases in South Sudan as per programme requirements **Reporting to:** Country Director (CD) for security and HQ Grants Manager for logistics **Line management:** Field Logisticians, Assistant Logisticians, Fleet/Workshop staff, Drivers, Security/Guard Supervisors and Guards, Warehouse staff **Programmes supported:** Neglected Tropical Diseases (NTD), Food Security and Livelihoods (FSL), and malaria/vector-borne disease (VBD) programmes The MENTOR Initiative (‘MENTOR’) is a humanitarian …
 
 ### Country director Dhaka, Bangladesh — Educo — closes 2026-12-24
 https://reliefweb.int/node/4242480  
@@ -2718,6 +1916,11 @@ Terms: migration-data, data-me
 https://reliefweb.int/node/4240949  
 Terms: displacement, data-me  
 **Background:** South Sudan is dealing with multiple shocks including acute food insecurity and one of the world’s largest displacement crises. An estimated 10 million people are in need of humanitarian assistance in 2026, the highest % of PiN globally and expected to grow in 2027. NRC works in South Sudan to protect the rights of displaced and vulnerable people during crisis and meet immediate humanitarian needs, prevent further displacement, and contribute to durable solutions Upper Nile, Unity, and Central Equatoria states have been heavily impacted by the civil war that erupted in 2013. Co…
+
+### Finance Officer — CARE — closes 2026-12-24
+https://reliefweb.int/node/4243025  
+Terms: data-me  
+**Job Title: Finance Officer** **Work Location: Aleppo, Damascus, or Qamishli** Advertisement **Position Summary** The Finance Officer is responsible for supporting daily financial operations, ensuring accurate processing of payments, and maintaining proper documentation in compliance with CARE policies and donor requirements by supervising the Finance Assistant. The position manages all cash disbursements, prepares vouchers, maintains up-to-date cashbooks, and ensures that all financial transactions are properly supported, recorded, and authorized by the assistant. Responsible to make sure th…
 
 ### RESPONSABLE COMPTABLE — ALIMA — closes 2026-12-24
 https://reliefweb.int/node/4242233  
@@ -2744,6 +1947,21 @@ https://reliefweb.int/node/4241656
 Terms: migration, migration-data, data-me  
 The **Lead researcher** will provide overall scientific, technical, and operational leadership for a large-scale endline prevalence study on child domestic servitude in Addis Ababa, Ethiopia. The PI will lead and oversee quantitative and qualitative research activities, ensure compliance with ethical standards, supervise data collection and analysis, and lead the preparation of high-quality reports and presentations. **Key Responsibilities** - Lead the overall design and implementation of the study. - Oversee sampling design, methodology development, and research tools. - Provide technical lea…
 
+### Vivier – Chargé(e) de suivi — Seefar — closes 2026-12-25
+https://reliefweb.int/node/4237990  
+Terms: migration, migration-data, data-me  
+**Vivier – Chargé(e) de suivi** **Résumé** **Langues :** L’anglais et/ou l’arabe et/ou le français ET l’une des 12 langues du vivier (Pachto, dari, arabe levantin, arabe soudanais, bengali, arabe égyptien, ourdou, darija marocaine, arabe irakien, kurde sorani, kurde badini et somali). **Rôle :** Réaliser des appels de suivi structurés auprès d’un échantillon de personnes ayant bénéficié du soutien de nos conseillers. **Lieu :** À distance, depuis n’importe où. **Vivier :** Réserve non rémunéré de janvier 2027 à mai 2029. L’intégration au vivier ne constitue pas une offre d’emploi. **Rattacheme…
+
+### Vivier – Conseiller(ère) — Seefar — closes 2026-12-25
+https://reliefweb.int/node/4237989  
+Terms: migration, migration-data, data-me  
+**Vivier – Conseiller(ère)** **Résumé** **Langues :** l’anglais et/ou l’arabe et/ou le français plus l'une des 12 langues du vivier (pachto, dari, arabe levantin, arabe soudanais, bengali, arabe égyptien, ourdou, darija marocaine, arabe irakien, kurde sorani, kurde badini et somali),. **Rôle :** Accompagnement individuel à distance, par téléphone, WhatsApp, Signal ou Telegram, de personnes envisageant la migration irrégulière ou déjà en route. **Lieu :** À distance, depuis n’importe où. **Vivier :** Vivier de réserve non rémunéré de janvier 2027 à mai 2029. L’intégration au vivier ne constitue…
+
+### Vivier – Chargé(e) des réseaux sociaux — Seefar — closes 2026-12-25
+https://reliefweb.int/node/4237988  
+Terms: migration, migration-data, data-me  
+**Vivier – Chargé(e) des réseaux sociaux** **Résumé** **Langues :** anglais, plus l’une des 12 langues du vivier (pachto, dari, arabe levantin, arabe soudanais, bengali, arabe égyptien, ourdou, darija marocaine, arabe irakien, kurde sorani, kurde badini et somali). **Rôle :** Lancer, gérer et modérer des campagnes Facebook et Instagram localisées, y compris des publicités payantes de génération de prospects (Lead Generation Ads), dans votre langue. **Lieu :** À distance, depuis n’importe où. **Vivier :** Réserve non rémunéré de janvier 2027 à mai 2029. L’intégration au vivier ne constitue pas …
+
 ### Liberia-Based Sectoral and Technical Experts and Trainers — STOOS CONSULTING — closes 2026-12-25
 https://reliefweb.int/node/4237382  
 Terms: migration, migration-data, data-me  
@@ -2763,6 +1981,21 @@ Terms: migration, migration-data, data-me
 https://reliefweb.int/node/4237379  
 Terms: migration, migration-data, displacement, data-me  
 **Position:** Sectoral Technical Experts / Trainers - Myanmar **Type:** Consultancy / Project-based / Roster **Location:** Myanmar **Organization:** STOOS Consulting **STOOS Consulting** is inviting qualified **sectoral technical experts, trainers, facilitators, researchers, and consultants in Myanmar** to join its roster for upcoming humanitarian, development, research, assessment, capacity building, monitoring, evaluation, and third-party monitoring opportunities across the country. This call is open to experienced professionals from different technical backgrounds who are interested in supp…
+
+### Monitoring Officer - Roster — Seefar — closes 2026-12-25
+https://reliefweb.int/node/4237218  
+Terms: migration, migration-data, displacement, data-me  
+**Monitoring Officer - Roster** **Summary** **Languages:** One of 12 roster languages (Pashto, Dari, Levantine Arabic, Sudanese Arabic, Bengali, Egyptian Arabic, Urdu, Moroccan Darija, Iraqi Arabic, Kurdish Sorani, Kurdish Badini and Somali), plus English and/or Arabic and/or French. **Role:** Structured monitoring phone calls with a sample of people who received support from our counsellors. **Based:** Remote, from anywhere. **Roster:** Unpaid standby pool from January 2027 to May 2029. Joining is not a job offer. **Reports to:** M&E Lead. **Contract:** Consultancy contract per campaign. ## *…
+
+### Counsellor - Roster — Seefar — closes 2026-12-25
+https://reliefweb.int/node/4237217  
+Terms: migration, migration-data, displacement, data-me  
+**Counsellor - Roster** **Summary** **Languages:** One of 12 roster languages (Pashto, Dari, Levantine Arabic, Sudanese Arabic, Bengali, Egyptian Arabic, Urdu, Moroccan Darija, Iraqi Arabic, Kurdish Sorani, Kurdish Badini and Somali), plus English and/or Arabic and/or French. **Role:** Remote one-to-one counselling, by phone, WhatsApp, Signal or Telegram for people considering irregular migration or already on the move. **Based:** Remote, from anywhere. **Roster:** Unpaid standby pool from January 2027 to May 2029. Joining is not a job offer. **Reports to:** Project Coordinator, or a team lead…
+
+### Social Media Officer – Roster — Seefar — closes 2026-12-25
+https://reliefweb.int/node/4237216  
+Terms: migration, migration-data, displacement, data-me  
+**Social Media Officer - Roster** **Summary** **Languages:** English, plus one of 12 roster languages (Pashto, Dari, Levantine Arabic, Sudanese Arabic, Bengali, Egyptian Arabic, Urdu, Moroccan Darija, Iraqi Arabic, Kurdish Sorani, Kurdish Badini and Somali). **Role:** Launch, run and moderate localised Facebook and Instagram campaigns, including paid Lead Generation Ads, in your language. **Based:** Remote, from anywhere. **Roster:** Unpaid standby pool from January 2027 to May 2029. Joining is not a job offer. **Reports to:** Social Media Manager. **Contract:** Consultancy contract per campai…
 
 ### Cardiac Clinic Manager - In-Country — Children Not Numbers — closes 2026-12-25
 https://reliefweb.int/node/4242436  
@@ -2859,10 +2092,35 @@ https://reliefweb.int/node/4239939
 Terms: data-me  
 **CDD | 12 mois | ASAP** ## **Acted** ***Qui sommes-nous*** Acted travaille avec 19 millions de personnes dans 43 pays au carrefour de l’humanitaire, du développement, et des programmes climatiques et environnementaux. Grâce à une connaissance poussée des contextes et l’adoption de technologies émergentes, nous sauvons des vies, allégeons les souffrances, et protégeons et restaurons notre planète. Travaillant avec un écosystème croissant de partenaires locaux, nationaux et internationaux, nous poursuivons un objectif commun : un monde 3Zéro : Zéro Exclusion, Zéro Carbone, Zéro Pauvreté. ***Qui…
 
+### Programme Assistant — UN Human Settlements Program — closes 2026-12-26
+https://reliefweb.int/node/4242950  
+Terms: migration, migration-data, data-me  
+**VACANCY ANNOUNCEMENT** ORGANIZATIONAL LOCATION: UN-HABITAT DUTY STATION: Freetown, Sierra Leone FUNCTIONAL TITLE: Programme Assistant LEVEL: LICA-5 POSTING PERIOD: 16 December 2026 – 26 December 2026 (10 days) CLOSING DATE: 26 December 2026 ## BACKGROUND The United Nations Human Settlements Programme (UN-Habitat) is mandated by the United Nations General Assembly to promote, monitor, and report on progress in the implementation of the New Urban Agenda, with the twin objectives of housing for all and sustainable urban development. UN-Habitat works and cooperates with governments, local author…
+
+### GIS and Programme Assistant — UN Human Settlements Program — closes 2026-12-26
+https://reliefweb.int/node/4242948  
+Terms: migration, migration-data, data-me  
+**VACANCY ANNOUNCEMENT** ORGANIZATIONAL LOCATION: UN-HABITAT DUTY STATION: Freetown, Sierra Leone FUNCTIONAL TITLE: GIS and Programme Assistant LEVEL: LICA-4 POSTING PERIOD: 16 December 2026 – 26 December 2026 (10 days) CLOSING DATE: 26 December 2026 ## BACKGROUND The United Nations Human Settlements Programme (UN-Habitat) is mandated by the United Nations General Assembly to promote, monitor, and report on progress in the implementation of the New Urban Agenda, with the twin objectives of housing for all and sustainable urban development. UN-Habitat works and cooperates with governments, loca…
+
 ### Senior HR Officer — Terre des hommes — closes 2026-12-26
 https://reliefweb.int/node/4240031  
 Terms: migration, migration-data, data-me  
 **Starting position: Immediately** **Duration : 4 Months** **Place of work : Amman** **Status : Fixed - Term Contract** **Deadline for applications:** Terre des hommes does not set a deadline for applications for this position, recruitment is open until the position is filled. Terre des hommes (Tdh) : The Terre des hommes Foundation (Tdh), with headquarters in Lausanne and an office in Zurich, is the leading Swiss child rights organisation with more than 2000 employees worldwide. We stand together with children to uphold their rights, protect their lives and improve their well-being. We achiev…
+
+### Protection Manager (Women’s Protection and Empowerment) — International Rescue Committee — closes 2026-12-26
+https://reliefweb.int/node/4243769  
+Terms: migration-data, displacement, data-me  
+**International Rescue Committee** Syria Country Program Job Description **Job title** Protection Manager (Women’s Protection and Empowerment) **Grade** 7B – Managerial level **Department** Programs **Location** IRC Country Office in Damascus and/or Field Office in Aleppo, Syria ## Background/Context The IRC has operated in Syria since 2012, providing protection, health, economic recovery, and early childhood development programs across the country, with geographic priorities reviewed regularly as the context evolves. The IRC has established trust and strong community relationships, ensuring a…
+
+### EOD Specialist — CTG (Committed To Good) — closes 2026-12-26
+https://reliefweb.int/node/4243277  
+Terms: migration-data, data-me  
+- ## Overview of position Under the direct operational supervision of the Chief of Operations and technical guidance of the Mine Action Technical Adviser (Mine Action), the EOD Specialist will perform two principal functions: maintain an operational EOD, including IEDD, response capability in support of AAIA and the mission drawdown; and provide on-request EOD/IEDD technical assistance, advice, mentoring and guidance to the African Union and Somali Security Forces in support of their own training, operational and institutional capabilities. ## Role objectives - - Maintain operational readiness…
+
+### Health and Nutrition Programs Manager — Hand in Hand for Aid and Development — closes 2026-12-26
+https://reliefweb.int/node/4242814  
+Terms: migration-data, data-me  
+## **Vacancy Ref:** HIHFAD-2026-201 ## **Job Title:** Health and Nutrition Programs Manager **Department:** Program **Direct report to:** Programs manager **Job Location:** Damascus **Average Monthly Working Hours:** Full time **Closing date:** 24 / 12 / 2026 > ## **About HiHFAD** Hand in Hand for Aid and Development (HiHFAD) is a Non-Profit, Non-Governmental, Charitable Incorporated Organization registered in the United Kingdom and in Türkiye (TR: İyilik İçin El Ele Derneği) that provides high standards in humanitarian and relief services to the most vulnerable wherever needed through local e…
 
 ### REFERENT.E GENRE, DIVERSITE, INCLUSION ET PROTECTION - FRANCE — Action contre la Faim France — closes 2026-12-26
 https://reliefweb.int/node/4240148  
@@ -2878,6 +2136,26 @@ Terms: data-me
 https://reliefweb.int/node/4240962  
 Terms: migration, migration-data  
 **Purpose** The Humanitarian and Stabilisation Operations Team (HSOT) is contracted by Palladium to deliver the FCDO Humanitarian Emergency Response Operations and Stabilisation Programme (HEROS), working with FCDO’s Conflict, Humanitarian Operations Response Department (CHORD) and the wider Humanitarian Directorate (HD), FCDO Posts as well as multiple UK Government teams and partners in 130 countries. This roleforms a part of the Advisory and Surge Team, operating as a cohesive, multidisciplinary surge advisory function that provides FCDO with integrated technical advice, response coordinatio…
+
+### Measurement, Evaluation, Technology, Accountability & Learning (METAL) Unit Coordinator - Damascus — International Rescue Committee — closes 2026-12-27
+https://reliefweb.int/node/4243803  
+Terms: migration-data, data-me  
+**International Rescue Committee** **Syria Country Program** **Job Description** **Job Title:** **Measurement, Evaluation, Technology, Accountability & Learning (METAL) Unit** **Coordinator** **Grade:** 6B **Department:** METAL / Program Quality **Location:** Damascus **Background/IRC Summary:** The International Rescue Committee (IRC) has operated in Syria since 2012, delivering protection, health, economic recovery, early childhood development and other services across multiple governorates. IRC's longstanding presence, relationships with communities and partners, and experience across secto…
+
+### Project Manager – Health and Integrated Protection (Internal Only) — International Rescue Committee — closes 2026-12-27
+https://reliefweb.int/node/4243791  
+Terms: migration-data, displacement, data-me  
+**International Rescue Committee** **Syria Country Program** **Job Description** **Job Title: Project Manager – Health and Integrated Protection** **Grade: Professional** **Department: Programmes** **Location: Damascus, Syria** **Reports to: Deputy Director of Programmes (DDP)** **Technical Oversight: Health Coordinator and Integrated Protection Coordinator, with support from relevant Technical Advisors and Senior Technical Managers.** **1. Background and Context** The International Rescue Committee (IRC) has operated in Syria since 2012, delivering humanitarian assistance and supporting commu…
+
+### Health Assistant - Raqqa — World Vision — closes 2026-12-27
+https://reliefweb.int/node/4243204  
+Terms: migration-data, data-me  
+**About World Vision** For more than 75 years, World Vision has been committed to making a positive and lasting difference in the world. We have become a global leader in improving and transforming the lives of children, their families, and their communities. We help children, families, and communities overcome poverty and injustice, irrespective of religion, race, ethnicity, or gender. Every child deserves a life rich in meaning and purpose. We work with the most vulnerable children in the world so they can experience life in all its fullness. **Job purpose:** Under the supervision of the Hea…
+
+### Reporting Officer - Damascus — World Vision — closes 2026-12-27
+https://reliefweb.int/node/4243202  
+Terms: migration-data, data-me  
+**About World Vision** For more than 75 years, World Vision has been committed to making a positive and lasting difference in the world. We have become a global leader in improving and transforming the lives of children, their families, and their communities. We help children, families, and communities overcome poverty and injustice, irrespective of religion, race, ethnicity, or gender. Every child deserves a life rich in meaning and purpose. We work with the most vulnerable children in the world so they can experience life in all its fullness. **Job purpose:** The Reporting Officer oversees t…
 
 ### Supply Chain Manager — Village Health Works — closes 2026-12-27
 https://reliefweb.int/node/4242575  
@@ -2903,6 +2181,31 @@ Terms: migration-data, data-me
 https://reliefweb.int/node/4241407  
 Terms: migration-data, displacement, data-me  
 **Background:** The Norwegian Refugee Council (NRC) has worked in Ethiopia since 2011, providing life-saving assistance and protection to refugees, internally displaced people, returnees and host communities, including in some of the country’s hardest-to-reach locations. NRC Ethiopia’s programmes cover Shelter; Water, Sanitation and Hygiene (WASH); Information, Counselling and Legal Assistance (ICLA); Protection from Violence (PfV), and Education. NRC also provides cash assistance and strengthens local market systems. It works with national NGOs, community-based organisations, government insti…
+
+### Gerente de Protección - Edo. Sucre. — Danish Refugee Council — closes 2026-12-27
+https://reliefweb.int/node/4243303  
+Terms: data-me  
+El Consejo Dánes para refugiados es una de las ONG humanitarias líderes en el mundo, que trabaja en más de 40 países para brindar asistencia y protección adecuadas a refugiados, solicitantes de asilo, desplazados internos, retornados, personas en movimiento y población local vulnerable/comunidades de acogida. Actualmente, DRC está buscando un **Gerente de Protección** altamente calificado con sede en **Carúpano, Edo. Sucre,** Venezuela. **Acerca del trabajo:** DRC está administrando sus operaciones en Venezuela, bajo la dirección de la oficina de país en Caracas y tres oficinas de campo ubicad…
+
+### Coordinateur des Partenariats — DanChurchAid — closes 2026-12-27
+https://reliefweb.int/node/4243285  
+Terms: data-me  
+**Poste: Coordinateur des Partenariats** **Superviseur : Grants Manager** **Lieu de recrutement : Goma** *(Bureau Pays)* **Date de début : Immédiat** **Durée du contrat : 6 mois** **OBJECTIFS DU POSTE** Le/la Coordinateur des partenariats, sous la supervision du Grants Manager, veille à ce que les partenariats de DCA en RDC soient établis, contractualisés et suivis conformément à la Politique de partenariat de DCA, aux procédures du Programme and Project Manual (PPM) et aux exigences des bailleurs. Il/elle est le point focal de la relation contractuelle et institutionnelle avec un portefeuille…
+
+### Coordinateur.rice formations métiers — Bioforce — closes 2026-12-27
+https://reliefweb.int/node/4242426  
+Terms: data-me  
+**Réf.** 26025 **Date de l’offre** 14.12.2026 **Postulez avant le** 27.12.2026 BIOFORCE EMPOWERING HUMANITARIANS. Donner le pouvoir d’agir aux humanitaires : nous croyons à un monde où les besoins des personnes affectées par les crises seront couverts par des professionnels engagés, qui apporteront une aide adaptée et de qualité. Nous sommes une organisation humanitaire qui intervient en préparation et en réponse aux crises issues d’un conflit, d’une catastrophe naturelle ou d’une épidémie. Nous apportons des solutions de formation, d’accompagnement et de structuration pour permettre l’accès à…
+
+### 24562 Information and Communications Technology (ICT) Officer (P) — International Organization for Migration — closes 2026-12-28
+https://reliefweb.int/node/4243912  
+Terms: migration-data, data-me  
+Under the overall supervision of the Chief of Mission (CoM) or Head of Office (HoO) and direct supervision of the Resources Management Officer (RMO), and in close collaboration with the Regional Information and Communications Technology Officer in the Regional Office and the Department of Information and Communications Technology at Headquarters (HQ), the ICT Officer will supervise and coordinate the Information Technology and Communications (ICT) operations in the Country Office (CO). **Responsibilities** 1. Supervise and coordinate the activities of the Information and Communications Technol…
+
+### Internal Control Officer — INTERSOS — closes 2026-12-28
+https://reliefweb.int/node/4243782  
+Terms: migration-data, data-me  
+## **JOB PURPOSE** Supporting the Internal Control Specialist, the Internal Control Officer helps oversee the integrity and compliance framework for the INTERSOS Nigeria Mission, identifying compliance risks, preparing for internal and external audits, supporting CFRM operations, and providing briefings to inform governance and risk decisions. ## **RESPONSIBILITIES** **1. Support to Senior Management on Compliance & Governance** • Prepare briefing notes, risk summaries, and compliance updates for the Internal Control Specialist prior to strategic meetings with donors, authorities, or internal …
 
 ### Internal Communications Advisor — Médecins Sans Frontières — closes 2026-12-28
 https://reliefweb.int/node/4242839  
@@ -2934,6 +2237,16 @@ https://reliefweb.int/node/4228910
 Terms: displacement, data-me  
 About Trócaire Trócaire is an international NGO. We work with local partners in the world’s most at-risk communities and with people in Ire-land to tackle the underlying causes of poverty and injustice and respond to the crises they create. Together we bring about positive and lasting change for a just world. Trócaire works in up to 20 countries across Africa, Asia, Latin America and the Middle East. We work towards five goals: - Promote Access to Justice; - Achieve Climate & Environmental Justice; - Ensure Women & Girls’ Protection, Voice & Influence; - Save Lives and Protect Human Dignity an…
 
+### Head of Area Office - NWS — CARE — closes 2026-12-28
+https://reliefweb.int/node/4242913  
+Terms: data-me  
+**Job Title: Head of Area Office-NWS** **Work Location: Aleppo** Advertisement **Position Summary** The Head of Area Office for Northwest Syria (NWS) is responsible for establishing and leading CARE’s operational presence in Aleppo. As a member of the Senior Management Team (SMT), this role provides strategic oversight of programme support functions, ensures operational excellence, and represents CARE externally to government authorities, partners, and coordination platforms across NWS. The position will also oversee current and future sub-offices in the NWS operational area, ensuring alignmen…
+
+### Animateurs communautaires — Société de Développement International — closes 2026-12-28
+https://reliefweb.int/node/4242875  
+Terms: data-me  
+## Contexte Le groupement SDI – GRADEL ONG – Inter Actions – CRAS Asbl prépare une offre pour accompagner le projet AVENIR, financé par le Fonds international de développement agricole (FIDA), en République démocratique du Congo. La mission comprend les activités communautaires du sous-projet ECORELIM-RDC au Kwango, financées par le Fonds pour l’environnement mondial (volet A), et la finalisation de la sécurisation foncière communautaire, principalement au Kwilu et au Kongo Central (volet B). Le groupement recrute dès maintenant le personnel qui sera présenté dans son offre. L’engagement ne de…
+
 ### Sudan Country Director - Sudan — MedGlobal — closes 2026-12-28
 https://reliefweb.int/node/4240491  
 Terms: data-me  
@@ -2944,10 +2257,20 @@ https://reliefweb.int/node/4231785
 Terms: migration, migration-data, data-me  
 Do you want to join a committed, activist-driven organization and take meaningful action for social justice? For over 40 years, Médecins du Monde has been delivering healthcare to the most vulnerable, challenging barriers to access, and driving long-term change in health policies. In France and across nearly 30 countries, our work is built around six core missions: - Sexual and reproductive health and rights (including access to safe abortion) - Migration, exile, human rights and health - Harm reduction - Health and the environment - Healthcare systems - Humanitarian spaces ## MdM in Afghanist…
 
+### Manager, Donor Experience — Habitat for Humanity — closes 2026-12-29
+https://reliefweb.int/node/4242882  
+Terms: migration-data, data-me  
+**Opportunity Type:** Regular **Summary:** The Manager of Donor Experience, reporting to the Associate Director of Donor Experience, supports the Donor Engagement Strategy for Habitat for Humanity International. The manager assists with donor and volunteer engagement by coordinating logistics and communications for major events like the Jimmy & Rosalynn Carter Work Project and overseeing in-person and virtual donor engagement activities. The role includes collaboration across multiple teams to ensure a seamless donor experience. Additionally, the role leads evaluation efforts by analyzing dono…
+
 ### RFP-SDN-KRT-26-043-Consultancy for Protection Advocacy — Danish Refugee Council — closes 2026-12-29
 https://reliefweb.int/node/4242828  
 Terms: migration-data, displacement, data-me  
 **Terms of Reference (TOR)** **For Protection Analyses and Development of a Protection Evidence and Advocacy Report** Danish Refugee Council (DRC) – Sudan 1. ## Who is the Danish Refugee Council? Founded in 1956, the Danish Refugee Council (DRC) is a leading international NGO and one of the few with a specific expertise in forced displacement. Active in 40 countries with 9,000 employees and supported by 7,500 volunteers, DRC protects, advocates, and builds sustainable futures for refugees and other displacement-affected people and communities. DRC works during displacement at all stages: In th…
+
+### Finance & Administration Manager (Syria) — Center for Civilians in Conflict — closes 2026-12-29
+https://reliefweb.int/node/4242768  
+Terms: migration-data, data-me  
+**About CIVIC** Center for Civilians in Conflict (CIVIC) Center is an international nonprofit and nongovernmental organization with offices around the world working to improve protection for civilians in conflict zones. Our mission is to support communities affected by conflict in their quest for protection and strengthen the resolve and capacity of armed actors and relevant institutions to prevent and respond to civilian harm. We are advocates who believe that no civilian caught in conflict should be ignored, and advisors who provide practical solutions to preventing and responding to civilia…
 
 ### Senior Business Development Specialist EMEA — Catholic Relief Services — closes 2026-12-29
 https://reliefweb.int/node/4242500  
@@ -2968,6 +2291,41 @@ Terms: migration-data, data-me
 https://reliefweb.int/node/4241909  
 Terms: migration-data, data-me  
 **The full Request for Proposals (RFP) document is available at the following link:** [https://drive.google.com/drive/u/1/folders/1Hirf1Wp1ivR_824T8sbhpIZtKstoZsbB](https://drive.google.com/drive/u/1/folders/1Hirf1Wp1ivR_824T8sbhpIZtKstoZsbB) ## **The Organisation** CEFA (the European Committee for Training and Agriculture) is an Italian non-governmental organisation established in 1972 and active in 10 countries in Africa, Latin America and Eastern Europe. CEFA’s medium- and long-term interventions in the agricultural, environmental and human rights sectors are focused on the sustainable deve…
+
+### Finance Manager (Budgeting and Reporting) Sudan - Internal Only — Norwegian Refugee Council — closes 2026-12-29
+https://reliefweb.int/node/4243103  
+Terms: displacement  
+**Background** NRC operates in complex humanitarian environments where effective budgeting, financial planning, and accurate financial reporting are essential to ensure that donor funds are utilized efficiently, transparently, and in compliance with NRC policies, procedures, and donor requirements. As the scale and complexity of projects, funding agreements, and financial operations continue to increase, there is a growing need for strong budget oversight, effective financial forecasting, timely reporting, and comprehensive financial analysis to support sound resource allocation and management…
+
+### Regional Head of Operational Support, East & Southern Africa — Norwegian Refugee Council — closes 2026-12-29
+https://reliefweb.int/node/4242865  
+Terms: displacement  
+**What we are looking for** NRC is looking for a **Regional Head of Operational Support, East and Southern Africa** to join the organisation. The role holder will ensure an integrated approach to operational management, supporting the quality and timeliness of the response in the region; enable support needs (across Human Resources, Risk & Compliance, Humanitarian Access & Safety, Finance, Information Communication Technology, Logistics, and Administration); and ensures a conducive working environment for all teams. The Regional Head of Operational Support plays a crucial role in ensuring that…
+
+### Protection Coordinator - Nigeria — INTERSOS — closes 2026-12-30
+https://reliefweb.int/node/4243800  
+Terms: migration-data, data-me  
+INTERSOS is an independent humanitarian organization that assists the victims of natural disasters, armed conflicts and exclusion. Its activities are based on the principles of solidarity, justice, human dignity, equality of rights and opportunities, respect for diversity and coexistence, paying special attention to the most vulnerable people. ## **Terms of reference** **Job Title:** Protection Coordinator **Code**: SR-49-10316 **Duty station:** Maiduguri **Starting date:** 06/01/2026 **Contract duration:** 7 months **Reporting to:** Head of Mission **Functional Supervisor:** Protection Adviso…
+
+### Livelihoods Field Officer - Aldana — World Vision — closes 2026-12-30
+https://reliefweb.int/node/4243670  
+Terms: migration-data, data-me  
+**About World Vision** For more than 75 years, World Vision has been committed to making a positive and lasting difference in the world. We have become a global leader in improving and transforming the lives of children, their families, and their communities. We help children, families, and communities overcome poverty and injustice, irrespective of religion, race, ethnicity, or gender. Every child deserves a life rich in meaning and purpose. We work with the most vulnerable children in the world so they can experience life in all its fullness. **Job purpose:** The Livelihoods Field Officer wi…
+
+### Community Support Desk Officer (3) - Ar-Raqqa, Aldana, Damascus — World Vision — closes 2026-12-30
+https://reliefweb.int/node/4243669  
+Terms: migration-data, data-me  
+**About World Vision** For more than 75 years, World Vision has been committed to making a positive and lasting difference in the world. We have become a global leader in improving and transforming the lives of children, their families, and their communities. We help children, families, and communities overcome poverty and injustice, irrespective of religion, race, ethnicity, or gender. Every child deserves a life rich in meaning and purpose. We work with the most vulnerable children in the world so they can experience life in all its fullness. **Job purpose:** The Community Support Desk Offic…
+
+### Project Officer — Catalyste+ — closes 2026-12-30
+https://reliefweb.int/node/4243129  
+Terms: migration-data, data-me  
+**SUMMARY** The Innovative Leadership for Equitable and Accessible Democracy (i-LEAD) program is funded by Global Affairs Canada and implemented by Catalyste+, headquartered in Toronto, Canada. It aims to improve equality and the enjoyment of human rights, particularly by women and marginalized populations. Activities will fall under two main pillars: working with governments on inclusive, transparent, accountable, and gender-responsive national and local government services; and enhancing civic participation and inclusivity of women and marginalized populations in government initiatives and d…
+
+### Request For Proposal for Payroll and Tax consulting services - Kenya — Tiko — closes 2026-12-30
+https://reliefweb.int/node/4242826  
+Terms: migration-data, data-me  
+1. ## **Introduction/background of Triggerise** Tiko (previously known as Triggerise) is an organization that uses its digital platform called Tiko to motivate users – primarily young women and adolescent girls – to make positive choices. We use nudges like reminders, discounts, in-person and digital follow-ups, and reward points to encourage our users to access and use healthy products and services. We also support them in becoming entrepreneurs and adding value to their economies. Tiko’s reward points can be used to redeem products and services at local shops, or as subsidies to cover the co…
 
 ### REQUEST FOR PROPOSAL FOR CONSULTANCY TO CONDUCT THE KBEST MIDLINE ASSESSMENT (DATA COLLECTION AND ANALYSIS) — Colleges and Institutes Canada — closes 2026-12-30
 https://reliefweb.int/node/4242373  
@@ -3029,6 +2387,26 @@ https://reliefweb.int/node/4240566
 Terms: data-me  
 About : Action contre la Faim Créée en 1979, Action contre la Faim est une organisation non gouvernementale internationale qui lutte contre la faim dans le monde. Sa charte des principes humanitaires - indépendance, neutralité, non-discrimination, accès libre et direct aux victimes, professionnalisme, transparence - fonde son identité depuis 45 ans. Sa mission est de sauver des vies en éliminant la faim par la prévention, la détection et le traitement de la sous-nutrition, en particulier pendant et après les situations d'urgence liées aux conflits et aux catastrophes naturelles. Action contre …
 
+### 24061 Head of Programmes (P) — International Organization for Migration — closes 2026-12-31
+https://reliefweb.int/node/4243456  
+Terms: migration, migration-data, data-me  
+Under the direct supervision of the Chief of Mission (CoM) and in close coordination with the Regional Thematic Specialist (RTS) at the IOM Burundi and relevant Divisions/Departments/Units at Headquarters (HQ), the Head of Programmes will be responsible for managing, coordinating, and overseeing the activities of the IOM Burundi programmes. **Responsibilities** 1. Oversee the effective development and implementation of the IOM Burundi programme by exercising administrative, operational and financial management responsibility for relevant projects. 2. Provide operational management, guidance an…
+
+### 24276 Programme Officer (Migration, Environment, and Climate Change) (P) — International Organization for Migration — closes 2026-12-31
+https://reliefweb.int/node/4243455  
+Terms: migration, migration-data, data-me  
+According to the Notre Dame Global Adaptation Initiative (ND-GAIN) index, Madagascar is among the least prepared countries to deal with climate shocks, ranking 174th out of 181 countries. Deforestation is critical: it is estimated that 30% of forests have been lost since 2001, and the province of Toamasina alone accounts for 55% of national forest losses. The municipality of Andasibe presents a strategic paradox: as a global biodiversity centre home to the endemic Indri and the Andasibe-Mantadia National Park, Madagascar’s leading ecotourism destination, it is facing accelerated deforestation …
+
+### 24459 Senior Programme Coordinator (Identity and Border Management (IBM)) (P) — International Organization for Migration — closes 2026-12-31
+https://reliefweb.int/node/4243424  
+Terms: migration, migration-data, data-me  
+The Senior Programme Coordinator (Identity and Border Management (IBM)) will be responsible and accountable for developing, managing, implementing and coordinating border and identity management programming in the Pacific Islands. The Senior Programme Coordinator (IBM) will work under the direct supervision of the Chief of Mission (COM) of Country Office (CO) with Coordinating Function for the South Pacific based in Fiji, and in close coordination with the COM for the North Pacific, the Regional Thematic Specialist (RTS) for Immigration and Border Governance (IBG) at the Regional Office for As…
+
+### Midline Evaluation Misereor Youth Development and Livelihoods Kismayu — American Friends Service Committee — closes 2026-12-31
+https://reliefweb.int/node/4242795  
+Terms: migration, migration-data, displacement, data-me  
+**Background** American Friends Service Committee is a Quaker organization that includes people of various faiths who are committed to social justice, peace, and humanitarian service. Guided by the Quaker belief in the divine light of each person, AFSC works with communities and partners worldwide to challenge unjust systems and promote lasting peace. AFSC has more than 100 years of experience building peace in communities worldwide and works by bridging and convening, community organizing and civil society strengthening, advocacy, research, and analysis. It seeks to change situations and syst…
+
 ### Coordinateur administratif (F/H) - République Démocratique du Congo — Médecins du Monde — closes 2026-12-31
 https://reliefweb.int/node/4239776  
 Terms: migration, migration-data, data-me  
@@ -3073,6 +2451,46 @@ Terms: migration, migration-data, displacement, data-me
 https://reliefweb.int/node/3885633  
 Terms: migration, migration-data  
 Glocal Roots is a grassroots organisation operating in Greece and Switzerland since 2019, our solution: breaking the dependency cycle by building resilience and autonomy We build structures and networks that support displaced people to become resilient, autonomous and self-reliant again! Since April 2022 we are running a Women’s and Kid’s space together in Athens. Our child-friendly area provides a safe and fun space for children. It’s equipped with arts and crafts materials, a toy cooking station, a reading corner, and many toys to play with. In our kids’ space, we provide supervised child ca…
+
+### Senior Project Officer (Onsite - Arua, Uganda) — Strategic Initiative for Women in the Horn of Africa — closes 2026-12-31
+https://reliefweb.int/node/4243468  
+Terms: migration-data, displacement, data-me  
+**Position: Senior Project Officer** **Location(s):** In-Person - Uganda (Arua, West Nile) **Reports to:** Uganda Country Coordinator **Line Manager of:** Regional Project Coordinator **Contract Type:** Full Time **Closing Date:** 31 December 2026 **About SIHA** The [Strategic Initiative for Women in the Horn of Africa (SIHA) Network](https://sihanet.org/) is a regional feminist network of women's rights organizations and activists working across the Greater Horn of Africa to advance gender equality, women's rights, peace, security, and social justice. Through partnerships with grassroots orga…
+
+### Associate Research Manager for Syria, based in Damascus — IMPACT Initiatives — closes 2026-12-31
+https://reliefweb.int/node/4243304  
+Terms: migration-data, displacement, data-me  
+## **BACKGROUND ON IMPACT AND REACH** IMPACT Initiatives is a humanitarian NGO, based in Geneva, Switzerland. The organisation manages several initiatives, including the REACH Initiative. The IMPACT team comprises specialists in data collection, management and analysis, GIS and remote sensing. IMPACT was launched at the initiative of ACTED, an international NGO with headquarters based in Paris and presence in thirty countries. The two organizations have a strong complementarity formalized in a global partnership, which allows IMPACT to benefit from ACTED’s operational support in its fields of …
+
+### Country Representative – Lebanon — Habitat for Humanity — closes 2026-12-31
+https://reliefweb.int/node/4243009  
+Terms: migration-data, data-me  
+Habitat for Humanity is looking for “Country Representative” that serves as primary country focal point of Habitat for Humanity International (HFHI) and external representative in Lebanon and is a key member of the Middle East and North Africa (MENA) leadership structure. I. Introduction and background: Habitat for Humanity (HFH) is an international nonprofit organization founded in 1976 as the world’s leader in addressing the housing challenges faced by vulnerable communities. Currently it operates in more than 60 countries around the world and brings people together to build more prosperous …
+
+### Program Officer- Partnerships — ActionAid — closes 2026-12-31
+https://reliefweb.int/node/4242952  
+Terms: migration-data, data-me  
+**Job Title:Program Officer- Partnerships** **Effective** April 2027 **Department:** Programme **Job Family:** Programme **Reports to:** To be the relevant Manager **Grade:** C **Functional Reporting** Yes **Location:** TBD **Direct Reports:** None **Job Role** **Role Overview:** The Program officer- Partnerships supports equitable, compliant and well-performing partnerships across SPA3 in Syria and Lebanon. S/He coordinates partner due diligence, subcontracting, compliance follow-up and capacity strengthening, and tracks shifts in partners’ leadership and decision-making. The Officer promotes…
+
+### Technical Director, Strategic Research & Evidence — World Vision — closes 2026-12-31
+https://reliefweb.int/node/4242944  
+Terms: migration-data, data-me  
+With 75 years of experience, our focus is on helping the most vulnerable children overcome poverty and experience fullness of life. We help children of all backgrounds, even in the most dangerous places, inspired by our Christian faith. Come join our 33,000+ staff working in nearly 100 countries and share the joy of transforming vulnerable children’s life stories! **Here’s where you come in:** As **Technical Director, Strategic Research & Evidence**, you will lead cross-sector research initiatives aligned with World Vision's Our Promise Phase 3 (OP3) evidence agenda, focusing on holistic child…
+
+### Human Resources Officer — Chemonics — closes 2026-12-31
+https://reliefweb.int/node/4242857  
+Terms: migration-data, data-me  
+**Position Title:** Human Resources Officer **Classification:** ST Local **Dates:** January 2027 to June 2027 **Location:** Abuja, Nigeria This scope of work (SOW) sets forth the services to be provided by Consultant to SAII Associates Ltd/Gte, an associate company of Chemonics International Inc. The objective of this billable short-term assignment is to serve as the Human Resources Officer for the U.S. Department of State Global Health Supply Chain Program – Procurement and Supply Management (GHSC-PSM). **Background:** The purpose of the U.S. Government Global Health Supply Chain Program - Pr…
+
+### MHPSS Officer - Ankara — International Network For Aid Relief and Assistance — closes 2026-12-31
+https://reliefweb.int/node/4242810  
+Terms: migration-data, displacement, data-me  
+## About INARA International Network for Aid, Relief and Assistance (INARA) is a U.S.-registered 501(c)(3) humanitarian organization founded in 2015 by Arwa Damon. Established in response to critical gaps in the humanitarian system, INARA works to support children affected by conflict, displacement, and natural and human-induced disasters who are often unable to access sustained medical and psychosocial care. INARA delivers integrated, child-centered programming that combines life-saving interventions with long-term recovery support. The organization focuses on children facing complex and over…
+
+### RACIDA – Nutrition Officer Terms of Reference (TOR)/JD — Rural Agency for Community Development and Assistance — closes 2026-12-31
+https://reliefweb.int/node/4242752  
+Terms: migration-data, data-me  
+1. ## Job Summary Rural Agency for Community Development and Assistance (RACIDA) is a regional non-profit organization whose mission is to enhance self-reliance and prosperity amongst vulnerable communities living in Arid and Semi-Arid Lands through the promotion of better livelihood systems, sustainable use of natural resources and community empowerment. Since inception in 2005 RACIDA works with vulnerable communities in the arid lands and semi-arid land of Northern Kenya and Ethiopia (Somali and Oromia regions) and Somalia (Gedo region). We seek to consistently implement highly integrated, c…
 
 ### FINANCE AND OPERATIONS MANAGER — Habitat for Humanity — closes 2026-12-31
 https://reliefweb.int/node/4242566  
@@ -3429,6 +2847,11 @@ https://reliefweb.int/node/4229471
 Terms: migration-data, data-me  
 ## **National Technical Experts in Eastern and Southern Africa (M/W)** Departement Economie Durable et Inclusive - EDIN > Pôle Entreprenariat et Innovation Published on : 2026/08/25 **SUB-SAHARAN AFRICA BURUNDI** ### Mission description Expertise France is launching a call for applications for the position of National Technical Experts (NTEs) to be based in the 3 potential countries of implementation of the SWITCH to Circular Economy in Eastern and Southern Africa (SWITCH 2 CE in ESA) Programme, namely: Burundi, Malawi and Mozambique, These NTEs will support the implementation and success of t…
 
+### Public Relations and Communication Officer — Adventist Development and Relief Agency International — closes 2026-12-31
+https://reliefweb.int/node/4229444  
+Terms: migration-data, data-me  
+**VACANCY ADVERTISEMENT** The Adventist Development and Relief Agency (ADRA) is a global humanitarian organization with a mission to work with people in poverty and distress to create just and positive change. ADRA Somalia belongs to the world wide network, comprised of more than 130 supporting and implementing country offices. ADRA Somalia is seeking to recruit a **Public Relations and Communication Officer** to be based in Mogadishu with frequent travels to other parts of Somalia and Somaliland. **1. Purpose of the Position** The Communications Officer will strengthen the quality, consistenc…
+
 ### EOD Diver Technical Advisor & Senior Mentor (Reserve Pool) — HAMAP Humanitaire — closes 2026-12-31
 https://reliefweb.int/node/4228063  
 Terms: migration-data, data-me  
@@ -3494,6 +2917,21 @@ https://reliefweb.int/node/4123686
 Terms: migration-data, data-me  
 **Background:** Peace Brigades International Nepal is seeking a motivated and versatile General Intern/Volunteer to support its work in Kathmandu. The role involves a combination of project support, social media and communications, basic monitoring and evaluation (M&E), and logistics. The position requires a commitment of at least three months, preferably longer; the start date is as soon as possible. Please note that the position is unpaid. Applications are accepted on a rolling basis. **Responsibilities:** **General Project & Logistical Support** - Assist with organizing workshops, trainings…
 
+### Economic Recovery Sepcialist - Cooperative Business Development — Danish Refugee Council — closes 2026-12-31
+https://reliefweb.int/node/4243268  
+Terms: displacement  
+The Danish Refugee Council assists refugees and internally displaced persons across the globe: we provide emergency aid, fight for their rights, and strengthen their opportunity for a brighter future. We work in conflict-affected areas, along the displacement routes, and in the countries where refugees settle. In cooperation with local communities, we strive for responsible and sustainable solutions. We work toward successful integration and – whenever possible – for the fulfilment of the wish to return home. The Danish Refugee Council was founded in Denmark in 1956, and has since grown to bec…
+
+### Head of Programme Support Unit South Sudan Juba — Norwegian Refugee Council — closes 2026-12-31
+https://reliefweb.int/node/4243102  
+Terms: displacement, data-me  
+The purpose of the Head of the Programme Support Unit (HOPSU) is to provide oversight to the country programme support functions, primarily Grants and Partnerships. Likewise, the role entails the provision of technical guidance, reinforcing the project cycle management (PCM) coordination mechanisms to ensure the timely and efficiently delivery of internal and external commitments. With a strong focus on quality programme support, the HoPSU assumes overall responsibility for the integration of cross-cutting themes and operationalisation of systems and procedures that strengthen and stabilise pr…
+
+### Partnerships Advisor South Sudan Juba — Norwegian Refugee Council — closes 2026-12-31
+https://reliefweb.int/node/4243100  
+Terms: displacement  
+**Background** The Partnerships Adviser provides technical leadership and support to strengthen NRC South Sudan’s partnership systems and approach. The position aims to promote principled, equitable and sustainable partnerships with national and local actors, strengthen partner engagement and capacity, and ensure effective partnership management in line with NRC’s Country Strategy and organisational standards. **Roles and responsibilities** The Partnerships Adviser provides technical support across NRC South Sudan’s partnership portfolio and technical leadership on the Country Office’s partner…
+
 ### WASH Coordinator — Acción contra el Hambre España — closes 2026-12-31
 https://reliefweb.int/node/4242445  
 Terms: displacement, data-me  
@@ -3548,6 +2986,86 @@ The International Rescue Committee (IRC) responds to the world's worst humanitar
 https://reliefweb.int/node/4182211  
 Terms: displacement  
 Glocal Roots is searching for volunteers to join our project in Kos, Greece. On Kos, Glocal Roots is the sole NGO providing material and integration support outside the camp on the island of Kos. Our hub located in Kos town provides assistance to refugees who reside in the camp or have self-accommodated in the town, especially in their initial stages in Greece. Our primary focus is to cover gaps in basic needs and aid in peoples inclusion into society and empowerment, and do it fairly. In The Hub, we have a FreeShop where we distribute hygiene and food products once a month to the displaced pe…
+
+### Venezuela: Líder de Administración y Finanzas (Caracas) — Cruz Roja Venezolana — closes 2026-12-31
+https://reliefweb.int/node/4243370  
+Terms: data-me  
+La Cruz Roja Venezolana (CRV) es una organización humanitaria cuyo mandato es salvar vidas y mejorar las condiciones de las personas en situación de vulnerabilidad. Como parte del Movimiento Internacional de la Cruz Roja y la Media Luna Roja, brinda asistencia oportuna en emergencias, desastres y contextos de necesidad humanitaria. Guiada por sus Principios Fundamentales (Humanidad, Imparcialidad, Neutralidad, Independencia, Voluntariado, Unidad y Universalidad) la CRV actúa como auxiliar de los poderes públicos en el ámbito humanitario, trabajando para reducir el sufrimiento humano sin distin…
+
+### Venezuela: Oficial de Contabilidad (Caracas) — Cruz Roja Venezolana — closes 2026-12-31
+https://reliefweb.int/node/4243365  
+Terms: data-me  
+La Cruz Roja Venezolana (CRV) es una organización humanitaria cuyo mandato es salvar vidas y mejorar las condiciones de las personas en situación de vulnerabilidad. Como parte del Movimiento Internacional de la Cruz Roja y la Media Luna Roja, brinda asistencia oportuna en emergencias, desastres y contextos de necesidad humanitaria. Guiada por sus Principios Fundamentales—Humanidad, Imparcialidad, Neutralidad, Independencia, Voluntariado, Unidad y Universalidad—la CRV actúa como auxiliar de los poderes públicos en el ámbito humanitario, trabajando para reducir el sufrimiento humano sin distinci…
+
+### Chargé.e de Finance pour l’Afrque Centrale, basé.e à Bangui ou Dakar. — IMPACT Initiatives — closes 2026-12-31
+https://reliefweb.int/node/4243329  
+Terms: data-me  
+## **PRESENTATION D’IMPACT INITIATIVES** [IMPACT Initiatives](http://www.impact-initiatives.org/) est une organisation humanitaire suisse basée à Genève, spécialisée dans la collecte, la gestion et l’analyse de données. Ses équipes de recherche et de cartographie produisent des analyses pour éclairer les décisions des acteurs humanitaires et du développement, notamment dans le cadre de l’initiative REACH. **IMPACT recrute un·e Finance Officer pour ses missions en République démocratique du Congo (RDC) et en République centrafricaine (RCA).** **Lieu d’affectation** Dakar (Sénégal) ou Bangui (RC…
+
+### Venezuela: Oficial de Seguridad Operacional (Caracas) — Cruz Roja Venezolana — closes 2026-12-31
+https://reliefweb.int/node/4243283  
+Terms: data-me  
+La Cruz Roja Venezolana (CRV) es una organización humanitaria cuyo mandato es salvar vidas y mejorar las condiciones de las personas en situación de vulnerabilidad. Como parte del Movimiento Internacional de la Cruz Roja y la Media Luna Roja, brinda asistencia oportuna en emergencias, desastres y contextos de necesidad humanitaria. Guiada por sus Principios Fundamentales—Humanidad, Imparcialidad, Neutralidad, Independencia, Voluntariado, Unidad y Universalidad—la CRV actúa como auxiliar de los poderes públicos en el ámbito humanitario, trabajando para reducir el sufrimiento humano sin distinci…
+
+### Venezuela: Adjunto/a de Operaciones – Respuesta a Terremoto (Caracas) — Cruz Roja Venezolana — closes 2026-12-31
+https://reliefweb.int/node/4243108  
+Terms: data-me  
+La Cruz Roja Venezolana (CRV) es una organización humanitaria cuyo mandato es salvar vidas y mejorar las condiciones de las personas en situación de vulnerabilidad. Como parte del Movimiento Internacional de la Cruz Roja y la Media Luna Roja, brinda asistencia oportuna en emergencias, desastres y contextos de necesidad humanitaria. Guiada por sus Principios Fundamentales—Humanidad, Imparcialidad, Neutralidad, Independencia, Voluntariado, Unidad y Universalidad—la CRV actúa como auxiliar de los poderes públicos en el ámbito humanitario, trabajando para reducir el sufrimiento humano sin distinci…
+
+### Venezuela: Oficial de PMER (Caracas) — Cruz Roja Venezolana — closes 2026-12-31
+https://reliefweb.int/node/4243107  
+Terms: data-me  
+La Cruz Roja Venezolana (CRV) es una organización humanitaria cuyo mandato es salvar vidas y mejorar las condiciones de las personas en situación de vulnerabilidad. Como parte del Movimiento Internacional de la Cruz Roja y la Media Luna Roja, brinda asistencia oportuna en emergencias, desastres y contextos de necesidad humanitaria. Guiada por sus Principios Fundamentales—Humanidad, Imparcialidad, Neutralidad, Independencia, Voluntariado, Unidad y Universalidad—la CRV actúa como auxiliar de los poderes públicos en el ámbito humanitario, trabajando para reducir el sufrimiento humano sin distinci…
+
+### Venezuela: Asistente Administrativo (Caracas) — Cruz Roja Venezolana — closes 2026-12-31
+https://reliefweb.int/node/4243106  
+Terms: data-me  
+La Cruz Roja Venezolana (CRV) es una organización humanitaria, de carácter voluntario, que forma parte del Movimiento Internacional de la Cruz Roja y la Medialuna Roja. Su compromiso es prestar ayuda en todo momento y en todo lugar, promoviendo el bienestar integral de las comunidades para que sean menos vulnerables, con basamento en sus Principios Fundamentales: Humanidad, Neutralidad, Imparcialidad, Independencia, Voluntariado, Unidad y Universalidad; y sus valores humanitarios, como el respeto a la dignidad de la persona, la solidaridad, la no discriminación, movilizando con eficiencia, mís…
+
+### Venezuela: Asistente de Medios de Vida (Caracas) — Cruz Roja Venezolana — closes 2026-12-31
+https://reliefweb.int/node/4243105  
+Terms: data-me  
+La Cruz Roja Venezolana (CRV) es una organización humanitaria cuyo mandato es salvar vidas y mejorar las condiciones de las personas en situación de vulnerabilidad. Como parte del Movimiento Internacional de la Cruz Roja y la Media Luna Roja, brinda asistencia oportuna en emergencias, desastres y contextos de necesidad humanitaria. Guiada por sus Principios Fundamentales—Humanidad, Imparcialidad, Neutralidad, Independencia, Voluntariado, Unidad y Universalidad—la CRV actúa como auxiliar de los poderes públicos en el ámbito humanitario, trabajando para reducir el sufrimiento humano sin distinci…
+
+### Venezuela: Auxiliar de Participación Comunitaria (Caracas) — Cruz Roja Venezolana — closes 2026-12-31
+https://reliefweb.int/node/4243101  
+Terms: data-me  
+La Cruz Roja Venezolana (CRV) es una organización humanitaria cuyo mandato es salvar vidas y mejorar las condiciones de las personas en situación de vulnerabilidad. Como parte del Movimiento Internacional de la Cruz Roja y la Media Luna Roja, brinda asistencia oportuna en emergencias, desastres y contextos de necesidad humanitaria. Guiada por sus Principios Fundamentales—Humanidad, Imparcialidad, Neutralidad, Independencia, Voluntariado, Unidad y Universalidad—la CRV actúa como auxiliar de los poderes públicos en el ámbito humanitario, trabajando para reducir el sufrimiento humano sin distinci…
+
+### Venezuela: Psicólogo (Caracas) — Cruz Roja Venezolana — closes 2026-12-31
+https://reliefweb.int/node/4243098  
+Terms: data-me  
+La Cruz Roja Venezolana (CRV) es una organización humanitaria cuyo mandato es salvar vidas y mejorar las condiciones de las personas en situación de vulnerabilidad. Como parte del Movimiento Internacional de la Cruz Roja y la Media Luna Roja, brinda asistencia oportuna en emergencias, desastres y contextos de necesidad humanitaria. Guiada por sus Principios Fundamentales—Humanidad, Imparcialidad, Neutralidad, Independencia, Voluntariado, Unidad y Universalidad—la CRV actúa como auxiliar de los poderes públicos en el ámbito humanitario, trabajando para reducir el sufrimiento humano sin distinci…
+
+### Venezuela: Coordinador-a de Apoyo Técnico (Caracas) — Cruz Roja Venezolana — closes 2026-12-31
+https://reliefweb.int/node/4243097  
+Terms: data-me  
+La Cruz Roja Venezolana (CRV) es una organización humanitaria cuyo mandato es salvar vidas y mejorar las condiciones de las personas en situación de vulnerabilidad. Como parte del Movimiento Internacional de la Cruz Roja y la Medialuna Roja, brinda asistencia oportuna en emergencias, desastres y contextos de necesidad humanitaria. Guiada por sus Principios Fundamentales (Humanidad, Imparcialidad, Neutralidad, Independencia, Voluntariado, Unidad y Universalidad) la CRV actúa como auxiliar de los poderes públicos en el ámbito humanitario, trabajando para reducir el sufrimiento humano sin distinc…
+
+### Venezuela: Asistente de Gestión del Riesgo de Desastres (Guasdualito) — Cruz Roja Venezolana — closes 2026-12-31
+https://reliefweb.int/node/4243095  
+Terms: data-me  
+La Cruz Roja Venezolana (CRV) es una organización humanitaria cuyo mandato es salvar vidas y mejorar las condiciones de las personas en situación de vulnerabilidad. Como parte del Movimiento Internacional de la Cruz Roja y la Medialuna Roja, brinda asistencia oportuna en emergencias, desastres y contextos de necesidad humanitaria. Guiada por sus Principios Fundamentales—Humanidad, Imparcialidad, Neutralidad, Independencia, Voluntariado, Unidad y Universalidad—la CRV actúa como auxiliar de los poderes públicos en el ámbito humanitario, trabajando para reducir el sufrimiento humano sin distinció…
+
+### Venezuela: Asistente de Gestión del Riesgo de Desastres (Caracas) — Cruz Roja Venezolana — closes 2026-12-31
+https://reliefweb.int/node/4243093  
+Terms: data-me  
+La Cruz Roja Venezolana (CRV) es una organización humanitaria cuyo mandato es salvar vidas y mejorar las condiciones de las personas en situación de vulnerabilidad. Como parte del Movimiento Internacional de la Cruz Roja y la Medialuna Roja, brinda asistencia oportuna en emergencias, desastres y contextos de necesidad humanitaria. Guiada por sus Principios Fundamentales—Humanidad, Imparcialidad, Neutralidad, Independencia, Voluntariado, Unidad y Universalidad—la CRV actúa como auxiliar de los poderes públicos en el ámbito humanitario, trabajando para reducir el sufrimiento humano sin distinció…
+
+### PROJECT DEVELOPMENT INTERN _NAIROBI — Agency for Technical Cooperation and Development — closes 2026-12-31
+https://reliefweb.int/node/4243015  
+Terms: data-me  
+**Department: Project Development (PD)** **Position: Project Development Intern** **Location: Nairobi, Kenya** **Starting date: 2 February 2027** ## **About ACTED** ACTED is a French humanitarian NGO, founded in 1993, which supports vulnerable populations, affected by humanitarian crises worldwide. ACTED provides continued support to vulnerable communities by ensuring the sustainability of post-crisis interventions and engaging long-term challenges facing our target populations, in order to break the poverty cycle, foster development and reduce vulnerability to disasters. Their 3,300 staff is …
+
+### MARKET SYSTEMS TECHNICAL COORDINATOR — Oxfam — closes 2026-12-31
+https://reliefweb.int/node/4242921  
+Terms: data-me  
+**KEY RESPONSIBILITIES** The Market Systems Technical Coordinator contributes, under the leadership of the FES lead, to the design of Oxfam's market systems and enterprise portiolio in Syria, across humanitarian, recovery and development programming. Key responsibilities cover market analysis and programme design, enterprise development and financial inclusion, support to producer organisations, engagement with private and public market actors, partner and team capacity, and integra?on with WASH, protec?on, gender and MEAL. The role pays par?cular atiention to the participation and role of wom…
+
+### Especialista en Salud y Nutrición Comunitaria — GOAL — closes 2026-12-31
+https://reliefweb.int/node/4242853  
+Terms: data-me  
+**DATOS GENERALES** - ***Zonas de Intervención:** La Paz, Lauterique, San Juan, Mercedes de Oriente, Aguanqueterique, Guajiquiro, Comayagua, Villa de San Antonio.* - \*\*\*Período de Contratación:\**5 meses* - ***Modalidad de Contratación**: Determinado* - ***Fecha de inicio:** Enero 2027* - ***Plazas Disponibles:** 1* - ***Reportará a** :Gerente de Proyecto* - ***Unidad a la que pertenecerá:** Programas* **DESCRIPCIÓN GENERAL DEL PROGRAMA:** GOAL establecida en 1977, es una agencia internacional humanitaria y de desarrollo comprometida a trabajar con las comunidades para lograr una respuesta …
 
 ### Stagiaire – Appui au département des ressources techniques (stage de 6 mois) — Action Education — closes 2026-12-31
 https://reliefweb.int/node/4242563  
@@ -3699,6 +3217,21 @@ https://reliefweb.int/node/4001164
 Terms: data-me  
 **Fundraising Coordinator** **Working to support disadvantaged young people or trekking the Inca Trail? Why not do both?!** *Get the best of both worlds for a volunteering opportunity where you give your skills, rather than your money.* Are you looking for a break from 9-5? Or are you looking to do a year abroad as part of your studies, or even before you start your studies, in an exciting and challenging environment? When volunteering with LAFF your skills will be put to good use and you will have the opportunity to work directly with beneficiaries, gain valuable field experience and increase…
 
+### Senior Project Associate — International Organization for Migration — closes 2027-01-01
+https://reliefweb.int/node/4243203  
+Terms: migration, migration-data, data-me  
+Position Title : **Senior Project Associate** Duty Station : IOM Philippines - Country Office (Cotabato City) Classification : General Service, G-6 Type of Appointment : Special Short Term, with possibility of extension Estimated Start Date : As soon as possible Closing Date : 01 January 2027 ​​​​Under the overall supervision of the Head of Sub-Office (HoSO) in Cotabato, the direct supervision of the National Peace, Transition and Recovery Program Coordinator the Senior Project Associate will support the implementation of peacebuilding, community stabilization, durable solutions, and climate m…
+
+### Shelter & Settlements and Infrastructure Advisor — Danish Refugee Council — closes 2027-01-01
+https://reliefweb.int/node/4243543  
+Terms: migration-data, displacement, data-me  
+**Are you looking for an exciting professional opportunity with one of the world’s largest NGOs? Do you have extensive experience in Shelter and Settlements programming, particularly in emergencies and fragile settings and contexts of displacement? Are you skilled at integrating Shelter and Settlements interventions with other sectors and implementing large scale Infrastructure programs, and ensuring holistic solutions for affected populations?** **Who are we?** DRC has recently established a new Core Sector Unit globally, combining Shelter & Settlements, Water, Sanitation and Hygiene (WASH) a…
+
+### Mid-Term Evaluation Armenia — Sign of Hope — closes 2027-01-01
+https://reliefweb.int/node/4243039  
+Terms: migration-data, data-me  
+**Tender Notice** **Organisation** Hoffnungszeichen | Sign of Hope e.V. [www.hoffnungszeichen.de](http://www.hoffnungszeichen.de), [www.sign-of-hope.org](http://www.sign-of-hope.org) **Position** Mid-term Evaluation Consultant **Type of Contract** Short-term consultancy **Location** Home-based with field mission travel to different locations, Armenia **Relevant Languages** Armenian, English **Application Deadline** 01.01.2027 **Starting Date** 20.01.2027 **Project Title** Humans of Tomorrow (HoT): Promotion of professional qualifications, entrepreneurship and integration of refugees **Total Pr…
+
 ### Senior Director - Global Village — Habitat for Humanity — closes 2027-01-01
 https://reliefweb.int/node/4242441  
 Terms: migration-data, data-me  
@@ -3719,15 +3252,20 @@ https://reliefweb.int/node/4241246
 Terms: migration-data, displacement, data-me  
 The International Rescue Committee (IRC) responds to the world's worst humanitarian crises, helping to restore health, safety, education, economic wellbeing, and power to people devastated by conflict and disaster. Founded in 1933 at the call of Albert Einstein, the IRC is one of the world's largest international humanitarian non-governmental organizations (INGO), at work in more than 40 countries and 29 U.S. cities helping people to survive, reclaim control of their future and strengthen their communities. A force for humanity, IRC employees deliver lasting impact by restoring safety, dignity…
 
+### Country Director, DR Congo — Norwegian Refugee Council — closes 2027-01-01
+https://reliefweb.int/node/4243671  
+Terms: displacement  
+**About the Context** The Democratic Republic of the Congo remains one of the world’s largest and most complex humanitarian crises. Protracted conflict, insecurity, recurrent disease outbreaks, and economic fragility continue to drive acute humanitarian needs and large-scale displacement, particularly in the eastern provinces. In 2026, nearly 15 millions of people remain in need of humanitarian assistance, protection and access to essential services. NRC has been present in DRC since 2001 and is a key humanitarian actor in the east of the country, supporting displacement-affected communities t…
+
 ### General Volunteers — Samos Volunteers — closes 2027-01-01
 https://reliefweb.int/node/4241637  
 Terms: displacement  
 All our services rely on an amazing team of volunteers to carry out our activites. If you are a team player, have a lot of great ideas, and would like to make a difference for people on the move, you should consider joining us! Keep in mind that we work in a demanding context. Volunteers should expect to live and work in an environment that can, at times, be physically and emotionally demanding. On certain occasions, we have to work very long hours at short notice and deal with unfamiliar and challenging situations, including emergencies. Nevertheless, we provide support and training for our t…
 
-### Director, Technical Assistance & Innovation — Habitat for Humanity — closes 2027-01-01
-https://reliefweb.int/node/4240788  
+### IT Service Desk Analyst II — Habitat for Humanity — closes 2027-01-01
+https://reliefweb.int/node/4242876  
 Terms: data-me  
-**Opportunity Type:** Regular **Summary:** About the MicroBuild Initiative: The MicroBuild Initiative is a cornerstone of Habitat’s impact strategy over the next decade. The MicroBuild Initiative builds on the success of MicroBuild Fund 1, which leveraged $100 million to catalyze more than $1.2 billion in affordable housing finance for almost 240,000 families across 33 countries since 2012. As part of the MicroBuild Initiative, the second fund is expected to be significantly larger — in the range of $300 million to $500 million. Alongside the Fund, the initiative will be comprised of the Impac…
+**Opportunity Type:** Regular **Summary:** Habitat for Humanity International (HFHI) is seeking an experienced IT professional to join its global IT team as an IT Service Desk Analyst II. This role is responsible for providing technical support across HFHI's global operations, including HFHI Offices, Affiliates, National Organizations, and Branch offices, as part of a follow-the-sun support model. The IT Service Desk Analyst II serves as a second-tier support specialist, handling escalated incidents from Tier 1 analysts and directly supporting end users by identifying issues, researching solut…
 
 ### Field programme support officer, p4 — UN Relief and Works Agency for Palestine Refugees in the Near East — closes 2027-01-02
 https://reliefweb.int/node/4242761  
@@ -3744,6 +3282,21 @@ https://reliefweb.int/node/4241065
 Terms: migration-data, data-me  
 Start date : **07-Dec-2026** ## **Key activities in your role will include** Lead technical design and delivery of Copernicus-related Earth Observation activities; identify and assess EO applications and pilot services; support data analysis, remote sensing workflows, and integration of Copernicus products into decision-making processes. ## **Do you meet the profile required criteria?** - Advanced degree in Remote Sensing, Geoinformatics, Environmental Science, Geography, or related discipline - Minimum 8 years of experience in EO and remote sensing applications - Demonstrated experience using…
 
+### Civil Society Capacity, Advocacy, and Peacebuilding Advisor — Deutsche Gesellschaft für Internationale Zusammenarbeit (GIZ) GmbH — closes 2027-01-02
+https://reliefweb.int/node/4242992  
+Terms: displacement  
+**Job description** GIZ has been operating in Syria since 1976. It has thus established valuable contacts in civil society and garnered experience that is now crucial for supporting the country. From 2013 onwards, it worked without government involvement with the assistance of local non-governmental organisations. Despite the difficult conditions, GIZ has consistently contributed to improving people’s living conditions. In view of the developments since December 2024, which have led Syria into a decisive phase of transformation, GIZ reopened its Country Office in Damascus in 2026. It is curren…
+
+### Responsable médical de cellule F/H — Médecins Sans Frontières — closes 2027-01-02
+https://reliefweb.int/node/4243836  
+Terms: data-me  
+Le·la Responsable Médical·e de cellule participe à la définition des projets des pays dont la cellule a la charge et est garant·e de leur cohérence et de la qualité de leur mise en œuvre. ## **Contexte :** La cellule des urgences est aujourd’hui composée de 18 personnes dont un responsable cellule, de deux adjointes dont l’une en charge de la médecine, d’un épidémiologiste détaché d’Epicentre et de responsables de toutes les principales professions (log, supply, rh et finance). La cellule répond actuellement à l’épidémie d'Ebola en RDC, qui compte plus de 12000 cas et 6000 décès en 6 mois. C'e…
+
+### Vocational Education Engineering Advisor — Deutsche Gesellschaft für Internationale Zusammenarbeit (GIZ) GmbH — closes 2027-01-02
+https://reliefweb.int/node/4243004  
+Terms: data-me  
+**Job description** GIZ has been operating in Syria since 1976. It has thus established valuable contacts in civil society and garnered experience that is now crucial for supporting the country. From 2013 onwards, it worked without government involvement with the assistance of local non-governmental organisations. Despite the difficult conditions, GIZ has consistently contributed to improving people’s living conditions. In view of the developments since December 2024, which have led Syria into a decisive phase of transformation, GIZ reopened its Country Office in Damascus in 2026. It is curren…
+
 ### Senior Procurement Specialist and Procurement Specialist - Latin America — DT Global — closes 2027-01-02
 https://reliefweb.int/node/4242328  
 Terms: data-me  
@@ -3754,10 +3307,55 @@ https://reliefweb.int/node/4242323
 Terms: data-me  
 Open to local applicants **DT Global** invites applications for the following positions for an international donor funded program (MCC) in the Solomon Islands: **Senior Procurement Specialist and Procurement Specialist.** The Program is expected to focus on strengthening physical, economic, and social infrastructure, especially in the port sector, and the expected duration of the Program is for a period of up to six years. **Senior Procurement Specialist** **Duties and Responsibilities:** The Senior Procurement Specialist will plan, manage, execute, and coordinate tasks related to the procurem…
 
+### 24547 Senior Programme Coordinator (Transition and Recovery) (P) — International Organization for Migration — closes 2027-01-03
+https://reliefweb.int/node/4243913  
+Terms: migration, migration-data, displacement, data-me  
+Under the direct supervision of the Head of Office in Nairobi, and in cooperation with relevant departments at Headquarters (HQ) and the Regional Office (RO), the Senior Programme Coordinator (Transition and Recovery) will be responsible and accountable for the overall coordination and management of the Transition and Recovery Pillar (TRP), including the integration and performance of its constituent programme areas. The Senior Programme Coordinator (Transition and Recovery) will oversee all aspects of programme development and implementation, including monitoring, reporting, management of pro…
+
 ### Grants & reporting officer (jpo) mali — Terre des hommes — closes 2027-01-03
 https://reliefweb.int/node/4241408  
 Terms: migration, migration-data, data-me  
 **Entrée en fonction** : 25.01.2027 **Durée** : 6 mois **Lieu de travail** : Bamako, MALI **Statut** : non-accompagné **Délai d’envoi des candidatures** : Terre des hommes ne fixe pas de délai de candidature pour ce poste, le recrutement est ouvert jusqu’à ce que la position soit pourvue. **Terre des hommes (Tdh) :** La Fondation Terre des hommes (Tdh), dont le siège est à Lausanne et le bureau à Zurich, est la plus grande organisation suisse de défense des droits de l'enfant avec plus de 2000 collaborateurs et collaboratrices dans le monde. Nous nous engageons aux côtés des enfants pour garan…
+
+### NTS/EORE Team Leader - Hasakah - قائد فريق التوعية بمخاطر الألغام والمسح الغير تقني - الحسكة — DanChurchAid — closes 2027-01-03
+https://reliefweb.int/node/4243819  
+Terms: migration-data, data-me  
+Under the supervision of the NTS/EORE Coordinator, the NTS/EORE Team Leader is responsible for planning, coordinating, supervising and monitoring Non-Technical Survey (NTS) and Explosive Ordnance Risk Education (EORE) activities implemented by the assigned NTS/EORE team. The position ensures that NTS and EORE activities are delivered effectively, safely and in accordance with DCA policies, SOPs and applicable humanitarian mine action standards. The NTS/EORE Team Leader supervises assigned NTS/EORE Team Members, ensures the quality of NTS and EORE activities, data collection and reporting, and …
+
+### NTS/EORE Team Leader - Raqqa - قائد فريق التوعية بمخاطر الألغام والمسح الغير تقني - الرقة — DanChurchAid — closes 2027-01-03
+https://reliefweb.int/node/4243817  
+Terms: migration-data, data-me  
+Under the supervision of the NTS/EORE Coordinator, the NTS/EORE Team Leader is responsible for planning, coordinating, supervising and monitoring Non-Technical Survey (NTS) and Explosive Ordnance Risk Education (EORE) activities implemented by the assigned NTS/EORE team. The position ensures that NTS and EORE activities are delivered effectively, safely and in accordance with DCA policies, SOPs and applicable humanitarian mine action standards. The NTS/EORE Team Leader supervises assigned NTS/EORE Team Members, ensures the quality of NTS and EORE activities, data collection and reporting, and …
+
+### NTS/EORE Team Leader - Latakia - قائد فريق التوعية بمخاطر الألغام والمسح الغير تقني - اللاذقية — DanChurchAid — closes 2027-01-03
+https://reliefweb.int/node/4243814  
+Terms: migration-data, data-me  
+Under the supervision of the NTS/EORE Coordinator, the NTS/EORE Team Leader is responsible for planning, coordinating, supervising and monitoring Non-Technical Survey (NTS) and Explosive Ordnance Risk Education (EORE) activities implemented by the assigned NTS/EORE team. The position ensures that NTS and EORE activities are delivered effectively, safely and in accordance with DCA policies, SOPs and applicable humanitarian mine action standards. The NTS/EORE Team Leader supervises assigned NTS/EORE Team Members, ensures the quality of NTS and EORE activities, data collection and reporting, and …
+
+### NTS/EORE Team Member - Latakia - عضو فريق التوعية بمخاطر الألغام والمسح الغير تقني - اللاذقية — DanChurchAid — closes 2027-01-03
+https://reliefweb.int/node/4243811  
+Terms: migration-data, data-me  
+Under the supervision of the NTS/EORE Team Leader, undertake assigned Non-Technical Survey (NTS) and Explosive Ordnance Risk Education (EORE) activities in accordance with applicable DCA procedures and operational tasking. Conduct NTS through the systematic collection, recording and reporting of information from communities, authorities and other relevant sources relating to suspected explosive ordnance contamination and humanitarian impact, without independently determining land classification or land-release outcomes.Deliver EORE using approved DCA messages, materials and methodologies to in…
+
+### NTS/EORE Team Member - Hasakah - عضو فريق التوعية بمخاطر الألغام والمسح الغير تقني - الحسكة — DanChurchAid — closes 2027-01-03
+https://reliefweb.int/node/4243809  
+Terms: migration-data, data-me  
+Under the supervision of the NTS/EORE Team Leader, undertake assigned Non-Technical Survey (NTS) and Explosive Ordnance Risk Education (EORE) activities in accordance with applicable DCA procedures and operational tasking. Conduct NTS through the systematic collection, recording and reporting of information from communities, authorities and other relevant sources relating to suspected explosive ordnance contamination and humanitarian impact, without independently determining land classification or land-release outcomes.Deliver EORE using approved DCA messages, materials and methodologies to in…
+
+### NTS/EORE Team Member - Raqqa - عضو فريق التوعية بمخاطر الألغام والمسح الغير تقني - الرقة — DanChurchAid — closes 2027-01-03
+https://reliefweb.int/node/4243808  
+Terms: migration-data, data-me  
+Under the supervision of the NTS/EORE Team Leader, undertake assigned Non-Technical Survey (NTS) and Explosive Ordnance Risk Education (EORE) activities in accordance with applicable DCA procedures and operational tasking. Conduct NTS through the systematic collection, recording and reporting of information from communities, authorities and other relevant sources relating to suspected explosive ordnance contamination and humanitarian impact, without independently determining land classification or land-release outcomes.Deliver EORE using approved DCA messages, materials and methodologies to in…
+
+### Technical Coordinator, Public Health (Chiang Mai based) — Asian Disaster Preparedness Center — closes 2027-01-03
+https://reliefweb.int/node/4243755  
+Terms: migration-data, data-me  
+**Purpose and Objectives:** Asian Disaster Preparedness Center (ADPC) is an autonomous international organization established for scientific, educational, developmental, and humanitarian purposes with a vision of safer communities and sustainable development through disaster risk reduction and climate resilience in Asia and the Pacific. Established in 1986 as a technical capacity building center, ADPC has grown and expanded its role to be for scientific, educational, developmental and humanitarian purposes. ADPC employs a wide range of professional expertise typically required for Disaster Ris…
+
+### Corporate Priority Strategic Coordinator (Maternity Cover) — Tearfund — closes 2027-01-03
+https://reliefweb.int/node/4243504  
+Terms: migration-data, data-me  
+Corporate Priorities are the most important aspects of Tearfund's work. The purpose of Tearfund's Crisis to Resilience Corporate Priority Coordinator is to ensure the global health, efficacy and successful performance of this exciting and new corporate priority (CP). The role holder will be responsible for providing support and assurance against the goals and objectives for Crisis to Resilience priority. Working in close collaboration with the CP Leads and the Disaster Risk Management team - working across all country operating models - this role holder will monitor the desired outcomes and im…
 
 ### Head of Programme - Chad — Danish Refugee Council — closes 2027-01-03
 https://reliefweb.int/node/4242680  
@@ -3809,15 +3407,40 @@ https://reliefweb.int/node/4232585
 Terms: migration-data, data-me  
 ## **About One Acre Fund** Founded in 2006, One Acre Fund equips 5.5 million smallholder farmers to make their farms more productive. Across nine countries that together are home to two-thirds of Africa's farmers, we provide high-quality farm supplies, tree seedlings, accessible credit, modern agronomic training, and a wide range of other agricultural services. On average, this model enables any farmer to increase their income and assets on supported land by more than 35 percent, while permanently improving their resilience. This is all made possible by our team of 9,000+ full-time staff, draw…
 
-### Research on the Intersection of Climate Change, Conflict and Hunger in Africa through a Gender Lens — Oxfam — closes 2027-01-03
-https://reliefweb.int/node/4242606  
-Terms: displacement  
-Across Africa, climate change and conflict increasingly interact in ways that deepen vulnerability, food insecurity and undermine resilience. Recurrent climate shocks such as droughts, floods, and changing rainfall patterns reduce agricultural productivity and livelihood opportunities. In contexts affected by conflict, fragility, and weak governance, these pressures can exacerbate displacement, resource competition, and barriers to humanitarian access. Hunger disproportionately affects women, who face barriers across the food system, including unequal control over land and income, obstacles in…
+### Advocacy and Communications Manager — Danish Refugee Council — closes 2027-01-03
+https://reliefweb.int/node/4243538  
+Terms: displacement, data-me  
+**Background** Danish Refugee Council is a leading protection agency pursuing our mandate to protect and promote durable solutions to displacement-affected populations based on humanitarian principles. In the East Africa and the Great Lakes, DRC applies a regional approach with operational presence in Burundi, Democratic Republic of Congo, Djibouti, Ethiopia, Kenya, Somalia, South Sudan, Sudan, Tanzania and Uganda. DRC Sudan has experienced a significant strategic and operational shock following the onset of the crisis and the country operation is responding to the evolving emergency as part o…
+
+### MA Adviser to the Protection Cluster and HMA Chief of Party (M/F/X), Jordan — Humanity & Inclusion — closes 2027-01-03
+https://reliefweb.int/node/4243231  
+Terms: displacement, data-me  
+## Description **Place:** Amman, Jordan **Starting date:** 01/02/2027 **Duration of contract:** 12 months **AS URGENT RECRUITMENT: Application review on a Rolling Basis: Due to the urgency of this recruitment, we encourage interested candidates to submit their applications as soon as possible. We will be reviewing applications on an ongoing basis.** **We need you to support our field teams in deploying this massive emergency response. Your help can make a difference. Join us!** Humanity & Inclusion is an independent and impartial aid organisation working in situations of poverty and exclusion,…
 
 ### Nature-Based Solutions (NbS) Consortia Coordinator — Danish Refugee Council — closes 2027-01-03
 https://reliefweb.int/node/4241192  
 Terms: displacement, data-me  
 **The Danish Refugee Council (DRC) is recruiting a Coordinator to lead a two-year, DG ECHO-funded programme in partnership with World Vision and two national partners.** Humanitarian responses in displacement settings still face a gap between environmental risk analysis and the delivery of practical, multi-sector solutions that can be scaled. This programme tests and scales such solutions in South Sudan, Chad and Cameroon. **Who we are** **DRC** supports refugees, displaced people and conflict-affected communities in over 30 countries, protecting rights, advocating for solutions and providing …
+
+### COORDINADOR DE CONSORCIO / MULTIPAIS — Humanity & Inclusion — closes 2027-01-03
+https://reliefweb.int/node/4243383  
+Terms: data-me  
+Humanity & Inclusion (HI) / Federation Handicap International, es una organización de ayuda y desarrollo independiente e imparcial, sin afiliaciones religiosas ni políticas, que opera en situaciones de pobreza y exclusión, conflictos y desastres. Trabajamos junto a las personas con discapacidad y a las personas vulnerables para ayudar a satisfacer sus necesidades esenciales, mejorar sus condiciones de vida y promover el respeto de su dignidad y sus derechos fundamentales. Indignados por la injusticia a la que se enfrentan las personas con discapacidad y las poblaciones vulnerables, aspiramos a…
+
+### Team Leader Face to Face - Suisse Romande — Médecins Sans Frontières en Suisse — closes 2027-01-03
+https://reliefweb.int/node/4243241  
+Terms: data-me  
+## Rejoignez MSF OCG en tant que Team Leader Face to Face Suisse romande! **Nous cherchons des personnes passionnées et prêtes à contribuer à notre mission humanitaire.** **Découvrez ci-dessous les détails du poste et les qualifications que nous recherchons.** ### Inclusivité et Diversité chez MSF Vos qualifications et votre expérience ne correspondent pas exactement à toutes les exigences ? À MSF OCG, nous nous engageons à promouvoir une culture inclusive qui soutient et amplifie les voix diverses de nos collaborateurs. Nous nous efforçons de créer des environnements de travail où des équipes…
+
+### Security Officer — Expertise France — closes 2027-01-03
+https://reliefweb.int/node/4243053  
+Terms: data-me  
+English: Expertise France, a public agency, is the interministerial operator for international technical cooperation and a subsidiary of the French Development Agency Group (AFD Group). As the second-largest agency of its kind in Europe, it designs and implements projects that sustainably strengthen public policies in developing and emerging countries. Governance, security, climate, health, education... It operates in key areas of development and works alongside its partners to achieve the Sustainable Development Goals (SDGs). **Job description** **1. Position Purpose** The National Operations…
+
+### Projektmanager*in Humanitäre Hilfe in Teilzeit für 14 Monate — AWO International — closes 2027-01-03
+https://reliefweb.int/node/4242770  
+Terms: data-me  
+Der Fachverband AWO International sucht zum 1. März 2027 eine\*n **Projektmanager\*in Humanitäre Hilfe** als Mutterschutz- und Elternzeitvertretung in Teilzeit (90 %) für 14 Monate AWO International e. V. koordiniert als Fachverband für Entwicklungszusammenarbeit und Humanitären Hilfe der Arbeiterwohlfahrt (AWO) Projekte in Asien, Afrika, Lateinamerika und Europa. Diese werden vom Ministerium für wirtschaftliche Zusammenarbeit und Entwicklung (BMZ), vom Auswärtigen Amt (AA) und anderen Gebern gefördert. Der Fachverband ist zudem Mitglied von „Aktion Deutschland Hilft“ (ADH). In der Humanitären…
 
 ### Coordinateur.trice Ressources Humaines F/H - Cellule des Urgences — Médecins Sans Frontières — closes 2027-01-03
 https://reliefweb.int/node/4242364  
@@ -3834,6 +3457,11 @@ https://reliefweb.int/node/4241801
 Terms: data-me  
 Expertise France is the public agency for the design and implementation of international technical cooperation projects, a member of the AFD Group. The Agency intervenes around four priority areas: - Democratic, economic and financial governance - Peace, stability and security - Climate, agriculture and sustainable development - Health and Human Development In these areas, Expertise France carries out technical support missions for capacity building projects, mobilizes technical expertise as well as a project coordination involving public expertise and private know-how. With a turnover of €450…
 
+### Oficial MEAL - Santa Bárbara. Edo. Zulia. (Republicado) — Danish Refugee Council — closes 2027-01-03
+https://reliefweb.int/node/4241037  
+Terms: data-me  
+Oficial Meal - Santa Bárbara. Edo. Zulia. El Consejo Dánes para refugiados es una de las ONG humanitarias líderes en el mundo, que trabaja en más de 40 países para brindar asistencia y protección adecuadas a refugiados, solicitantes de asilo, desplazados internos, retornados, personas en movimiento y población local vulnerable/comunidades de acogida. Actualmente, DRC está buscando un **Oficial MEAL** altamente calificado con sede en **Santa Bárbara.Edo. Zulia.** **Acerca del trabajo:** DRC está administrando sus operaciones en Venezuela, bajo la dirección de la oficina de país en Caracas y cua…
+
 ### Risk-informed Early Action Partnership (REAP) - Consultant Roster — International Federation of Red Cross and Red Crescent Societies — closes 2027-01-03
 https://reliefweb.int/node/4240253  
 Terms: data-me  
@@ -3848,6 +3476,86 @@ Terms: data-me
 https://reliefweb.int/node/4232895  
 Terms: data-me  
 Rejoindre l’ONG Plan International France, c’est donner un sens à sa vie professionnelle en s’engageant dans la solidarité internationale et en adhérant aux valeurs de transparence, de respect, de durabilité, de communauté et d’inclusion. Notre ONG est fière d’œuvrer pour un monde meilleur dans lequel les droits des enfants, et en particulier des filles, sont respectés. C’est ainsi qu’en 2025, le réseau Plan International a permis à 5,1 millions de filles dans le monde de bénéficier d’un meilleur accès à l’éducation. Rejoindre notre ONG, c’est aussi intégrer une équipe conviviale d’une quarant…
+
+### Human trafficking into cyber-scam centres in South East Asia: An assessment of online recruitment targeting Ethiopians. — International Organization for Migration — closes 2027-01-04
+https://reliefweb.int/node/4243278  
+Terms: migration, migration-data, data-me  
+**I. Summary** Title: Human trafficking into cyber-scam centres in South East Asia: An assessment of online recruitment targeting Ethiopians. Project: REACT (Route-based Evidence and Action against Cyber-scam Trafficking) Location: UK or international -with some data collection expected in Ethiopia Implementation Period: January 2027 – 31st March 2027 Budget: Up to £30,000 inclusive of all costs (but exclusive of VAT) Proposal Deadline: 4th January 2027 Expected Online Discussion Dates (TBC): 6th January 2027 Eligible Applicants: Individuals, teams, NGOs, research organisations and private com…
+
+### Call for expression of interest: Digital Skills Trainer (Consultancy) — Sightsavers — closes 2027-01-04
+https://reliefweb.int/node/4243863  
+Terms: migration-data, data-me  
+**Location:** NITA Nairobi, NITA Athi River, NITA Mombasa and NITA Kisumu **Contract type:** Individual Consultant / Contracted Trainer **Duration:** 9 months (22 days training days per month) **Expected start date:** Inception training: February 2027. Training course: 1 March 2027 **Purpose:** Reporting to the Programme Manager, Digital Futures, Kenya, you will design and deliver engaging, practical and accessible face-to-face training for persons with disabilities. You will support learners throughout their journey, from skills development and assessment through to portfolio building and car…
+
+### Consultancy to research and evidence — War Child Alliance — closes 2027-01-04
+https://reliefweb.int/node/4243853  
+Terms: migration-data, data-me  
+## **War Child is looking for** **Consultancy to Research and Evidence the State of Participation for Children and Youth Affected by Conflict** ## **About the role** **1. Background** War Child Alliance (WCA) is seeking an experienced consultant to conduct desk-based research on the state of child and youth participation for conflict affected young people in accountability and decision-making processes and advocacy at global level. They are tasked to find, collate, analyze and interpret relevant frameworks, existing data, reports and evidence and present these in a short report format. This wo…
+
+### MEAL Assistant (Monitoring, Evaluation, Accountability, and Learning) — Save the Children — closes 2027-01-04
+https://reliefweb.int/node/4243821  
+Terms: migration-data, displacement, data-me  
+**EXTERNAL ANNOUNCEMENT** **TITLE: MEAL Assistant (Monitoring, Evaluation, Accountability, and Learning)** **Contract Type: National** **TEAM/PROGRAMME: MEAL, SPQI (Strategy, Programme Quality and Impact)** **LOCATION: Bangkok** **CONTRACT LENGTH: 1 Year** **ROLE PURPOSE:** The Youth Employability Project Assistant will provide essential support to the Youth Employability Project Officer and Bangkok Program Coordinator in the implementation, coordination, and monitoring of youth employability initiatives. The role includes coordinating with the MEAL team, supporting donor engagement, managing …
+
+### Admin Officer-National-Damascus — Save the Children — closes 2027-01-04
+https://reliefweb.int/node/4243807  
+Terms: migration-data, data-me  
+TEAM/PROGRAMME: HR & Admin LOCATION: Damascus Office – Syria GRADE:4 CONTRACT LENGTH: 6 months CHILD SAFEGUARDING: (select only one) Level 3: the post holder will have contact with children and/or young people either frequently (e.g. once a week or more) or intensively (e.g. four days in one month or more or overnight) because they work country programs; or are visiting country programs; or because they are responsible for implementing the police checking/vetting process for staff. ROLE PURPOSE: The Admin Officer is responsible for overseeing and supporting the day-to-day activities of the Adm…
+
+### Government Liaison Manager-National-Damascus — Save the Children — closes 2027-01-04
+https://reliefweb.int/node/4243806  
+Terms: migration-data, data-me  
+TEAM/PROGRAMME: Syria Response Office LOCATION: Damascus GRADE: TBC CONTRACT LENGTH: 6 months. CHILD SAFEGUARDING: Level 3: the post holder will have contact with children and/or young people either frequently (e.g. once a week or more) or intensively (e.g. four days in one month or more or overnight) because they work on country programs; or are visiting country programs; or because they are responsible for implementing the police checking/vetting process staff. ROLE PURPOSE: The Government Liaison Manager provides high-quality, strategic, and political support to the Syria Country Director a…
+
+### Executive Assistant-National-Damascus — Save the Children — closes 2027-01-04
+https://reliefweb.int/node/4243805  
+Terms: migration-data, data-me  
+TEAM/PROGRAMME: Syria Country Office- Management LOCATION: Damascus, Syria GRADE: 3 CHILD SAFEGUARDING: Level 3 ROLE PURPOSE: To provide a varied and complex professional support service to SMT members, anticipating the Country Director’s requirements in all matters related to his/her immediate and long-term schedules, and managing associated administration to prescribed deadlines. SCOPE OF ROLE: Reports to: Syria Country Director Staff directly reporting to this post: none KEY AREAS OF ACCOUNTABILITY : • Providing day to day executive comprehensive support to the Syria Country Director includ…
+
+### Project Manager, UNHCR - Livelihood (Alexandria) — Plan International — closes 2027-01-04
+https://reliefweb.int/node/4243741  
+Terms: migration-data, displacement, data-me  
+**THE ORGANISATION** Plan International is an independent development and humanitarian organisation that advances children’s rights and equality for girls. We believe in the power and potential of every child but know this is often suppressed by poverty, violence, exclusion and discrimination. And it is girls who are most affected. Working together with children, young people, supporters and partners, we strive for a just world, tackling the root causes of the challenges girls and vulnerable children face. We support children’s rights from birth until they reach adulthood and we enable childre…
+
+### UNHCR Child Protection Project Manager (Cairo) — Plan International — closes 2027-01-04
+https://reliefweb.int/node/4243740  
+Terms: migration-data, displacement, data-me  
+**THE ORGANISATION** Plan International is an independent development and humanitarian organisation that advances children’s rights and equality for girls. We believe in the power and potential of every child but know this is often suppressed by poverty, violence, exclusion and discrimination. And it is girls who are most affected. Working together with children, young people, supporters and partners, we strive for a just world, tackling the root causes of the challenges girls and vulnerable children face. We support children’s rights from birth until they reach adulthood and we enable childre…
+
+### Project Manager, Cairo Culinary Training Programme – DAPP — Plan International — closes 2027-01-04
+https://reliefweb.int/node/4243739  
+Terms: migration-data, data-me  
+**THE ORGANISATION** Plan International is an independent development and humanitarian organisation/charity/non-profit that advances children's rights and equality for girls. We believe in the power and potential of every child but know this is often suppressed by poverty, violence, exclusion and discrimination. And it is girls who are most affected. Working together with children, young people, supporters and partners, we strive for a just world, tackling the root causes of the challenges girls and vulnerable children face. We support children's rights from birth until they reach adulthood an…
+
+### Driver (Vanuatu Nationals Only) — International Organization for Migration — closes 2027-01-04
+https://reliefweb.int/node/4243695  
+Terms: migration-data  
+Job Identification (Reference Number): **24697** Position Title: **Driver (Vanuatu Nationals Only)** Duty Station City: **Port Vila** Duty Station Country: **Vanuatu** Contract Type: **Special Short Term Ungraded (Up to 9 months)** *Recruiting Type:* **Call for Applications** *Vacancy Type:* **Ungraded** Initial duration: **4 months** Closing date: **04 January 2027** **Context:** Under the overall supervision of the Chief of Mission in Vanuatu and direct supervision of the Head of Resources Management, the successful candidate will be responsible and accountable for providing driving/messenge…
+
+### Reporting, Compliance & Budgeting Coordinator - Damascus, Head Office — Oxfam — closes 2027-01-04
+https://reliefweb.int/node/4243662  
+Terms: migration-data, data-me  
+**KEY RESPONSIBILITIES (Technical, Leadership, People and Resource management)** - Review donor financial reports prepared by the officers in the hubs, highlight any critical findings and possible solution to Donor Accountant. - Work with the officers in the hub and the other department to build high quality financial proposals ensuring compliance with donor’s conditions and requirements and in line with matrix. - Support Finance manager and Donor Accountant in preparing matrix and coordinate with other department (funding, logs, admin …etc) to collect the required information to build the mat…
+
+### Country Director Afghanistan — Norwegian People's Aid — closes 2027-01-04
+https://reliefweb.int/node/4243482  
+Terms: migration-data, data-me  
+Are you an experienced international leader ready to shape the next phase of a dynamic and evolving country programme? Norwegian People’s Aid (NPA) is looking for a Country Director to lead our Afghanistan programme, which is at an important stage of development, integration and growth. Based in Afghanistan, you will report to the Regional Director for Europe and Asia at Head Office. **What We Offer** - Lead one of NPA’s priority country programmes and build on a portfolio spanning humanitarian mine action and humanitarian response. - Lead and develop a senior management team that works across…
+
+### Remote voluntary internships in Humanitarian Knowledge Management — Shelter Centre — closes 2027-01-04
+https://reliefweb.int/node/4243474  
+Terms: migration-data, data-me  
+**Background** Founded in 2004, Shelter Centre, [www.sheltercentre.org](https://www.sheltercentre.org), is a small international humanitarian NGO registered in Switzerland which does not implement operations alone but instead collaborates with agencies in direct support of their operations, as well as in sector capacity building. Shelter Centre is dedicated to supporting collaboration, consensus and capacity throughout the global technical humanitarian community of practice. We serve the global technical community of practice with regular global practitioners' events and resources, aiming at p…
+
+### Deputy Team Leader – UAE Government Engagement — Magenta FZE — closes 2027-01-04
+https://reliefweb.int/node/4243369  
+Terms: migration-data, data-me  
+**Location:** Based in Abu Dhabi, UAE, with travel within the UAE and occasional regional travel **Reporting Manager:** Team Leader **Start date:** Indicatively 2027, subject to contract award **Type:** Time-Based Agreement **Work Permissions:** Must have legal permission to work in the UAE. UAE nationals are strongly preferred. **Other special considerations:** This position is contingent on MAGENTA being awarded the contract. Security clearance requirements, if any, will be confirmed. In this role, you will be the senior Emirati face of a new UK–UAE bilateral partnership programme, building …
+
+### Data Collectors — DT Global — closes 2027-01-04
+https://reliefweb.int/node/4242959  
+Terms: migration-data, data-me  
+**Program Background** The Education Quality for Inclusive Prosperity (EQUIP) is a critical component of Australia’s strategic partnership with the Philippines. It builds on over 30 years of investment by the Government of Australia into the Philippines’ education sector and supports the Philippine government’s commitment to improve the global competitiveness of the Philippine education and labour market. EQUIP reflects the collective interest of Australia and the Philippines to foster a robust and adaptive education system where learners and graduates can thrive in an increasingly digitalised…
 
 ### Manager Business Processes & Solutions - Supply Chain — Welthungerhilfe — closes 2027-01-04
 https://reliefweb.int/node/4242398  
@@ -3904,6 +3612,41 @@ https://reliefweb.int/node/4241332
 Terms: migration-data, data-me  
 With 75 years of experience, our focus is on helping the most vulnerable children overcome poverty and experience fullness of life. We help children of all backgrounds, even in the most dangerous places, inspired by our Christian faith. Come join our 33,000+ staff working in nearly 100 countries and share the joy of transforming vulnerable children’s life stories! **Here’s where you come in:** As **Chief of Party - Global Fund Project**, you will provide overall strategic, technical and operational leadership for the Global Fund GC8-supported programme in the Central African Republic, valued a…
 
+### Climate Resilience Technical Expert — Save the Children — closes 2027-01-04
+https://reliefweb.int/node/4243823  
+Terms: data-me  
+**EXTERNAL ANNOUNCEMENT** **TITLE: Climate Resilience Technical Expert** **Contract Type: National** **TEAM/PROGRAMME: SPQI (Strategy, Programme Quality and Impact)** **LOCATION: Bangkok** **CONTRACT LENGTH: 1 Year** **ROLE PURPOSE:** The Climate Resilience Technical Expert provides strategic technical leadership to Thailand Country office in positioning, preparing and implementing portfolio of programmes related to climate resilience and education, nature-based solutions, climate finance, green skills and green jobs for youth (girls/boys) and women, disaster preparedness and anticipatory acti…
+
+### Senior Finance Officer ( Re-advertised) — REACH Initiative — closes 2027-01-04
+https://reliefweb.int/node/4243748  
+Terms: data-me  
+**Assignment** The IMPACT/REACH Syria mission, present in Damascus since 2025 and with activities in Syria since 2012, has traditionally had finance support from both the Acted Syria mission as well as dedicated IMPACT/REACH support in Amman. Since a shift in activities and location to Damascus, IMPACT/REACH is in the process of setting up a more independent finance structure to support activities in Syria. As such, IMPACT/REACH is looking for an experienced Senior Finance Officer, with ability to lead and advise on financial priorities, think critically about and manage financial workflows, m…
+
+### Chargé.e pédagogique sénior – Éducation et orientation (offre nationale) — Bibliothèques Sans Frontières — closes 2027-01-04
+https://reliefweb.int/node/4243330  
+Terms: data-me  
+**Contexte** Dans le cadre de sa stratégie 2030, BSF a créé des Directions régionales regroupant toutes les fonctions essentielles à la mise en œuvre des programmes. Le Tchad relève de la Direction régionale « Crises et Nouvelles géographies », qui inclut également les actions de BSF en Ukraine, en République démocratique du Congo et en Afghanistan. Au Tchad, BSF intervient principalement dans le cadre d'un programme de développement à N'Djamena, en lien avec la municipalité, et dans l'Est du pays dans le cadre de programmes humanitaires d'éducation, d'orientation et d'employabilité, en parten…
+
+### MHPSS Senior Specialist — War Child Alliance — closes 2027-01-04
+https://reliefweb.int/node/4243208  
+Terms: data-me  
+## **War Child is looking for** **MHPSS Senior Specialist** **MAIN PURPOSE** The MHPSS Senior Specialist ensures the effective coordination, coherence and consistent implementation of a specific portfolio of War Child’s Evidence-Based Methods (EBMs)in a thematic area across an assigned cluster of partners and countries. The role is responsible for translating strategies, standards and methodologies into contextually relevant thematic/EBM support to partners, ensuring that EBM implementation within a cluster is feasible and achieves high quality and impact. The MHPSS Senior Specialist oversees …
+
+### Subgerente de Preparación y Respuesta Humanitaria — Plan International — closes 2027-01-04
+https://reliefweb.int/node/4243116  
+Terms: data-me  
+La organización Plan International es una organización humanitaria y de desarrollo independiente que promueve los derechos de los niños y la igualdad de las niñas. Creemos en el poder y el potencial de cada niño. Pero esto a menudo se ve reprimido por la pobreza, la violencia, la exclusión y la discriminación. Y son las niñas las más afectadas. Trabajando junto con los niños, los jóvenes, nuestros partidarios y socios, luchamos por un mundo justo, abordando las causas profundas de los desafíos que enfrentan las niñas y todos los niños vulnerables. Apoyamos los derechos de los niños desde su na…
+
+### Assistant(e) administratif(ve) et comptable — Société de Développement International — closes 2027-01-04
+https://reliefweb.int/node/4242704  
+Terms: data-me  
+## 1. Contexte Le Gouvernement de la République Démocratique du Congo a reçu de l'Association Internationale de Développement (IDA – Banque mondiale) un financement pour le Projet de Stabilisation et de Relèvement de la RDC (STAR-RDC). Dans ce cadre, le Projet recrute un Partenaire Facilitateur (ONG) chargé d'accompagner les Activités Génératrices de Revenus (AGR) des sous-composantes 2.2 (réintégration à base communautaire, incluant les participants au P-DDRCS) et 6.3 (réinsertion socio-économique des survivantes de VBG et autonomisation des femmes vulnérables) dans les provinces du Kwango, d…
+
+### Animateur / Animatrice de terrain — Société de Développement International — closes 2027-01-04
+https://reliefweb.int/node/4242703  
+Terms: data-me  
+## 1. Contexte Le Gouvernement de la République Démocratique du Congo a reçu de l'Association Internationale de Développement (IDA – Banque mondiale) un financement pour le Projet de Stabilisation et de Relèvement de la RDC (STAR-RDC). Dans ce cadre, le Projet recrute un Partenaire Facilitateur (ONG) chargé d'accompagner les Activités Génératrices de Revenus (AGR) des sous-composantes 2.2 (réintégration à base communautaire, incluant les participants au P-DDRCS) et 6.3 (réinsertion socio-économique des survivantes de VBG et autonomisation des femmes vulnérables) dans les provinces du Kwango, d…
+
 ### L&D Partner — Médecins Sans Frontières en Suisse — closes 2027-01-04
 https://reliefweb.int/node/4242469  
 Terms: data-me  
@@ -3929,15 +3672,90 @@ https://reliefweb.int/node/4236837
 Terms: data-me  
 ## **SPECIALIST, PM - (5768)** Job Title Specialist, PM Location United States - , US (Primary) Category Project Management Date Needed By 1/4/2027 Program Description (Background) Job Description JOB SUMMARY: The Project Manager is responsible for leading a cross departmental team to fulfill project goals and objectives. He/she is responsible for managing risk, quality and progress of projects to organizational standards, and ensures projects are completed on time, on budget, to quality standards, and within agreed scope. The projects will tend to be medium to high complex in nature, has mult…
 
+### Senior Regional Supply Officer - CESAN Division — Humanity & Inclusion — closes 2027-01-05
+https://reliefweb.int/node/4243414  
+Terms: migration-data, displacement, data-me  
+**Contract Duration:** 1 Year (Fixed Term) **Location:** Kenya, Uganda, South Sudan, Rwanda, Somalia/Somaliland, Ethiopia, DRC, Madagascar, Mozambique **Closing date for applications:** 5th January 2027 **Expected Start Date:** March 2027 ***“This position is opened for National Qualified Applicants »*** **THE ORGANIZATION** Humanity & Inclusion (HI) is an independent and impartial aid organization working in situation of poverty and exlusion, conflict and disaster. The organization works alongside people with disabilities and vulnereable populations, taking actions and bearing witness in orde…
+
+### Regional Senior Finance Officer - CESAN Division — Humanity & Inclusion — closes 2027-01-05
+https://reliefweb.int/node/4243413  
+Terms: migration-data, displacement, data-me  
+**Contract Duration:** 2 Year (Fixed Term) **Location:** Kenya, Uganda, South Sudan, Rwanda, Somalia/Somaliland, Ethiopia, DRC, Madagascar, Mozambique **Closing date for applications:** 5th January 2027 **Expected Start Date:** March 2027 ***“This position is opened for National Qualified Applicants »*** **THE ORGANIZATION** Humanity & Inclusion (HI) is an independent and impartial aid organization working in situation of poverty and exlusion, conflict and disaster. The organization works alongside people with disabilities and vulnereable populations, taking actions and bearing witness in orde…
+
+### International Programme Coordinator — Catholic Agency for Overseas Development — closes 2027-01-05
+https://reliefweb.int/node/4243355  
+Terms: migration-data, data-me  
+**Salary:** £39,772 to £43,109 per annum (including London Weighting) **Contract:** Fixed-term, 2 years **Location:** London, with hybrid working (minimum 3 days per week in the office) **International travel:** Up to 4 weeks per year may be required Are you an experienced international development professional who thrives on bringing people together, making connections and keeping complex work moving forward? CAFOD is looking for an **International Programme Coordinator** to play a key role in supporting the leadership, coordination and effective delivery of our international programmes. Work…
+
+### Conservation Law Enforcement Advisor — Wildlife Conservation Society — closes 2027-01-05
+https://reliefweb.int/node/4243269  
+Terms: migration-data, data-me  
+**Reports to:** Ishasha Sector Manager **Positions Managed:** Conservation Technologist **Location:** Ishasha, Queen Elizabeth Protected Area, Uganda **Position Type:** Full-Time **Scope/Capacity:** QEPA **Coordinates with:** Warden Law Enforcement QEPA, Assistant Warden Law Enforcement, Community Conservation Department, Biodiversity Management Department, Logistics service, Uganda Country Team, APAMU and other regional or global thematic teams (e.g. Conservation Technology). **Job Purpose** The Conservation Law Enforcement Advisor will lead the development of conservation law enforcement cap…
+
+### Skills Development and Partnerships Coordinator — DT Global — closes 2027-01-05
+https://reliefweb.int/node/4242972  
+Terms: migration-data, data-me  
+**Program Background** The Education Quality for Inclusive Prosperity (EQUIP) is a new Australian-funded program, implemented in the Philippines. EQUIP supports the Philippine Government’s efforts to strengthen senior secondary school education and ensure that senior secondary school learners have the skills to participate meaningfully in the labour force. EQUIP is a partnership between the Governments of Australia and the Philippines and will contribute to Philippine Government-led education reforms including the Philippine Department of Education (DepEd) 5-Point Reform Agenda which aims to h…
+
+### Education and Partnerships Coordinator — DT Global — closes 2027-01-05
+https://reliefweb.int/node/4242961  
+Terms: migration-data, data-me  
+**Program Background** The Education Quality for Inclusive Prosperity (EQUIP) is a new Australian-funded program, implemented in the Philippines. EQUIP supports the Philippine Government’s efforts to strengthen senior secondary school education and ensure that senior secondary school learners have the skills to participate meaningfully in the labour force. EQUIP is a partnership between the Governments of Australia and the Philippines, and will contribute to Philippine Government-led education reforms including the Philippine Department of Education (DepEd) 5-Point Reform Agenda which aims to …
+
+### Terms of Reference Comprehensive Organisational Readiness Assessment — SOS Children's Villages International — closes 2027-01-05
+https://reliefweb.int/node/4242939  
+Terms: migration-data, data-me  
+**TERMS OF REFERENCE** **Comprehensive Organisational Readiness Assessment** SOS Children’s Villages Somalia | Transition from CVI Operation to nationally governed Member Association **Commissioning entity** **SOS Children’s Villages Somalia / SOS CVI (to be confirmed)** **Indicative effort** 20–25 consultant working days **Duty station** Remote; targeted Somali local expertise **Contract dates** To be agreed **Background and rationale** SOS Children’s Villages in Somalia has delivered uninterrupted humanitarian and development programmes for children, young people, and families for more than …
+
 ### Housing, Land and Property Technical Working Group Coordinator Syria Damascus — Norwegian Refugee Council — closes 2027-01-05
 https://reliefweb.int/node/4242763  
 Terms: migration-data, displacement, data-me  
 **What we are looking for** NRC Syria looking for a **Housing, Land and Property** (HLP) **Technical Working Group** (TWG) Coordinator to co-lead the HLP TWG and the legal aid TWG in Syria representing NRC alongside UN-Habitat and UNHCR, including coordination of both HLP and legal TWG meetings, forums and other joint events, liaising with TWG members, humanitarian and development actors and relevant authorities, developing and operationalizing the legal and HLP TWG strategy, providing capacity building for partners, and developing technical guidance and tools for humanitarian actors engaged i…
 
+### PROJECT COORDINATOR (FEM FOCUS) - Nationals Only — Oxfam GB — closes 2027-01-05
+https://reliefweb.int/node/4243812  
+Terms: displacement  
+**DEPARTMENT PURPOSE:** The Gender Justice and Programmes Department promotes gender equality and social inclusion across humanitarian, early recovery, and development programmes in Syria. It ensures interventions address the diverse needs of women, girls, men, and boys, while advancing gender justice, participation, empowerment, and equitable access to services, resources, and opportunities for all. **TEAM PURPOSE:** The team ensures effective management and delivery of Oxfam’s FEM Focus portfolio in Syria, combating violence against women, advancing women’s rights and supporting WROs and WLO…
+
+### Associate Director, International Philanthropy — International Rescue Committee — closes 2027-01-05
+https://reliefweb.int/node/4243625  
+Terms: displacement  
+**Application deadline:** January 5, 2027. ***This position is open to candidates with existing work authorization in the location where the position is advertised. Successful candidates will be hired on a local employment contract and according to local salary scale.*** **IRC Sweden** Our team in Germany works to increase funding, raise IRC’s profile and deliver policy and practice change to help restore health, safety, education, economic wellbeing and power to people impacted by conflict and disaster In Europe, the IRC also has offices in Berlin, Bonn, Brussels, Geneva and the UK. **Job Ove…
+
+### Regional Technical Specialist Economic Inclusion - CESAN Division — Humanity & Inclusion — closes 2027-01-05
+https://reliefweb.int/node/4243416  
+Terms: displacement, data-me  
+**Contract Duration:** 2 Year (Fixed Term) **Location:** Kenya, Uganda, South Sudan, Rwanda, Somalia/Somaliland, Ethiopia, DRC, Mozambique, Madagascar **Closing date for applications:** 5th January 2027 **Expected Start Date:** March 2027 ***“This position is opened for National Qualified Applicants »*** **THE ORGANIZATION** Humanity & Inclusion (HI) is an independent and impartial aid organization working in situation of poverty and exclusion, conflict and disaster. The organization works alongside people with disabilities and vulnerable populations, taking actions and bearing witness in orde…
+
+### Regional Technical Specialist Disability Inclusion - CESAN Division — Humanity & Inclusion — closes 2027-01-05
+https://reliefweb.int/node/4243415  
+Terms: displacement, data-me  
+**Contract Duration:** 2 Year (Fixed Term) **Location:** Kenya, Uganda, South Sudan, Rwanda, Somalia/Somaliland, Ethiopia, DRC, Mozambique, Madagascar **Closing date for applications:** 5th January 2027 **Expected Start Date:** March 2027 ***“This position is opened for National Qualified Applicants »*** **THE ORGANIZATION** Humanity & Inclusion (HI) is an independent and impartial aid organization working in situation of poverty and exlusion, conflict and disaster. The organization works alongside people with disabilities and vulnereable populations, taking actions and bearing witness in orde…
+
+### Regional Compliance and Audit Officer - CESAN Division — Humanity & Inclusion — closes 2027-01-05
+https://reliefweb.int/node/4243411  
+Terms: displacement, data-me  
+**Contract Duration:** 1 Year (Fixed Term) **Location:** Kenya, Uganda, South Sudan, Rwanda, Somalia/Somaliland, Ethiopia, DRC, Madagascar, Mozambique **Closing date for applications:** 5th January 2027 **Expected Start Date:** March 2027 ***“This position is opened for National Qualified Applicants »*** **THE ORGANIZATION** Humanity & Inclusion (HI) is an independent and impartial aid organization working in situation of poverty and exclusion, conflict and disaster. The organization works alongside people with disabilities and vulnerable populations, taking actions and bearing witness in orde…
+
+### Support Services Specialist — Danish Refugee Council — closes 2027-01-05
+https://reliefweb.int/node/4242917  
+Terms: displacement  
+**Danish Refugee Council (DRC)**, one of the world’s leading humanitarian NGOs, is currently seeking a highly qualified **Support Services Specialist** to support the effective delivery of support services for DRC’s Bangkok office and regional projects. This role has a sub-hub focus and contributes to the smooth running of operations through government liaison, statutory compliance, national staff payroll, office administration and logistical support. The role ensures compliance with DRC procedures and applicable Thai regulations while working closely with Finance, HR and Supply Chain teams in…
+
 ### Community Engagement Manager — Lifting Hands International — closes 2027-01-05
 https://reliefweb.int/node/4242359  
 Terms: displacement  
 **Lifting Hands International** is looking for a **Community Engagement Manager** to start early February 2027 in Greece with a minimum six-month commitment. Applications will be reviewed on a rolling basis. **Please note, applications will be reviewed from January 6th 2027 onwards.** **About Us** Lifting Hands International operates a community center in Serres, a town located about an hour from Thessaloniki in Northern Greece. We work with a population of 1000+ refugees & asylum seekers from two local camps, providing regular aid distributions and psychosocial support from a community-led ap…
+
+### Female Friendly Space Manager — Lifting Hands International — closes 2027-01-05
+https://reliefweb.int/node/4240898  
+Terms: displacement  
+**Lifting Hands International** is looking for a **Female Friendly Space Manager** to join our team in Greece, starting in **February 2027**, with a minimum six-month commitment. Applications will be reviewed on a rolling basis. **About Us** Lifting Hands International operates a community center in Serres, a small city about an hour away from Thessaloniki in Northern Greece. We work with a population of 1000+ asylum seekers and refugees at the local camps, providing regular aid distributions and a range of psychosocial support programs. **We will be reviewing applications and contacting candi…
+
+### Director of Team Coordination — Lifting Hands International — closes 2027-01-05
+https://reliefweb.int/node/4240893  
+Terms: displacement, data-me  
+**Lifting Hands International** is looking for a **Director of Team Coordination** to join our team in Greece, starting at **the end of February 2027**, with a minimum six-month commitment. Applications will be reviewed on a rolling basis. **We will be reviewing applications and contacting candidates from the 7th January.** **About Us** Lifting Hands International operates a community center in Serres, a small city about an hour away from Thessaloniki in Northern Greece. We work with a population of 1000+ asylum seekers and refugees at the local camps, providing regular aid distributions and a…
 
 ### Colombia - Servicios de diseño e ilustración para campaña — COOPI - Cooperazione Internazionale — closes 2027-01-05
 https://reliefweb.int/node/4242771  
@@ -3959,20 +3777,85 @@ https://reliefweb.int/node/4228424
 Terms: data-me  
 ## **About CBM** CBM (registered as CBM Christoffel-Blindenmission Christian Blind Mission e.V.) is an international development organisation committed to improving the quality of life of persons with disabilities in the persons communities of the world. Based on our Christian values and more than 100 years of professional expertise, we address poverty as a cause and a consequence of disability. We work in partnership to create an inclusive society for all. **About the role:** We are looking for an experienced Senior Portfolio Manager to provide strategic leadership and oversight across CBM’s …
 
+### Education Specialist Colombia — Norwegian Refugee Council — closes 2027-01-06
+https://reliefweb.int/node/4243357  
+Terms: migration, migration-data, displacement  
+All NRC employees are expected to work in accordance with the organization’s core values: dedication, innovation, inclusivity, and accountability. These attitudes and beliefs shall guide our actions and relationships. ## What we are looking for The Norwegian Refugee Council (NRC) is seeking a **highly qualified,** **resilient, and dynamic professional** to take up the role of **Education Specialist** for Colombia. The purpose of the position is to **is to provide technical development of NRC’s Education Core Competence in Colombia and Ecuador, and any other country included in the operation. T…
+
+### Grants and Partnerships Manager Colombia — Norwegian Refugee Council — closes 2027-01-06
+https://reliefweb.int/node/4243335  
+Terms: migration, migration-data, displacement, data-me  
+All NRC employees are expected to work in accordance with the organization’s core values: dedication, innovation, inclusivity, and accountability. These attitudes and beliefs shall guide our actions and relationships. ## What we are looking for The Norwegian Refugee Council (NRC) is seeking a **highly qualified,** **resilient, and dynamic professional** to take up the role of **Grants and Partnerships Manager** for Colombia. The purpose of the position is to **lead the comprehensive management of grants and partnerships, with a focus on localisation and work with local actors, ensuring the qua…
+
+### MEL Consultant - Impact reporting — ACAPS — closes 2027-01-06
+https://reliefweb.int/node/4243467  
+Terms: migration-data, displacement, data-me  
+## About ACAPS [ACAPS](http://www.acaps.org/) believes that evidence must be at the heart of humanitarian action and together with our partners we turn data into decisions that truly matter. We cut through the noise and make sense out of chaos. We analyse complex data and provide clear insights so that decision-makers can take the best possible course of action. We do this by: - Providing independent analysis that helps humanitarians make informed choices. - Deploying experts to support assessments and analysis in crisis. - Driving innovation to collect better, faster, and more reliable data. …
+
+### Caseworker (Greek speaker) — Europe Cares — closes 2027-01-06
+https://reliefweb.int/node/4243265  
+Terms: migration-data, displacement, data-me  
+Europe Cares is a young and growing humanitarian organization supporting people on the move and standing up for human rights at the European external borders. On Lesvos, we are launching the Europe Cares Shelter Project in 2027. The project provides safe housing in three shared houses for up to 15 people in vulnerable situations who have had to leave the camp and have nowhere else to go. Alongside a place to live, residents receive individual support to access their rights and services and to plan their next steps. This is an exciting time to join our team! The project is just starting, and th…
+
+### Consortium Research Consultant — Trócaire — closes 2027-01-06
+https://reliefweb.int/node/4243209  
+Terms: migration-data, displacement, data-me  
+**About Trócaire** Trócaire is an international NGO. We work with local partners in the world’s most at-risk communities and with people in Ire-land to tackle the underlying causes of poverty and injustice and respond to the crises they create. Together we bring about positive and lasting change for a just world. Trócaire works in up to 20 countries across Africa, Asia, Latin America and the Middle East. We work towards five goals: - Promote Access to Justice; - Achieve Climate & Environmental Justice; - Ensure Women & Girls’ Protection, Voice & Influence; - Save Lives and Protect Human Dignit…
+
+### Responsable Subventions et Reporting (Grants Manager) - Tchad — INTERSOS — closes 2027-01-06
+https://reliefweb.int/node/4243017  
+Terms: migration-data, data-me  
+INTERSOS est une Organisation Humanitaire Non Gouvernementale, à but non lucratif, qui a pour objectif d’assister les victimes de désastres naturels et de conflits armés. INTERSOS base son action sur les valeurs de la solidarité, de la justice, de la dignité humaine, de l’égalité des droits et des opportunités pour tous les peuples, du respect des diversités, de la cohabitation, de l’attention aux groupes sociaux les plus vulnérables. ## **TERMES DE RÉFÉRENCE** - **Intitulé du poste :** Responsable Subventions et Reporting (Grants Manager) - **Code :** SR-31-10373 - **Pays :** Tchad - **Lieu d…
+
 ### Food and Market Systems Expert — Welthungerhilfe — closes 2027-01-06
 https://reliefweb.int/node/4242395  
 Terms: migration-data, data-me  
 The position is to be filled as soon as possible, with an initial contract duration of one year. There are very good prospects for an extension. Employment location will be Kabul, Afghanistan (AF). Welthungerhilfe has worked in Afghanistan since the early 1980s and now reaches up to 700,000 people each year across five provinces. Under its 2025–2030 country strategy, the Afghanistan team will place greater emphasis on long-term development alongside anticipatory action and humanitarian relief. For the Food and Market Systems Expert, this means working with program teams and private sector part…
+
+### Coordinateur/rice des Finances - Cameroun — INTERSOS — closes 2027-01-06
+https://reliefweb.int/node/4243012  
+Terms: displacement  
+INTERSOS est une Organisation Humanitaire Non Gouvernementale, à but non lucratif, qui a pour objectif d’assister les victimes de désastres naturels et de conflits armés. INTERSOS base son action sur les valeurs de la solidarité, de la justice, de la dignité humaine, de l’égalité des droits et des opportunités pour tous les peuples, du respect des diversités, de la cohabitation, de l’attention aux groupes sociaux les plus vulnérables. ## **TERMES DE RÉFÉRENCE** - **Intitulé du poste :** Coordinateur/rice Finances - **Code :** SR-48-10370 - **Pays :** Cameroun - **Lieu d’affectation :** Yaoundé…
 
 ### ICLA Project Manager North West Syria — Norwegian Refugee Council — closes 2027-01-06
 https://reliefweb.int/node/4242829  
 Terms: displacement, data-me  
 **What we are looking for** NRC Syria looking for an **ICLA Project Manager** to join the Northwest Area Office. The role holder will be responsible for managing the overall NRC ICLA project portfolio and staffing in Northwest Syria. Additionally, they will contribute to the broader country level programme development in collaboration with the ICLA Specialist \*\***\*\*Please note for this role, applicants must be legally eligible to work in Syria. We are unable to provide work permits or visa sponsorships for this position. \*\*** **What you will do** **The role will have some of the followin…
 
+### Consultant/cabinet/bureau pour la réalisation de l’étude sur la résilience, l’adaptation et la continuité des services de santé dans différents contex — Première Urgence Internationale — closes 2027-01-06
+https://reliefweb.int/node/4243311  
+Terms: data-me  
+**Organisations** Première Urgence Internationale (PUI), International Medical Corps (IMC) et International Rescue Committee (IRC) **Bailleur :** DG ECHO **Financement :** ECHO/WWD/BUD/2026/01000 **Type étude:** Evaluation externe **Zones d’intervention:** Les districts sanitaires d’Ansongo, Bandiagara, Kidal, Tenenkou, Youwarou, Tombouctou, Gourma Rharous, Gossi, Gao, Bourem et Bamba **Secteurs d’intervention:** Santé, nutrition et protection/SMSPS **Types et statut des bénéficiaires :** Populations hôtes et les personnes déplacées internes **Durée de la mission:** Du 14 janvier au 20 mai 202…
+
 ### RDC - Responsable département finance - Goma — Solidarités International — closes 2027-01-06
 https://reliefweb.int/node/4236086  
 Terms: data-me  
 ## Que faisons nous ... **Date de début souhaitée: 01/01/2027** **Durée de la mission: 12 mois** **Localisation**: Goma **SOLIDARITES INTERNATIONAL** (SI) est une association d’aide humanitaire internationale qui, depuis plus de 40 ans, porte secours aux populations victimes de conflits armés et de catastrophes naturelles en répondant aux besoins vitaux, boire, manger, s’abriter. Particulièrement engagée dans le combat contre les maladies liées à l’eau insalubre, première cause de mortalité au monde, SI met en œuvre par ses interventions une expertise dans le domaine de l’accès à l’eau potable…
+
+### Finance and Administrative Officer — Legal Action Worldwide — closes 2027-01-07
+https://reliefweb.int/node/4243505  
+Terms: migration-data, displacement, data-me  
+**ABOUT LAW** Legal Action Worldwide is an independent non-profit organisation comprised of creative human rights lawyers and jurists, united in our belief that those who have experienced human rights violations and international crimes should receive targeted, survivor-centred, gender-competent and trauma-informed support to access the justice they deserve. LAW’s team operates on the ground in conflict-affected contexts combining national and international expertise with a deep understanding of victim and survivor needs and wishes. We work directly with survivors and their communities, buildi…
+
+### Strategic Coordination & Performance Manager — Acción contra el Hambre España — closes 2027-01-07
+https://reliefweb.int/node/4243212  
+Terms: migration-data, data-me  
+The **Strategic Coordination & Performance Manager** supports the Country Director in translating the approved Sudan Mission Strategy into measurable priorities, timely decisions, and accountable follow-up. The position consolidates mission-level performance information, facilitates coordination within the Executive Management Team, and directly manages the designated **Compliance, Safeguarding/PSEA, and Communications functions** within their authorised mandates. The role strengthens strategic implementation, coordination, and organisational accountability without assuming operational authori…
+
+### Monitoring, Evidence, Accountability & Learning Manager Syria — Norwegian Refugee Council — closes 2027-01-07
+https://reliefweb.int/node/4243173  
+Terms: migration-data, displacement, data-me  
+**Background** In 2026, an estimated 15.6 million people in Syria, more than 61% of the population, continue to need humanitarian assistance, nearly 46% of whom are children. The fall of the former government in December 2024 raised hopes for the country’s future and for people affected by the crisis. However, insecurity, economic hardship and extensive humanitarian needs persist, alongside emerging opportunities to support Syria’s recovery. Since December 2024, approximately 1.7 million refugees and more than 2 million internally displaced people (IDPs) have returned to their areas of origin,…
+
+### Human Resources Manager (National Position) — Nonviolent Peaceforce — closes 2027-01-07
+https://reliefweb.int/node/4243061  
+Terms: migration-data, data-me  
+**JOB TITLE:** Human Resources Manager (National Position) **FUNCTION:** Human Resources **JOB GROUP:** Operations **DUTY STATION:** Odesa, Ukraine (with travel to NP implementation locations) **ADMINISTRATIVE LINE MANAGER:** Head of Mission **TECHNICAL LINE MANAGER:** Global Head of People, Culture and HR **LINE MANAGEMENT RESPONSIBILITY:** Admin/HR Officer, Admin/HR Assistant **ABOUT US** NP (Nonviolent Peaceforce) reimagines security and civilian protection in areas most impacted by conflict by working alongside communities to interrupt and prevent violence. NP is a global civil society org…
+
+### Health and Nutrition Specialist — Acción contra el Hambre España — closes 2027-01-07
+https://reliefweb.int/node/4242919  
+Terms: migration-data, data-me  
+The **Health and Nutrition Specialist** is responsible for leading nutrition information management, assessments, surveillance, analysis, and operational learning across the mission. The position strengthens evidence-based programming through the management of nutrition information systems, data quality assurance, programme performance monitoring, and the generation of analytical products to support decision-making. The Specialist co-chairs the **Nutrition Information Systems Technical Working Group (NIS TWG)** and provides technical surge support during emergencies, including rapid assessment…
 
 ### Loango Gorilla Programme Manager — Wildlife Conservation Society — closes 2027-01-07
 https://reliefweb.int/node/4241754  
@@ -3984,10 +3867,45 @@ https://reliefweb.int/node/4241630
 Terms: migration-data, data-me  
 **Procurement Specialist, Syria** **The starting salary package for this position is £48,904 GBP, including all allowances.** **This is a fixed-term role for 12 months.** **This post has unaccompanied status.** **About MAG:** MAG (Mines Advisory Group) is an international humanitarian organisation based in Manchester, UK, and working in 32 countries. We remove landmines and unexploded ordnance to release safe and productive land for communities, and work to reduce the threat of armed violence by supporting governments to safely manage weapons and ammunition. In 1997, MAG was a co-recipient of …
 
+### Protection from Violence (Community self protection) Adviser Sudan — Norwegian Refugee Council — closes 2027-01-07
+https://reliefweb.int/node/4243558  
+Terms: displacement, data-me  
+All NRC employees are expected to work in accordance with the organization’s core values: dedication, innovation, inclusivity, and accountability. These attitudes and beliefs shall guide our actions and relationships. ## What we are looking for The Norwegian Refugee Council (NRC) is seeking a **highly qualified,** **resilient, and dynamic professional** to take up the role of **Protection from Violence (Community Self-Protection) Adviser** for Sudan. The CSP Advisor carries the following roles and responsibilities: 1**. Provide overall technical supervision and leadership of Community Self-Pro…
+
+### Legal Advisor — Legal Action Worldwide — closes 2027-01-07
+https://reliefweb.int/node/4243517  
+Terms: displacement  
+**ABOUT LAW** Legal Action Worldwide is an independent non-profit organisation comprised of creative human rights lawyers and jurists, united in our belief that those who have experienced human rights violations and international crimes should receive targeted, survivor-centred, gender-competent and trauma-informed support to access the justice they deserve. LAW’s team operates on the ground in conflict-affected contexts combining national and international expertise with a deep understanding of victim and survivor needs and wishes. We work directly with survivors and their communities, buildi…
+
+### Safety and Access Coordinator — Legal Action Worldwide — closes 2027-01-07
+https://reliefweb.int/node/4243499  
+Terms: displacement  
+**ABOUT LAW** Legal Action Worldwide is an independent non-profit organisation comprised of creative human rights lawyers and jurists, united in our belief that those who have experienced human rights violations and international crimes should receive targeted, survivor-centred, gender-competent and trauma-informed support to access the justice they deserve. LAW’s team operates on the ground in conflict-affected contexts combining national and international expertise with a deep understanding of victim and survivor needs and wishes. We work directly with survivors and their communities, buildi…
+
+### Legal and Casework Coordinator — Legal Action Worldwide — closes 2027-01-07
+https://reliefweb.int/node/4243497  
+Terms: displacement  
+**ABOUT LAW** Legal Action Worldwide is an independent non-profit organisation comprised of creative human rights lawyers and jurists, united in our belief that those who have experienced human rights violations and international crimes should receive targeted, survivor-centered, gender-competent and trauma-informed support to access the justice they deserve. LAW’s team operates on the ground in conflict-affected contexts combining national and international expertise with a deep understanding of victim and survivor needs and wishes. We work directly with survivors and their communities, build…
+
+### Programme Coordinator — Legal Action Worldwide — closes 2027-01-07
+https://reliefweb.int/node/4243493  
+Terms: displacement, data-me  
+**ABOUT LAW** Legal Action Worldwide is an independent non-profit organisation comprised of creative human rights lawyers and jurists, united in our belief that those who have experienced human rights violations and international crimes should receive targeted, survivor-centered, gender-competent and trauma-informed support to access the justice they deserve. LAW’s team operates on the ground in conflict-affected contexts combining national and international expertise with a deep understanding of victim and survivor needs and wishes. We work directly with survivors and their communities, build…
+
+### NGO Forum Partnerships & Localization Adviser Syria — Norwegian Refugee Council — closes 2027-01-07
+https://reliefweb.int/node/4242957  
+Terms: displacement  
+**What we are looking for** NRC Syria is in search of an **NGO Forum** **Partnerships and Localization Adviser** who will provide strategic leadership on localisation and partnership strengthening within the Syria NGO Forum, supporting collective efforts to advance locally led humanitarian action and more equitable, principled, and effective partnerships and improve access to quality funding and decision-making opportunities for Syrian civil society organisations including work related to localisation financing, direct funding, risk sharing, indirect cost recovery, and equitable resource alloc…
+
 ### Disaster Preparedness Specialist Syria — Norwegian Refugee Council — closes 2027-01-07
 https://reliefweb.int/node/4242760  
 Terms: displacement, data-me  
 **Background** The **Disaster Preparedness Specialist** will provide overall technical guidance and strategic coherence to the joint NRC, Mercy Corps and DRC intervention focused on strengthening multi-hazard preparedness, Early Warning Systems (EWS), Anticipatory Action (AA), Disaster Risk Reduction (DRR), community communication and rapid response capacity. They will work closely with the three organizations to ensure that project approaches, methodologies and learning are aligned, while maintaining the respective roles and responsibilities of each partner. A central function of the position…
+
+### Coordinateur de Projet - Ebola - H/F — ALIMA — closes 2027-01-07
+https://reliefweb.int/node/4243483  
+Terms: data-me  
+L’ESPRIT ALIMA : La raison d’être d’ALIMA est de sauver des vies et de soigner les populations les plus vulnérables, sans aucune discrimination identitaire, religieuse ou politique, à travers des actions basées sur la proximité, l’innovation et l’alliance d’organisations et d’individus. Nous agissons avec humanisme, impartialité et dans le respect de l’éthique médicale universelle. Pour accéder aux patients et aux patientes, nous nous engageons à intervenir de façon neutre et indépendante. LES VALEURS et PRINCIPES de notre action, inscrits au sein de notre CHARTE : 1. Le patient et la patiente…
 
 ### ADJOINT.E DIRECTEUR.TRICE PROGRAMMES - MADAGASCAR — Action contre la Faim France — closes 2027-01-07
 https://reliefweb.int/node/4241844  
@@ -4008,6 +3926,66 @@ Position Start Date : 01/02/2027 Duration : 06 months Location : Beirut, Lebanon
 https://reliefweb.int/node/4241849  
 Terms: migration, migration-data, displacement, data-me  
 **ABOUT CONSILIENT** Consilient ([www.consilientresearch.org](http://www.consilientresearch.org/)), is a research and monitoring and evaluation firm dedicated to delivering evidence-based insights to the aid and development community. We at Consilient believe the best work is done when full-time international and local researchers collaborate in-country to deliver informed products across topical sectors. As such, Consilient delivers its research products to the development, humanitarian, government, U.N., and donor clients with full-time, locally based research teams. Today, with a team of mo…
+
+### Blended Finance Advisor, Kenya — DanChurchAid — closes 2027-01-08
+https://reliefweb.int/node/4243804  
+Terms: migration-data, data-me  
+DanChurchAid (DCA) is looking for a Blended Finance Advisor for its Kenya Country Office, to turn DCA's blended finance ambitions into working financing solutions on the ground. This is a hands-on role: the advisor will personally build the financial models, draft the term sheets, negotiate with lenders and sit with school boards and cooperative committees, leading the design and management of de-risking instruments in two flagship initiatives, Mwangaza Kitchens and Loss to Value, and build a pipeline of market systems development (MSD) and blended finance opportunities in Kenya. The ideal can…
+
+### Regional Economic Empowerment Advisor — Plan International Latin America and the Caribbean — closes 2027-01-08
+https://reliefweb.int/node/4243634  
+Terms: migration-data, data-me  
+**Date:** 18 Dec 2026 **Location:** ROA, Brazil **Company:** Plan International **The Organisation** Plan International is an independent development and humanitarian organisation that advances children’s rights and equality for girls. We believe in the power and potential of every child but know this is often suppressed by poverty, violence, exclusion and discrimination. And it is girls who are most affected. Working together with children, young people, supporters and partners, we strive for a just world, tackling the root causes of the challenges girls and vulnerable children face. We suppo…
+
+### Country Monitoring, Evaluation, Accountability and Learning (MEAL) Assistant — Geneva Call — closes 2027-01-08
+https://reliefweb.int/node/4243472  
+Terms: migration-data, data-me  
+**Duty Station:** Kyiv, Ukraine **Contract Type:** Full-time (100%) **Direct Report:** MEAL Coordinator **Grade:** Assistant **Mission** Geneva Call is a neutral and impartial non-governmental organisation dedicated to promoting respect by Armed Groups and De Facto and/or Provisional Authorities (AGDAs) for international humanitarian norms in armed conflict and other situations of violence, in particular those related to the protection of civilians. Geneva Call focuses its efforts on banning the use of anti-personnel mines, protecting children from the effects of armed conflict, prohibiting se…
+
+### Regional Epidemiologist (f/m/x) – Abidjan – MSF Belgium — Médecins Sans Frontières — closes 2027-01-08
+https://reliefweb.int/node/4243465  
+Terms: migration-data, data-me  
+**CONTEXT** MSF’s Operational Centre Brussels (OCB) runs its operations through teams called Cells, each managing a portfolio of countries. Cell 2 covers West Africa: Guinea, Benin, Mali and Nigeria, with Guinea due to be handed over to the health ministry and other partners by the end of 2027. The Cell is based in Abidjan, alongside an epidemiology adviser from LuxOR, MSF’s operational research unit in Luxembourg, and other regional referents. As Regional Epidemiologist, you give the MSF projects in Cell 2’s countries the operational epidemiology support they need: surveillance, monitoring an…
+
+### Senior Director of US Policy & Advocacy - Washington D.C. — Prosper Global — closes 2027-01-08
+https://reliefweb.int/node/4243356  
+Terms: migration-data, data-me  
+## **Description** **Location: Washington D.C., US** **Position Status: Full-Time, Exempt** **Salary: starting range at $120,000 - Comensurate on professional experience** **Closing date: Please submit application BY JANUARY 8** ### [**Risk Level**](https://library.mercycorps.org/record/47705?ln=en)**: x Level 3 ☐Level 2 ☐Level 1** - (Level 3: Frequent contact with participants, direct contact with children, access to sensitive data, and/or high level of accountability. - Level 2: Some contact with participants; unplanned non-direct contact with children. - Level 1: Likely to have no contact w…
+
+### Regional Climate Advisor — Plan International Latin America and the Caribbean — closes 2027-01-08
+https://reliefweb.int/node/4243315  
+Terms: migration-data, data-me  
+## Regional Climate Advisor **Date:** 16 Dec 2026 **Location:** ROA Countries, Brazil **Company:** Plan International **The Organisation** Plan International is an independent development and humanitarian organisation that advances children’s rights and equality for girls. We believe in the power and potential of every child but know this is often suppressed by poverty, violence, exclusion and discrimination. And it is girls who are most affected. Working together with children, young people, supporters and partners, we strive for a just world, tackling the root causes of the challenges girls …
+
+### Bid Development Lead — Plan International — closes 2027-01-08
+https://reliefweb.int/node/4243185  
+Terms: migration-data, data-me  
+**THE ORGANISATION** Plan International is an independent development and humanitarian organisation that advances children’s rights and equality for girls. We believe in the power and potential of every child but know this is often suppressed by poverty, violence, exclusion and discrimination. And it is girls who are most affected. Working together with children, young people, supporters and partners, we strive for a just world, tackling the root causes of the challenges girls and vulnerable children face. We support children’s rights from birth until they reach adulthood and we enable childre…
+
+### Country Programme Coordinator (Health) - Somalia — Norwegian Red Cross — closes 2027-01-08
+https://reliefweb.int/node/4243157  
+Terms: migration-data, data-me  
+The purpose of the Country Health Programme Coordinator is to optimize humanitarian outcomes through coordinating the design and implementation of country programs in line with Operational Framework and technical standards. **Operational Responsibilities:** - Oversee the day-to-day implementation of Norwegian Red Cross programmes in the country, ensuring activities are carried out in accordance with the country operational strategy and project documentation. - Promote, lead, and support technical assessments and scoping missions as requested. - Contribute technically to project development inc…
+
+### Senior Training Manager - HQ — International NGO Safety Organisation — closes 2027-01-08
+https://reliefweb.int/node/4243033  
+Terms: migration-data, data-me  
+**Organisation Background** Founded in 2011, the International NGO Safety Organisation (INSO) is an international non-governmental organisation that supports humanitarian aid workers by establishing safety coordination platforms in insecure contexts. INSO provides registered NGOs with a range of free services, including real-time incident tracking, analytical reports, safety-related data and mapping, crisis management support, staff orientations and training. INSO works in 26 of the world’s most insecure countries, with its headquarters in The Hague, the international city of peace and justice…
+
+### Gender Coordinator — Diakonie Katastrophenhilfe — closes 2027-01-08
+https://reliefweb.int/node/4242953  
+Terms: migration-data, data-me  
+**TERMS OF REFERENCE** **Gender Coordinator – Mozambique** **1. POSITION INFORMATION** **Job Title** Gender Coordinator **Location** **Nampula city,** with regular field visits (at least 40% of working time in the project districts: Búzi, Nhamatanda and Meconta-Coranne) and travel to Maputo as needed. **Organization** Evangelisches Werk für Diakonie und Entwicklung (EWDE) / Diakonie Katastrophenhilfe (DKH) Mozambique **Reports to** Programme Manager **Duration** 14 months **Contract type** Full-time **2. BACKGROUND** DKH Mozambique, with support from the Austrian Development Agency (ADA), is i…
+
+### Programme Officer - Community Health — SEED Madagascar — closes 2027-01-08
+https://reliefweb.int/node/4242779  
+Terms: migration-data, data-me  
+**Position Overview** This is an exciting opportunity to play a key role in strengthening and shaping community-led health programmes in Madagascar. Focused in SEEDs maternal and child health programme, you will support the development, funding, reporting and evaluation of this work, offering support to other projects where required and working closely with national teams delivering projects on the ground. Our work focuses on maternal and child health, sexual and reproductive health and rights (SRHR), violence against women and girls (VAWG) and food security - using participatory approaches th…
+
+### Programme Manager - Community Health — SEED Madagascar — closes 2027-01-08
+https://reliefweb.int/node/4242778  
+Terms: migration-data, data-me  
+**Position Overview** SEED Madagascar is a medium-sized British NGO working in partnership with communities in the southeast of Madagascar. We are looking for a Programmes Manager to coordinate the development and management of our community health programme. This is a unique opportunity for a development professional with two to four years’ experience to take on greater responsibility for programme delivery, working alongside national and international colleagues to lead programme development, grant writing, reporting and evaluation. The role would suit someone with experience in internationa…
 
 ### Consultancy for Midterm Review of WWF GEF Climate Resilience Project in Nepal — World Wide Fund For Nature — closes 2027-01-08
 https://reliefweb.int/node/4242052  
@@ -4079,10 +4057,30 @@ https://reliefweb.int/node/4239582
 Terms: migration-data, data-me  
 **Position Overview** SEED Madagascar is a medium-sized British NGO working in partnership with communities in the southeast of Madagascar. We are looking for a Programmes Manager to coordinate the development and management of our community health programme. This is a unique opportunity for a development professional with two to four years’ experience to take on greater responsibility for programme delivery, working alongside national and international colleagues to lead programme development, grant writing, reporting and evaluation. The role would suit someone with experience in internationa…
 
+### Senior Finance & Accounting Officer - Tanzania (Tanzania Nationals Only) Re-Advertised — JSI — closes 2027-01-08
+https://reliefweb.int/node/4238208  
+Terms: migration-data, data-me  
+**Company/Division:** [inSupply Health](https://insupplyhealth.com/) **Application Deadline:** January 08, 2027 **Position Type:** Full-time **Primary Supervisor:** Finance Director **Location:** Dar Es Salaam, Tanzania **Organization Overview:** inSupply Health is an East African health advisory firm that designs people-centered, scalable, sustainable supply chain solutions. We focus on optimizing data visibility and use, workforce development, and continuous performance improvement. inSupply operates as a social enterprise, aiming to achieve business sustainability while advancing our social…
+
 ### Nigeria Regional Warehouse Coordinator (Fixed-term) — One Acre Fund — closes 2027-01-08
 https://reliefweb.int/node/4233808  
 Terms: migration-data, data-me  
 ## About One Acre Fund Founded in 2006, One Acre Fund equips 5.5 million smallholder farmers to make their farms more productive. Across nine countries that together are home to two-thirds of Africa's farmers, we provide high-quality farm supplies, tree seedlings, accessible credit, modern agronomic training, and a wide range of other agricultural services. On average, this model enables any farmer to increase their income and assets on supported land by more than 35 percent, while permanently improving their resilience. This is all made possible by our team of 9,000+ full-time staff, drawn fr…
+
+### HR & Administration Manager Cameroon&CAR — Norwegian Refugee Council — closes 2027-01-08
+https://reliefweb.int/node/4243866  
+Terms: displacement  
+**Background** NRC has worked in the Central African Republic (CAR) since 2014 and in Cameroon since 2017, helping displacement-affected communities meet basic needs, access services and rights, and recover from conflict. In Cameroon, NRC responds to the crisis in the North-West and South-West, insecurity in the Far North and the influx of refugees from CAR. It operates from its Country Office in Yaoundé and field offices in Bamenda, Kousseri and on the eastern border. In CAR, NRC provides emergency assistance, protection and recovery support from Bouar, Paoua and Kaga-Bandoro, with a liaison …
+
+### Coordinador/a de Programas — Agency for Technical Cooperation and Development — closes 2027-01-08
+https://reliefweb.int/node/4243888  
+Terms: data-me  
+**OBJETIVO DEL TRABAJO** Como coordinador/a de programas, se encargará de coordinar y hacer seguimiento activo, presencial y remoto a todos los proyectos implementados por Acted en Venezuela, incluidos aquellos referentes a la emergencia ocasionada por los terremotos en Venezuela del 24.06.2026. De tal forma asegurará armonización de actividades, cumplimiento de indicadores, gestión y reporte de proyectos, así como brindar asistencia técnica a personal a su cargo. Asimismo, coordinará de manera eficiente y temprana las actividades con departamentos de soporte y en coordinación con la dirección…
+
+### Lead, Innovation Adoption — Habitat for Humanity — closes 2027-01-08
+https://reliefweb.int/node/4243601  
+Terms: data-me  
+**Opportunity Type:** Regular **Summary:** JOB SUMMARY Serves as a subject matter expert in innovation adoption and systems change programming, leading complex cross-functional initiatives that strengthen Habitat's ability to move promising ideas from experimentation to scale. Provides strategic input on critical initiatives through facilitation, coaching, analysis, and the application of implementation insights, helping teams make informed decisions about what innovations to adopt, adapt, scale, or discontinue. **Key Responsibilities:** ## About the Opportunity Habitat for Humanity Internatio…
 
 ### Adjoint·e Directeur.trice Pays Supports - Goma - République Démocratique du Congo — Première Urgence Internationale — closes 2027-01-08
 https://reliefweb.int/node/4238171  
@@ -4099,10 +4097,55 @@ https://reliefweb.int/node/4242259
 Terms: displacement  
 Promoting work-based learning programmes for the host communities, Syrian refugees, and Internally Displaced Persons (IDPs) in Sulaymaniyah, Erbil, Duhok and Nineveh Governorates. 1\. General background The ‘PROSPECTS’ Partnership for improving prospects for host communities (HCs) and forcibly displaced persons (FDPs), was launched by the Government of the Netherlands in 2019 in response to forced displacement crises, bringing together the International Finance Corporation (IFC), the International Labour Organization (ILO), the UN Refugee Agency (UNHCR), the UN Children's Fund (UNICEF) and the…
 
+### Chargé.e des Partenariats Entreprises F/H — Médecins Sans Frontières — closes 2027-01-09
+https://reliefweb.int/node/4243567  
+Terms: data-me  
+## **Contexte** MSF déploie un plan ambitieux de développement de ses ressources financières privées. Dans ce contexte, vous jouez un rôle stratégique au sein du pôle Partenariats Entreprises. Vous gérez et développez en autonomie un portefeuille d’entreprises et de fondations d’entreprises. Vous négociez et déployez des collaborations pluriannuelles d’envergure, pour maximiser la contribution des partenariats au financement de la mission sociale de MSF. **Activités principales** Aux côtés des 2 autres chargé.es de Partenariats et de la Responsable du pôle vous aurez la charge de : **1/ Gérer …
+
 ### Disaster Risk Management Delegate, Mali — Danish Red Cross — closes 2027-01-10
 https://reliefweb.int/node/4242571  
 Terms: migration, migration-data, displacement, data-me  
 **Ready to make a real impact in one of the world’s most critical humanitarian crises? Join our dedicated team in Mali as the next Disaster Risk Management (DRM) delegate and play a pivotal role in transforming lives through innovative solutions, emergency response, and capacity building in a challenging yet rewarding environment.** Mali remains one of the world’s most severe and rapidly evolving humanitarian crises, with unprecedented levels of need. An estimated 5 million people require humanitarian assistance as conflict, economic collapse, and recurrent shocks continue to erode coping capa…
+
+### Deputy Director of Operations for Programme and Development – (Geneva, Switzerland) – Re-advertisement — Geneva Call — closes 2027-01-10
+https://reliefweb.int/node/4243830  
+Terms: migration-data, data-me  
+**Department:** Operations **Duty Station:** Geneva **Contract Type:** Full-time (100%) **Direct report:** Director of Operations **Grade:** Head of **\*Candidates who have previously applied for this position do not need to reapply, as their application is already under consideration\*** ## **Mission** Geneva Call is a neutral and impartial non-governmental organisation dedicated to promoting respect by Armed Groups and De Facto and/or Provisional Authorities (AGDAs) for international humanitarian norms in armed conflict and other situations of violence, in particular those related to the pro…
+
+### Integrated Inception Assessment for Danida Programmes in Somalia and South Sudan — Save the Children Denmark — closes 2027-01-10
+https://reliefweb.int/node/4243459  
+Terms: migration-data, data-me  
+**Background and Purpose** Save the Children Denmark is seeking a qualified consultant or consultancy team to undertake an Integrated Inception Assessment for the Danida-funded Strategic Partnership Agreement programmes in Somalia and South Sudan. The consultancy will bring together four complementary assessments to ensure a comprehensive and integrated analysis and understanding of the programme contexts: 1. **Gender and Power Analysis (GAP):** Assessing gender dynamics, power relations, inequalities, and existing capacities and initiatives to advance gender equality and children's rights. 2.…
+
+### Consultancy for Graphic Designing of Two Publications on Digital Inequality in Southeast Asia — Oxfam — closes 2027-01-10
+https://reliefweb.int/node/4243458  
+Terms: migration-data, data-me  
+**Terms of Reference: Graphic Design of Two Publications on Digital Inequality in Southeast Asia** **Oxfam in Asia is seeking the services of an individual/company to design and lay out a compendium of regional perspectives and a community voices and evidence piece on digital inequality in Southeast Asia** **Introduction:** Oxfam in Asia is working with partners in Cambodia, Indonesia and Timor-Leste on how the digital economy is creating or deepening inequality in Southeast Asia, and on how communities experience it. The work produces two publications in 2027. Oxfam is looking for one graphic…
+
+### Consultancy for Copy Editing of Two Publications on Digital Inequality in Southeast Asia — Oxfam — closes 2027-01-10
+https://reliefweb.int/node/4243412  
+Terms: migration-data, data-me  
+**Terms of Reference: Copy Editing of Two Publications on Digital Inequality in Southeast Asia** **Oxfam in Asia is seeking the services of an individual to copy edit a compendium of regional perspectives and a community voices and evidence piece on digital inequality in Southeast Asia** **Introduction:** Oxfam is implementing an 18-month program (October 2026 to March 2028) on digital inequality in Southeast Asia, working across Cambodia, Indonesia and Timor-Leste. The program looks at how the digital economy is creating or deepening inequality for marginalized groups and brings this evidence…
+
+### Demand planning and Stock Management Program Manager — Médecins Sans Frontières — closes 2027-01-10
+https://reliefweb.int/node/4243184  
+Terms: migration-data, data-me  
+**Location:** Any MSF office\* **Contract:** 100% **Duration:** Fixed-term until 31st of December 2027 **Deadline to apply:** 10th of January 2027 **Compensation and Benefits:** MSF practice is to offer the compensation and benefits package in line with the MSF entity offering the contract *\*By default, the successful candidate will be offered a contract in the MSF office, able to issue a contract, of their country of residence at the time of application. If no MSF office exists in their country of residence, the successful candidate will be expected to relocate to a country where an MSF offi…
+
+### International Team Leader (Roster): Syria, Yemen and Lebanon — Near East Foundation — closes 2027-01-10
+https://reliefweb.int/node/4242955  
+Terms: migration-data, data-me  
+**Title:** International Team Leader (Roster): Syria, Yemen and Lebanon **Department / Unit:** Programs (assignment-based) **Location:** Amman, Jordan, or elsewhere in the region, depending on assignment **Reports to:** Designated NEF senior management **Contract type:** Roster. Inclusion on the roster does not guarantee employment; assignments are subject to programme funding. **Travel:** Regular travel to programme countries, as security conditions allow ## **About NEF** Since 1915, NEF has supported community-led economic and social development in the Middle East, Africa, and the Caucasus. …
+
+### Program Development and Quality Assurance Director — World Vision — closes 2027-01-10
+https://reliefweb.int/node/4242920  
+Terms: migration-data, data-me  
+With 75 years of experience, our focus is on helping the most vulnerable children overcome poverty and experience fullness of life. We help children of all backgrounds, even in the most dangerous places, inspired by our Christian faith. Come join our 33,000+ staff working in nearly 100 countries and share the joy of transforming vulnerable children’s life stories! **Here’s where you come in:** As **Program Development and Quality Assurance Director**, you will provide strategic leadership in grant acquisition, program development, quality assurance, and impact measurement for World Vision Buru…
+
+### Institutional Partnerships Manager — Right To Play — closes 2027-01-10
+https://reliefweb.int/node/4242822  
+Terms: migration-data, data-me  
+**Location:** New York, Eastern Seaboard or Bay Area preferred (Only candidates who are eligible to work legally without work visa sponsorship in the USA will be considered.) **Contract Type:** Full-time (40 hours per week), Permanent contract **Hiring Salary:** USD 90,106 per annum (before taxes) **Target Start Date:** As soon as possible **Application Closing Date:** January 10, 2026 23:59 EST This job advert is for an existing vacancy. ## **About Right To Play:** For more than 25 years, Right To Play has been protecting, educating, and empowering millions of children each year to rise above…
 
 ### Sexual Violence Program Activity Manager — Médecins Sans Frontières en Suisse — closes 2027-01-10
 https://reliefweb.int/node/4242644  
@@ -4159,10 +4202,25 @@ https://reliefweb.int/node/4238548
 Terms: migration-data, data-me  
 **Description** The **Pacific Community** (SPC) is the principal scientific and technical organisation in the Pacific region, supporting development since 1947. We are an international development organisation owned and governed by our 27 country and territory members. In pursuit of sustainable development to benefit Pacific people, our unique organisation works across more than 25 sectors. We are known for our knowledge and innovation in such areas as fisheries science, public health surveillance, geoscience, and conservation of plant genetic resources for food and agriculture. The **Climate …
 
+### Global Finance Localisation and Partnership Advisor — Danish Refugee Council — closes 2027-01-10
+https://reliefweb.int/node/4243837  
+Terms: displacement  
+Join us as a Global Finance Localization and Partnership Advisor, supporting DRC’s global localization agenda through practical financial management, accountability and partnership compliance. ## Who are we? Danish Refugee Council (DRC) is an international humanitarian organisation with specialist expertise in forced displacement. As part of its Global Strategy, DRC is committed to being “Localized by default”, progressively shifting leadership, decision-making and resources to local actors and systems. Our Finance, Risk, IT & Supply Chain (FRISC) department supports operations through financi…
+
+### Global Facility Locally Led Response Manager — Diakonie Katastrophenhilfe — closes 2027-01-10
+https://reliefweb.int/node/4243510  
+Terms: displacement, data-me  
+**Role:** Global Facility Locally Led Response Manager **Reporting to:** Regional Program Manager, WaCAR **Organization Unit:** Regional office, WaCAR **Location:** Dakar, Senegal **About the role** **Diakonie Katastrophenhilfe** (DKH) is a German non-government organization (NGO) that renders humanitarian aid in 31 countries with 13 offices across the world. DKH supports people who are affected by crisis related to natural hazards, war, and displacement and focuses on locally led responses by working in collaboration with a global network of partner organizations. Fostering localized humanita…
+
 ### Director of Fundraising and Communications — Amna — closes 2027-01-10
 https://reliefweb.int/node/4242399  
 Terms: displacement  
 **Who we are** Amna envisions a world where refugees have the power to shape their own futures, unbounded by the impact of trauma, conflict and displacement. We are a refugee-led organisation working to expand mental health support and community-led psychosocial services for communities affected by conflict and displacement, giving them the tools to heal, rebuild resilience, and rediscover joy and belonging. Our approach is simple and evidence-based, developed in partnership with refugees and psychosocial experts. We work globally to fund, train and empower frontline organisations and humanita…
+
+### Deputy People & Workforce Director (f/m/x) – Brussels – MSF Belgium — Médecins Sans Frontières — closes 2027-01-10
+https://reliefweb.int/node/4243801  
+Terms: data-me  
+## CONTEXT As **Deputy People & Workforce Director** for **MSF Belgium**, you will lead the HR strategy for staff employed by MSF Belgium, with an important focus on headquarters (HQ). You will develop and implement the HR strategy with the People & Workforce Director and the department’s senior management team. The strategy will reflect MSF Belgium’s responsibilities as an employer, the Strategic Ambitions of MSF Belgium and MSF Operational Centre Brussels (OCB), the People & Workforce Road Map and movement-wide priorities such as the Rewards Review and the Global Workforce Strategy. You will…
 
 ### Stagiaire en Fundraising — Médecins Sans Frontières en Suisse — closes 2027-01-10
 https://reliefweb.int/node/4242636  
@@ -4198,6 +4256,16 @@ L’ESPRIT ALIMA : La raison d’être d’ALIMA est de sauver des vies et de so
 https://reliefweb.int/node/4233681  
 Terms: data-me  
 Rejoindre l’ONG Plan International France, c’est donner un sens à sa vie professionnelle en s’engageant dans la solidarité internationale et en adhérant aux valeurs de transparence, de respect, de durabilité, de communauté et d’inclusion. Notre ONG est fière d’œuvrer pour un monde meilleur dans lequel les droits des enfants, et en particulier des filles, sont respectés. C’est ainsi qu’en 2025, le réseau Plan International a permis à 5,1 millions de filles dans le monde de bénéficier d’un meilleur accès à l’éducation. Rejoindre notre ONG, c’est aussi intégrer une équipe conviviale d’une quarant…
+
+### Human Resources Manager — Legal Action Worldwide — closes 2027-01-11
+https://reliefweb.int/node/4243754  
+Terms: migration-data, data-me  
+**Job Description** **Human Resources Manager (Geneva)** **ABOUT LAW** Legal Action Worldwide (LAW) is an independent non-profit association comprised of human rights lawyers and jurists united in our belief that those who have experienced human rights violations and international crimes should receive targeted, survivor-centred, gender-competent and trauma-informed support to access the justice they deserve. LAW’s team operates on the ground in conflict-affected contexts combining national and international expertise. We work directly with survivors and their communities, building their capac…
+
+### Project Director — Save Ukraine — closes 2027-01-11
+https://reliefweb.int/node/4243390  
+Terms: migration-data, data-me  
+## About Save Ukraine Save Ukraine, Inc. is a U.S.-based 501(c)(3) nonprofit dedicated to the protection and well-being of Ukrainian children and families affected by the war. We help children and families heal, return to school and community life, and rebuild their futures. Save Ukraine, Inc. works in close partnership with Charitable Foundation Save Ukraine, which leads operations in Ukraine, and manages a multi-year U.S. Government cooperative agreement supporting this work. ## Position Summary The Project Director is the Save Ukraine US project team’s official representative in Kyiv and is…
 
 ### Data Specialist, NVPPA — International Rescue Committee — closes 2027-01-11
 https://reliefweb.int/node/4242438  
@@ -4239,6 +4307,21 @@ https://reliefweb.int/node/4240882
 Terms: migration-data, data-me  
 **1. Who we are** Urgent Action Fund-Africa (UAF-Africa) is a consciously feminist, women’s human rights pan-African Fund registered in Kenya and Zimbabwe. Operating as a virtual organisation, the Fund boasts of strategic presence in Africa’s four sub-regions- East Africa: Nairobi- Kenya, Kampala- Uganda; West Africa: Ouagadougou – Burkina Faso, Southern Africa: Harare- Zimbabwe, Lilongwe- Malawi, Antananarivo- Madagascar, Johannesburg, Pretoria & Cape Town- South Africa, Gaborone- Botswana; and Central Africa: Yaoundé & Douala – Cameroon, North Africa Cairo-Egypt. Recognising the need to mov…
 
+### TRAUMA-INFORMED CARE FOR SURVIVORS OF SEXUAL VIOLENCE — Médecins Sans Frontières — closes 2027-01-11
+https://reliefweb.int/node/4243862  
+Terms: data-me  
+**About MSF** Médecins Sans Frontières - MSF is an international, independent medical-humanitarian organization that provides assistance to populations in distress, to victims of natural or man-made disasters, and to victims of armed conflict, without discrimination. MSF provides comprehensive medical and psychosocial care for survivors of sexual violence across diverse humanitarian contexts. Trauma-informed care is a foundational approach to ensure safety, dignity, autonomy, and quality of care for survivors across all points of service delivery. **Purpose of the consultancy** We are looking …
+
+### RCA - Chef de Projet — COOPI - Cooperazione Internazionale — closes 2027-01-11
+https://reliefweb.int/node/4243848  
+Terms: data-me  
+## **COOPI recherche un Chef de Projet en RCA** **Depuis 1974, COOPI travaille en RCA pour un développement harmonieux et complet, en faveur tant des individus que des communautés locales.** En ce qui concerne les secteurs d’intervention, l'engagement vis-à-vis des réalités locales a encouragé COOPI à établir des plans et à implémenter des projets de développement dans **les domaines social, économique, sanitaire, environnemental et de la formation.** Les situations de conflit ont amené à la décision de se faire charge de projets d'urgence et de réhabilitation, qui sont aujourd'hui devenus un …
+
+### Call for applications: roster of trainers for humanitarian action — Academy of the Ruhr-University Bochum — closes 2027-01-11
+https://reliefweb.int/node/4243040  
+Terms: data-me  
+**The academy for humanitarian action (aha)** is seeking qualified and experienced trainers to join our roster of experts in the field of humanitarian assistance worldwide. ## **About us**: The academy for humanitarian action (aha) is a co-operation between Ruhr-University Bochum, University of Applied Sciences Muenster and the Germany´s relief NGO network Aktion Deutschland Hilft, e.V.. We offer needs-oriented and innovative training programs for structured personnel development in humanitarian organizations. We aim to support humanitarians in their continuous effort to further improve the qu…
+
 ### Psicologa e Operatrice di Accoglienza Spazio Donna Napoli — WeWorld — closes 2027-01-11
 https://reliefweb.int/node/4242583  
 Terms: data-me  
@@ -4259,6 +4342,16 @@ https://reliefweb.int/node/4236955
 Terms: displacement  
 ## About us **Desired start date: 01/12/2026** **Duration of the mission: 6 months** **Location: Juba** **SOLIDARITES INTERNATIONAL (SI)** is an international humanitarian aid association which, since more than 40 years, has been providing assistance to populations affected by armed conflicts and natural disasters by meeting their basic needs for food, water and shelter. Particularly committed to the fight against diseases linked to unsafe water, the leading cause of death in the world, SI's interventions provide expertise in the field of access to drinking water, sanitation and hygiene promot…
 
+### PROTECTION OFFICER (THEMATIC AREAS), P3 — UN Relief and Works Agency for Palestine Refugees in the Near East — closes 2027-01-13
+https://reliefweb.int/node/4243252  
+Terms: migration-data, displacement, data-me  
+**Posting Title** : PROTECTION OFFICER (THEMATIC AREAS), P3 **Job Code Title** : Protection Officer (Thematic areas) **Department/ Office** : UNRWA - Programme Protection & Neutrality - Syria **Location** : FO Syria **Posting Period** : 17 December 2026-13 January 2027 **Job Opening number** : 26-HRI-UNRWA - Programme Protection &-290075-R-FO Syria (R) **Staffing Exercise** : N/A United Nations Core Values: Integrity, Professionalism, Respect for Diversit **Org. Setting and Reporting:** UNRWA, the largest United Nations operation in the Middle East with over 30,000 staff working across five ar…
+
+### ToR: MEAL Technical Advisor – Field Monitoring & Quality Assurance — Caritas Switzerland — closes 2027-01-13
+https://reliefweb.int/node/4243042  
+Terms: migration-data, data-me  
+Doing the right thing. We are active in Switzerland and 20 countries on four continents. Join us with a commitment to help us bring about a more caring society, as ToR: MEAL Technical Advisor – Field Monitoring & Quality Assurance **Please note this is a short version of the Terms of Reference (ToR). The full ToR, including Background, Key Responsabilities, Mode of Cooperation and Deliverables, Competencies and Qualifications is available at the link here:** [Terms of Reference](https://docs.google.com/document/d/1IO1K-OZBA3hdqT15Tr60jP3fg8W4TOYzB9gWYGoK2Zs/edit?usp=sharing) The purpose of the…
+
 ### Nigeria Supply Chain Coordinator - Logistics & Delivery — One Acre Fund — closes 2027-01-13
 https://reliefweb.int/node/4235934  
 Terms: migration-data, data-me  
@@ -4274,10 +4367,40 @@ https://reliefweb.int/node/4237010
 Terms: data-me  
 **Desired start date : 15/12/2026** **Duration of the mission : 6 months** **Location : Yemen mission - Based in Aden Coordination with regular travel to bases in Marib, West Coast (Al Mokha) and Taiz** ## **About us** **SOLIDARITES INTERNATIONAL (SI)** is an international humanitarian aid association which, since more than 40 years, has been providing assistance to populations affected by armed conflicts and natural disasters by meeting their basic needs for food, water and shelter. Particularly committed to the fight against diseases linked to unsafe water, the leading cause of death in the …
 
+### Support Services Coordinator - Egypt — Terre des hommes — closes 2027-01-14
+https://reliefweb.int/node/4242849  
+Terms: migration, migration-data  
+**Position Start Date:** 01/02/2027 **Duration:** 06 months **Location:** Cairo – Egypt **Status: Unaccompanied** **Terre des hommes does not set closing dates for this position; recruitment is on-going until the position is filled.** **Tdh:** The Terre des hommes Foundation (Tdh), with headquarters in Lausanne and an office in Zurich, is the leading Swiss child rights organisation with more than 2000 employees worldwide. We stand together with children to uphold their rights, protect their lives and improve their well-being. We achieve this through innovative programmes focused on health, mig…
+
+### Coordinateur(trice) des Services Support BURUNDI — Terre des hommes — closes 2027-01-14
+https://reliefweb.int/node/4242787  
+Terms: migration, migration-data, data-me  
+**Date de début du poste :** 1.02.2027 **Durée :** 12 mois **Lieu :** Bujumbura, Burundi **Statut :** non accompagné **Délais de candidature : 03.01.2027** **Tdh :** La Fondation Terre des hommes (Tdh), dont le siège est à Lausanne et le bureau à Zurich, est la plus grande organisation suisse de défense des droits de l'enfant avec plus de 2000 collaborateurs et collaboratrices dans le monde. Nous nous engageons aux côtés des enfants pour garantir leurs droits, protéger leur vie et améliorer leur bien-être. Nous y parvenons grâce à nos programmes innovants dans les domaines de la santé, de la m…
+
 ### ESC Volunteering- Bike Space and Logistics — Open Cultural Center — closes 2027-01-14
 https://reliefweb.int/node/4241354  
 Terms: migration, migration-data, displacement  
 Are you interested in making a career in the migration and humanitarian field? **Open Cultural Center (OCC)** is a non-profit organisation (NGO) based in Spain and Greece that works towards the inclusion of refugees, migrants, and asylum seekers by offering activities to both host-country nationals and third-country nationals. The organization was established in 2016 in response to the European refugee crisis and now manages cultural centers and residential programs for migrants and refugees in Spain and Greece. We are a small international team united by a commitment to breaking down barriers…
+
+### Nurse Anaesthetist - short mission — Doctors with Africa CUAMM — closes 2027-01-14
+https://reliefweb.int/node/4242989  
+Terms: migration-data, data-me  
+**NGO description** Founded in 1950, Doctors with Africa CUAMM was the first NGO focused on healthcare to be recognized by the Italian government. It is now one of the leading organization working to protect and improve the well-being and health of vulnerable communities in Sub-Saharan Africa. The NGO promotes long-term health cooperation projects, intervening also in emergencies to ensure that services are available to all. Doctors with Africa CUAMM is currently active in 11 Sub-Saharan countries: **Angola, Burkina Faso, Central African Republic, Ethiopia, Ghana, Ivory Coast, Mozambique, Sier…
+
+### Head of Project - Cotabato (Filipino Nationals Only) — Acción contra el Hambre España — closes 2027-01-14
+https://reliefweb.int/node/4242757  
+Terms: migration-data, data-me  
+Duration : **24 months** Start date : **25-Jan-2027** ## **You'll contribute to ending world hunger by ...** - Lead and ensure overall operational management of the base in coordination with support and program staff at the base level and in coordination with Manila coordination team. - Lead and ensure BARMM humanitarian and development context are monitored, analysed and responded in time manner in coordination with the base and coordination team - Lead and ensure planning, Implementation, management, overall supervision and monitoring of the assigned Project(s) in line with Action Against Hu…
+
+### Engineer - Cotabato (Filipino Nationals Only) — Acción contra el Hambre España — closes 2027-01-14
+https://reliefweb.int/node/4242755  
+Terms: migration-data, data-me  
+Duration : **22 months** Start date : **25-Jan-2027** ## **You'll contribute to ending world hunger by ...** Contribute to the delivery of climate-resilient, gender-responsive, and sustainable WASH services through the planning, design, construction, rehabilitation, solarization, and quality assurance of water supply and sanitation infrastructure in health facilities, schools, ECCD centers, and communities. The position supports the application and field validation of the REact platform to strengthen renewable energy integration and continuity of essential services in vulnerable and disaster-p…
+
+### Consultant: MEAL Assistant - Siargao (Filipino Nationals Only) — Acción contra el Hambre España — closes 2027-01-14
+https://reliefweb.int/node/4242754  
+Terms: migration-data, data-me  
+Duration : **2 months** Start date : **ASAP** ## **You'll contribute to ending world hunger by ...** Support the effective implementation of the project's Monitoring, Evaluation, Accountability, and Learning system to ensure accurate monitoring, reporting, accountability, and documentation of project results. ## **Key activities in your role will include** Duration of Engagement: Two Months (January to February 2027) Duty Station: AAH Office, Dapa, Siargao Island, Surigao del Norte, with fieldwork in designated project implementation areas. I. Rationale The Siargao Green Economy Project seeks …
 
 ### Zambia Trial Supervisor (Fixed-Term) — One Acre Fund — closes 2027-01-14
 https://reliefweb.int/node/4235938  
@@ -4294,18 +4417,33 @@ https://reliefweb.int/node/3955831
 Terms: displacement, data-me  
 Job tittle: Case Worker Location: Vathy, Samos, Greece (all applicants must be eligible to reside in Greece) Position type: Full-Time Minimum period: 4 months, preferred: 6 months Salary: Unpaid (Our organization relies on volunteers. However, if your financial situation would prevent you from applying, we can discuss this in the interview and find solutions, e.g. application to ERASMUS grants. We strongly encourage all applications.) **Project Description** I Have Rights provides legal information to asylum seekers on the island of Samos, prepares applicants for their asylum interviews, holds…
 
+### ASSISTANTE OU ASSISTANT PARTENARIATS ENTREPRISES - FRANCE — Action contre la Faim France — closes 2027-01-14
+https://reliefweb.int/node/4242895  
+Terms: data-me  
+About : Action contre la Faim Créée en 1979, Action contre la Faim est une organisation non gouvernementale internationale qui lutte contre la faim dans le monde. Sa charte des principes humanitaires - indépendance, neutralité, non-discrimination, accès libre et direct aux victimes, professionnalisme, transparence - fonde son identité depuis 45 ans. Sa mission est de sauver des vies en éliminant la faim par la prévention, la détection et le traitement de la sous-nutrition, en particulier pendant et après les situations d'urgence liées aux conflits et aux catastrophes naturelles. Action contre …
+
+### ANIMATRICE OU ANIMATEUR DE SENSIBILISATION - CENTREVAL DE LOIRE NORMANDIE — Action contre la Faim France — closes 2027-01-14
+https://reliefweb.int/node/4242863  
+Terms: data-me  
+About : Action contre la Faim Créée en 1979, Action contre la Faim est une organisation non gouvernementale internationale qui lutte contre la faim dans le monde. Sa charte des principes humanitaires - indépendance, neutralité, non-discrimination, accès libre et direct aux victimes, professionnalisme, transparence - fonde son identité depuis 45 ans. Sa mission est de sauver des vies en éliminant la faim par la prévention, la détection et le traitement de la sous-nutrition, en particulier pendant et après les situations d'urgence liées aux conflits et aux catastrophes naturelles. Action contre …
+
+### ANIMATRICE OU ANIMATEUR DE SENSIBILISATION - NORMANDIE — Action contre la Faim France — closes 2027-01-14
+https://reliefweb.int/node/4242864  
+Terms: data-me  
+About : Action contre la Faim Créée en 1979, Action contre la Faim est une organisation non gouvernementale internationale qui lutte contre la faim dans le monde. Sa charte des principes humanitaires - indépendance, neutralité, non-discrimination, accès libre et direct aux victimes, professionnalisme, transparence - fonde son identité depuis 45 ans. Sa mission est de sauver des vies en éliminant la faim par la prévention, la détection et le traitement de la sous-nutrition, en particulier pendant et après les situations d'urgence liées aux conflits et aux catastrophes naturelles. Action contre …
+
 ### ANIMATRICE OU ANIMATEUR DE SENSIBILISATION - PARIS ÎLE DE FRANCE — Action contre la Faim France — closes 2027-01-14
 https://reliefweb.int/node/4242819  
 Terms: data-me  
 About : Action contre la Faim Créée en 1979, Action contre la Faim est une organisation non gouvernementale internationale qui lutte contre la faim dans le monde. Sa charte des principes humanitaires - indépendance, neutralité, non-discrimination, accès libre et direct aux victimes, professionnalisme, transparence - fonde son identité depuis 45 ans. Sa mission est de sauver des vies en éliminant la faim par la prévention, la détection et le traitement de la sous-nutrition, en particulier pendant et après les situations d'urgence liées aux conflits et aux catastrophes naturelles. Action contre …
 
-### ANIMATRICE OU ANIMATEUR DE SENSIBILISATION - NOUVELLE-AQUITAINE — Action contre la Faim France — closes 2027-01-14
-https://reliefweb.int/node/4242818  
+### ANIMATRICE OU ANIMATEUR DE SENSIBILISATION - NORMANDIE CENTRE VAL DE LOIRE — Action contre la Faim France — closes 2027-01-14
+https://reliefweb.int/node/4242817  
 Terms: data-me  
 About : Action contre la Faim Créée en 1979, Action contre la Faim est une organisation non gouvernementale internationale qui lutte contre la faim dans le monde. Sa charte des principes humanitaires - indépendance, neutralité, non-discrimination, accès libre et direct aux victimes, professionnalisme, transparence - fonde son identité depuis 45 ans. Sa mission est de sauver des vies en éliminant la faim par la prévention, la détection et le traitement de la sous-nutrition, en particulier pendant et après les situations d'urgence liées aux conflits et aux catastrophes naturelles. Action contre …
 
-### ANIMATRICE OU ANIMATEUR DE SENSIBILISATION - NORMANDIE CENTRE VAL DE LOIRE — Action contre la Faim France — closes 2027-01-14
-https://reliefweb.int/node/4242817  
+### ANIMATRICE OU ANIMATEUR DE SENSIBILISATION - NOUVELLE-AQUITAINE — Action contre la Faim France — closes 2027-01-14
+https://reliefweb.int/node/4242818  
 Terms: data-me  
 About : Action contre la Faim Créée en 1979, Action contre la Faim est une organisation non gouvernementale internationale qui lutte contre la faim dans le monde. Sa charte des principes humanitaires - indépendance, neutralité, non-discrimination, accès libre et direct aux victimes, professionnalisme, transparence - fonde son identité depuis 45 ans. Sa mission est de sauver des vies en éliminant la faim par la prévention, la détection et le traitement de la sous-nutrition, en particulier pendant et après les situations d'urgence liées aux conflits et aux catastrophes naturelles. Action contre …
 
@@ -4319,10 +4457,50 @@ https://reliefweb.int/node/4235707
 Terms: data-me  
 ## **About One Acre Fund** Founded in 2006, One Acre Fund equips 5.5 million smallholder farmers to make their farms more productive. Across nine countries that together are home to two-thirds of Africa's farmers, we provide high-quality farm supplies, tree seedlings, accessible credit, modern agronomic training, and a wide range of other agricultural services. On average, this model enables any farmer to increase their income and assets on supported land by more than 35 percent, while permanently improving their resilience. This is all made possible by our team of 9,000+ full-time staff, draw…
 
+### Country Director - Ethiopia — Danish Refugee Council — closes 2027-01-15
+https://reliefweb.int/node/4243514  
+Terms: migration, migration-data, displacement  
+Danish Refugee Council, one of the world’s leading humanitarian NGOs, is currently looking for a highly qualified Country Director for Ethiopia. Danish Refugee Council is a leading protection agency pursuing our mandate to protect and promote durable solutions to displacement-affected populations based on humanitarian principles. In East Africa and the Great Lakes, DRC has operational presence in Ethiopia, Sudan, the Democratic Republic of Congo, Kenya, Somalia, South Sudan, and Uganda. Ethiopia hosts one of Africa’s largest refugee populations, and many Ethiopians are displaced within the cou…
+
+### Application Support Specialist, Digital Workplace Platforms — International Rescue Committee — closes 2027-01-15
+https://reliefweb.int/node/4242866  
+Terms: migration, migration-data, data-me  
+The International Rescue Committee (IRC) responds to the world's worst humanitarian crises, helping to restore health, safety, education, economic wellbeing, and power to people devastated by conflict and disaster. Founded in 1933 at the call of Albert Einstein, the IRC is one of the world's largest international humanitarian non-governmental organizations (INGO), at work in more than 40 countries and 29 U.S. cities helping people to survive, reclaim control of their future and strengthen their communities. A force for humanity, IRC employees deliver lasting impact by restoring safety, dignity…
+
 ### Logistics coordinator (F/M) - Syria — Médecins du Monde — closes 2027-01-15
 https://reliefweb.int/node/4234282  
 Terms: migration, migration-data, data-me  
 Do you want to join a committed, activist-driven organization and take meaningful action for social justice? For over 40 years, Médecins du Monde has been delivering healthcare to the most vulnerable, challenging barriers to access, and driving long-term change in health policies. In France and across nearly 30 countries, our work is built around six core missions: - Sexual and reproductive health and rights (including access to safe abortion) - Migration, exile, human rights and health - Harm reduction - Health and the environment - Healthcare systems - Humanitarian spaces **MdM in Syria** Si…
+
+### ICLA Digital Transformation Coordinator — Norwegian Refugee Council — closes 2027-01-15
+https://reliefweb.int/node/4243666  
+Terms: migration-data, displacement, data-me  
+**What we are looking for** Are you passionate about technology, digital innovation and creating solutions that make a real difference in people's lives? The Norwegian Refugee Council (NRC) is looking for a dynamic, tech-savvy and solutions-oriented ICLA Digital Transformation Coordinator to help drive the expansion and continuous improvement of digital solutions supporting humanitarian assistance across NRC. We are looking for a proactive, analytical and collaborative professional who can confidently navigate both technical environments and humanitarian programme needs. If you enjoy solving c…
+
+### Global Talent Mobility Manager — Habitat for Humanity — closes 2027-01-15
+https://reliefweb.int/node/4243626  
+Terms: migration-data, data-me  
+**Opportunity Type:** Regular **Summary:** Global Mobility Manager: Help us mobilize talent across borders and build a world where everyone has a decent place to live. What if geography were no longer a barrier to connecting exceptional talent with meaningful work? At Habitat for Humanity International (HFHI), our mission extends across borders, cultures, and communities—and so does our workforce. We are seeking a strategic, collaborative, and solutions-oriented Global Mobility Manager to help shape the future of how Habitat attracts, hires, supports, and mobilizes talent around the world. Thi…
+
+### Project Manager, Disaster Risk Reduction Specialist — Miyamoto International — closes 2027-01-15
+https://reliefweb.int/node/4243384  
+Terms: migration-data, data-me  
+**Miyamoto International (“Miyamoto”)** is in business to make the world safer. Miyamoto is a global multi-hazard engineering and disaster risk reduction firm that provides resiliency expertise that sustains industries and safeguards communities across the globe. We are seeking a highly qualified **Project Manager, Disaster Risk Reduction Specialist** based in the Philippines to support the development and operationalization of preparedness and emergency response systems, with a strong focus on disaster management structures, field coordination, and responder support mechanisms. *Please note: …
+
+### Baseline Study in BenaTsemay, Southern Ethiopia Region, Ethiopia — Sign of Hope — closes 2027-01-15
+https://reliefweb.int/node/4243301  
+Terms: migration-data, data-me  
+Hoffnungszeichen | Sign of Hope e.V. (SoH) is announcing **an open tender procedure for consultancy services for a baseline study in Ethiopia**. **Background and Organisational Setting** SoH is a Christian motivated organisation for Human Rights, Humanitarian Assistance and Development Cooperation. From its base in Constance, Germany, SoH is committed to helping those in distress and exploited people worldwide. This baseline study is commissioned, prior to project implementation, under the German Federal Ministry for Economic Cooperation and Development (BMZ) budget for development projects ru…
+
+### South Sudan Research and M&E Field Manager — STOOS CONSULTING — closes 2027-01-15
+https://reliefweb.int/node/4243111  
+Terms: migration-data, displacement, data-me  
+**Introduction** **STOOS Consulting** supports humanitarian and development organizations through research, monitoring and evaluation (M&E), third-party monitoring and capacity building. We are seeking a **Research and M&E Field Manager based in South Sudan**. **Position Overview** In this **project-based consultancy**, you will work with STOOS project managers, research leads and data analysts to coordinate fieldwork across states and counties in South Sudan. **Role Purpose** You will lead field teams from planning to data submission, ensuring that they follow the agreed sampling plan, protec…
+
+### AI Enablement Partner for the WAZZII Service Navigation Platform — Girl Effect — closes 2027-01-15
+https://reliefweb.int/node/4242803  
+Terms: migration-data, data-me  
+**Request for Proposal** **AI Enablement Partner for the WAZZII Service Navigation Platform** **Open Competitive Tender – Kenya** **Girl Effect** **Issue Date: 14 December 2026** **Procurement Summary** **Item Details** RFP Title AI Enablement Partner for the WAZZII Service Navigation Platform Procurement Method Open competitive tender Assignment Structure Lot 1: Girl-facing conversational AI; Lot 2: AI tools for the human help desk Primary Market Kenya Contract Period From contract signature to approximately November 2028 Reporting To Product and Delivery Lead Clarification Deadline 4 January…
 
 ### Deputy Director - Palestine — International NGO Safety Organisation — closes 2027-01-15
 https://reliefweb.int/node/4242588  
@@ -4339,20 +4517,45 @@ https://reliefweb.int/node/4242036
 Terms: migration-data, data-me  
 **The Italian Agency for Development Cooperation (AICS) – Nairobi Regional Office** intends to establish a dedicated roster of organizations and/or companies for potential future tenders and direct awards for Third-Party Monitoring (TPM) and Auditing services of AICS humanitarian interventions in the **Democratic Republic of the Congo (DRC).** This Call for Expression of Interest (EOI) also serves as a market survey: candidates will be assessed on a yes/no basis regarding their general, technical and financial eligibility, with no ranking or scoring. The DRC roster has no fixed expiry date and…
 
-### Education Technical Assistance Lead, Syria Education Programme III — Concern Worldwide — closes 2027-01-15
-https://reliefweb.int/node/4241402  
-Terms: migration-data, data-me  
-Established in 1968, Concern Worldwide is an international, humanitarian, non-governmental organisation dedicated to the elimination of extreme poverty and the reduction of human suffering, primarily in fragile countries. Our Vision is a world where all people live in peace and prosperity and are treated equally, with dignity and respect. Informed by the priorities of affected communities, we go where the needs are greatest, and work to save lives, protect and develop livelihoods, support recovery and build long-term resilience To advance our mission and ensure high quality, impactful work, we…
+### Regional Safeguarding Advisor, United States — International Rescue Committee — closes 2027-01-15
+https://reliefweb.int/node/4242868  
+Terms: displacement, data-me  
+The International Rescue Committee (IRC) responds to the world's worst humanitarian crises, helping to restore health, safety, education, economic wellbeing, and power to people devastated by conflict and disaster. Founded in 1933 at the call of Albert Einstein, the IRC is one of the world's largest international humanitarian non-governmental organizations (INGO), at work in more than 40 countries and 29 U.S. cities helping people to survive, reclaim control of their future and strengthen their communities. A force for humanity, IRC employees deliver lasting impact by restoring safety, dignity…
 
 ### SOUTH SUDAN - COUNTRY DIRECTOR (M/F) - JUBA — Solidarités International — closes 2027-01-15
 https://reliefweb.int/node/4238214  
 Terms: displacement, data-me  
 ## About us **Desired start date:** 15/02/27 **Duration of the mission:** 12 months **Location:** Juba, South Sudan **SOLIDARITES INTERNATIONAL (SI)** is an international humanitarian aid association which, since more than 40 years, has been providing assistance to populations affected by armed conflicts and natural disasters by meeting their basic needs for food, water and shelter. Particularly committed to the fight against diseases linked to unsafe water, the leading cause of death in the world, SI's interventions provide expertise in the field of access to drinking water, sanitation and hy…
 
+### ASSISTANTE OU ASSISTANT DÉVELOPPEUR.SE - FRANCE — Action contre la Faim France — closes 2027-01-15
+https://reliefweb.int/node/4243148  
+Terms: data-me  
+About : Action contre la Faim Créée en 1979, Action contre la Faim est une organisation non gouvernementale internationale qui lutte contre la faim dans le monde. Sa charte des principes humanitaires - indépendance, neutralité, non-discrimination, accès libre et direct aux victimes, professionnalisme, transparence - fonde son identité depuis 45 ans. Sa mission est de sauver des vies en éliminant la faim par la prévention, la détection et le traitement de la sous-nutrition, en particulier pendant et après les situations d'urgence liées aux conflits et aux catastrophes naturelles. Action contre …
+
+### ASSISTANT.E UNITÉ DE PRÉPARATION ET DE RÉPONSES AUX URGENCES - FRANCE — Action contre la Faim France — closes 2027-01-15
+https://reliefweb.int/node/4243092  
+Terms: data-me  
+About : Action contre la Faim Créée en 1979, Action contre la Faim est une organisation non gouvernementale internationale qui lutte contre la faim dans le monde. Sa charte des principes humanitaires - indépendance, neutralité, non-discrimination, accès libre et direct aux victimes, professionnalisme, transparence - fonde son identité depuis 45 ans. Sa mission est de sauver des vies en éliminant la faim par la prévention, la détection et le traitement de la sous-nutrition, en particulier pendant et après les situations d'urgence liées aux conflits et aux catastrophes naturelles. Action contre …
+
+### Invitation to Tender - Provision of Office Premises — Christian Blind Mission — closes 2027-01-15
+https://reliefweb.int/node/4242971  
+Terms: data-me  
+**CBM Christoffel-Blindenmission Christian Blind Mission e.V** is an international Christian disability and inclusive development organization whose primary purpose is to improve quality of life of the world’s poorest persons with disabilities and those at risk of disability, who live in the most disadvantaged societies. **CBM i**nvites bids from eligible Tenderers for the provision of office premises for CBM e.V. Kenya Country Office. **Reference No. Description** CBM/KEN/OS/001/2026 Provision of Office Premises for CBM e.V Kenya Country Office For more information, please refer to the detail…
+
+### CPS Professional in Capacity Development and Peacebuilding (m/f/x) in Sierra Leone — Dienste in Übersee — closes 2027-01-15
+https://reliefweb.int/node/4242801  
+Terms: data-me  
+## Background and Partner Organisation The Civil Peace Service (CPS) is a programme for the prevention of violence and the promotion of peace in crisis and conflict regions. As a seconded professional with the CPS, you will be committed to partner organisations that are advocating for social justice, peace and the protection of human rights on the ground. The organisations are part of a national network of peace organisations and unite their efforts for sustainable and impactful social transformation. The Council of Churches in Sierra Leone (CCSL) is recognized as a key civil society actor in …
+
 ### Insurance Legal Advisor — Médecins Sans Frontières — closes 2027-01-15
 https://reliefweb.int/node/4242624  
 Terms: data-me  
 **Location:** Any MSF office\* **Contract:** Permanent contract at 100% **Starting date:** ASAP **Deadline to apply:** 15th of January 2027 **Compensation and Benefits:** MSF practice is to offer the compensation and benefits package in line with the MSF entity offering the contract *\*By default, the successful candidate will be offered a contract in the MSF office, able to issue a contract, of their country of residence at the time of application. If no MSF office exists in their country of residence, the successful candidate will be expected to relocate to a country where an MSF office can …
+
+### Director, Technical Assistance & Innovation — Habitat for Humanity — closes 2027-01-15
+https://reliefweb.int/node/4240788  
+Terms: data-me  
+**Opportunity Type:** Regular **Summary:** About the MicroBuild Initiative: The MicroBuild Initiative is a cornerstone of Habitat’s impact strategy over the next decade. The MicroBuild Initiative builds on the success of MicroBuild Fund 1, which leveraged $100 million to catalyze more than $1.2 billion in affordable housing finance for almost 240,000 families across 33 countries since 2012. As part of the MicroBuild Initiative, the second fund is expected to be significantly larger — in the range of $300 million to $500 million. Alongside the Fund, the initiative will be comprised of the Impac…
 
 ### SYRIA - Field Coordinator - (M/F) - Aleppo — Solidarités International — closes 2027-01-15
 https://reliefweb.int/node/4239283  
@@ -4363,6 +4566,71 @@ Terms: data-me
 https://reliefweb.int/node/4230922  
 Terms: data-me  
 ## **Contrat à durée déterminée : 6 mois à compter du 22/03/2027** ## **PUI aux quatre coins du monde** **Forte de ses 40 années d’expérience, Première Urgence Internationale :** - Vient en aide à près de **6** millions de bénéficiaires - Avec un budget de plus de **100** millions € par an - Répartis dans **22** pays, sur **5** continents Grâce à l’implication et l’engagement de : - Plus de **2000** collaborateurs nationaux - Environ **200** expatriés de 45 nationalités différentes - Et **90** salariés au siège PUI œuvre dans 10 secteurs d’intervention et se distingue par la mise en place d’un…
+
+### Change & Adoption Manager – Microsoft 365 — International Rescue Committee — closes 2027-01-16
+https://reliefweb.int/node/4243001  
+Terms: migration, migration-data  
+The International Rescue Committee (IRC) responds to the world's worst humanitarian crises, helping to restore health, safety, education, economic wellbeing, and power to people devastated by conflict and disaster. Founded in 1933 at the call of Albert Einstein, the IRC is one of the world's largest international humanitarian non-governmental organizations (INGO), at work in more than 40 countries and 29 U.S. cities helping people to survive, reclaim control of their future and strengthen their communities. A force for humanity, IRC employees deliver lasting impact by restoring safety, dignity…
+
+### Country Finance Manager Lebanon — WeWorld — closes 2027-01-16
+https://reliefweb.int/node/4243245  
+Terms: migration-data, displacement, data-me  
+**Position**: Country Finance Manager Lebanon **Location**: Beirut, Lebanon **Reporting Relationship**: Country Representative (Line Management) and Regional Finance Manager (Functional Management) **Family Duty Station**: NO **Starting date**: ASAP **Application deadline**: 16/01/2027 **Working Context** WeWorld has been working in Lebanon since 2006 and is currently supporting vulnerable refugee, IDP and host community populations through WASH, Food Security and Livelihoods, Local Economic Development, Education and Social Cohesion in Bekaa, Baalbek-Hermel, Akkar, Saida and Beirut. Our inter…
+
+### CHARGÉE OU CHARGÉ DE RESSOURCES HUMAINES-SUPPORT - FRANCE H/F — Action contre la Faim France — closes 2027-01-16
+https://reliefweb.int/node/4243399  
+Terms: data-me  
+About : Action contre la Faim Créée en 1979, Action contre la Faim est une organisation non gouvernementale internationale qui lutte contre la faim dans le monde. Sa charte des principes humanitaires - indépendance, neutralité, non-discrimination, accès libre et direct aux victimes, professionnalisme, transparence - fonde son identité depuis 45 ans. Sa mission est de sauver des vies en éliminant la faim par la prévention, la détection et le traitement de la sous-nutrition, en particulier pendant et après les situations d'urgence liées aux conflits et aux catastrophes naturelles. Action contre …
+
+### RESPONSABLE PROGRAMME NUTRITION ET SANTÉ - RCA — Action contre la Faim France — closes 2027-01-16
+https://reliefweb.int/node/4243262  
+Terms: data-me  
+About : Action contre la Faim Créée en 1979, Action contre la Faim est une organisation non gouvernementale internationale qui lutte contre la faim dans le monde. Sa charte des principes humanitaires - indépendance, neutralité, non-discrimination, accès libre et direct aux victimes, professionnalisme, transparence - fonde son identité depuis 45 ans. Sa mission est de sauver des vies en éliminant la faim par la prévention, la détection et le traitement de la sous-nutrition, en particulier pendant et après les situations d'urgence liées aux conflits et aux catastrophes naturelles. Action contre …
+
+### Deputy Director of Programs — International Rescue Committee — closes 2027-01-16
+https://reliefweb.int/node/4243104  
+Terms: data-me  
+The International Rescue Committee (IRC) responds to the world's worst humanitarian crises, helping to restore health, safety, education, economic wellbeing, and power to people devastated by conflict and disaster. Founded in 1933 at the call of Albert Einstein, the IRC is one of the world's largest international humanitarian non-governmental organizations (INGO), at work in more than 40 countries and 29 U.S. cities helping people to survive, reclaim control of their future and strengthen their communities. A force for humanity, IRC employees deliver lasting impact by restoring safety, dignity…
+
+### CPS Professional for Conflict Transfomation and Community Peacebuilding (f/m/x) in Mexico — Dienste in Übersee — closes 2027-01-16
+https://reliefweb.int/node/4243035  
+Terms: data-me  
+## Background and Partner Organisation The [Civil Peace Service (CPS)](https://www.ziviler-friedensdienst.org/en) is a programme for the prevention of violence and the promotion of peace in crisis and conflict regions. As a seconded professional with the CPS, you will be committed to partner organisations that are advocating for social justice, peace and the protection of human rights on the ground. The organisations are part of a national network of peace organisations and unite their efforts for sustainable and impactful social transformation. An important local partner of the CPS programme …
+
+### Director of Training - HQ — International NGO Safety Organisation — closes 2027-01-17
+https://reliefweb.int/node/4243551  
+Terms: migration-data, data-me  
+**About INSO** Founded in 2011, the International NGO Safety Organisation (INSO) is an international non-governmental organisation that supports humanitarian aid workers by establishing safety coordination platforms in insecure contexts. INSO provides registered NGOs with a range of free [services](https://ngosafety.org/what-we-do/), including real-time incident tracking, analytical reports, safety-related data and mapping, crisis management support, staff orientations and training. INSO works in 26 of the world’s most insecure countries, with its headquarters in The Hague, the international c…
+
+### FINANCE OFFICER - ACCOUNTANT, ICTJ BRUSSELS — International Center for Transitional Justice — closes 2027-01-17
+https://reliefweb.int/node/4243371  
+Terms: migration-data, data-me  
+ICTJ seeks a Finance Officer with a background in accounting, and experience in administrative and financial management to ensure the proper and efficient financial management of the office and its different projects, in accordance with ICTJ policies and procedures, Belgian legal and tax requirements, and the requirements of various donors. This position is based in Belgium. The Finance Officer – Accountant will report to ICTJ’s Global Director of Finance. ***RESPONSIBILITIES*** Under the supervision and guidance of the Global Director of Finance, and in coordination with ICTJ´s Head of Office…
+
+### Evaluation of programme and local implementing partner organisation in Rwanda — Norwegian Nurses Organisation — closes 2027-01-17
+https://reliefweb.int/node/4243289  
+Terms: migration-data, data-me  
+Evaluation of the programme “**Close the gap: Sufficient, Competent and Motivated Nurses and Midwives”** (GLO-0759 RAF-23/0074) and its local partner **Rwanda Nurses and Midwives Union (RNMU)** in **Rwanda**. The current programme agreement and plan started in 2024 and ends on 31 December 2028. The evaluation will examine progress and organisational development during **2024–2027** and provide practical recommendations for the remaining programme period and the transition beyond the current agreement. This ToR sets out the expectations for the evaluation process, methods, deliverables and proc…
+
+### Economy Recovery and Development (ERD) Coordinator — International Rescue Committee — closes 2027-01-17
+https://reliefweb.int/node/4243235  
+Terms: migration-data, data-me  
+The International Rescue Committee (IRC) responds to the world's worst humanitarian crises, helping to restore health, safety, education, economic wellbeing, and power to people devastated by conflict and disaster. Founded in 1933 at the call of Albert Einstein, the IRC is one of the world's largest international humanitarian non-governmental organizations (INGO), at work in more than 40 countries and 29 U.S. cities helping people to survive, reclaim control of their future and strengthen their communities. A force for humanity, IRC employees deliver lasting impact by restoring safety, dignity…
+
+### Deputy Director of Operations — International Rescue Committee — closes 2027-01-17
+https://reliefweb.int/node/4243214  
+Terms: migration-data, data-me  
+The International Rescue Committee (IRC) responds to the world's worst humanitarian crises, helping to restore health, safety, education, economic wellbeing, and power to people devastated by conflict and disaster. Founded in 1933 at the call of Albert Einstein, the IRC is one of the world's largest international humanitarian non-governmental organizations (INGO), at work in more than 40 countries and 29 U.S. cities helping people to survive, reclaim control of their future and strengthen their communities. A force for humanity, IRC employees deliver lasting impact by restoring safety, dignity…
+
+### Armed Violence Reduction Specialist, Sudan (M/F/X) — Humanity & Inclusion — closes 2027-01-17
+https://reliefweb.int/node/4243213  
+Terms: migration-data, data-me  
+**Place:** Khartoum, Sudan **Starting date:** 01/02/2027 **Duration of contract:** 6 months with renewal depending on funding **AS URGENT RECRUITMENT: Application review on a Rolling Basis: Due to the urgency of this recruitment, we encourage interested candidates to submit their applications as soon as possible. We will be reviewing applications on an ongoing basis.** **We need you to support our field teams in deploying this massive emergency response. Your help can make a difference. Join us!** **HI Sudan Program:** Volume: approx. 7 million planned for 2027 Donors; ECHO, CDCS, SHF, GFFO, U…
+
+### Senior Credit and Risk Manager — Near East Foundation — closes 2027-01-17
+https://reliefweb.int/node/4242956  
+Terms: migration-data, data-me  
+**Title:** Senior Credit and Risk Manager **Department / Unit:** Programs and Impact (Enterprise Financing) **Location:** Amman, Jordan, or any NEF headquarters hub in London (UK) or Brussels (BE), subject to the right to work in that location. **Reports to:** Chief Program and Impact Officer **Contract type:** Full-time **Travel:** Regular travel to countries of operation ## **About NEF** Since 1915, NEF has supported community-led economic and social development in the Middle East, Africa, and the Caucasus. As a non-profit international development organisation, NEF draws on local teams, exp…
 
 ### Team Leader – Planning, Monitoring, Evaluation and Learning (PMEL) — Pacific Community — closes 2027-01-17
 https://reliefweb.int/node/4242726  
@@ -4404,6 +4672,16 @@ https://reliefweb.int/node/4196274
 Terms: migration-data, displacement, data-me  
 **Background:** The Cash & Market Systems Specialist position holder is responsible for leading the design, development and implementation of programmes using market based approach, including cash and voucher assistance (CVA). The post holder will support the institutionalization of market-based approaches in Mozambique, within Rapid Response Mechanism Consortium (RRM-Mozambique). The RRM Consortium, despite the challenging cash policy context, has a high ambition level in promoting ethical, effective, efficient, and large-scale market-based programming, either separately (through a ‘basic nee…
 
+### COL_ITB_NDS_Material Hidraulico WASH_20261217 — Danish Refugee Council — closes 2027-01-17
+https://reliefweb.int/node/4243374  
+Terms: data-me  
+El Consejo Danés para los Refugiados – DRC Programa Colombia ha recibido una subvención para la ejecución de la operación de ayuda humanitaria en Colombia, y como parte de sus servicios de soporte para garantizar los objetivos de su misión, busca propuestas de un proponente para el suministro de material hidráulico requerido para la construcción de los acueductos rurales de las comunidades de Llanos de Bolívar, San Juancito, Mesones, Las Américas y Río Santo, ubicadas en el municipio de Teorama, departamento de Norte de Santander, DRC le solicita presentar su propuesta técnica y financiera a l…
+
+### Consultancy: Creative Brief-Bringing older people's experiences of climate and humanitarian crises to life — HelpAge International — closes 2027-01-17
+https://reliefweb.int/node/4243312  
+Terms: data-me  
+## **Background** HelpAge International is a global network of organisations promoting the rights of older people to live dignified, healthy and secure lives. In 2026, HelpAge and its partners researched how ageism, ableism and sexism affect older people in Somalia and Zimbabwe during climate-related disasters, disaster preparedness and humanitarian response. Older people are often left out of information, services, assistance and decisions that affect their lives. The research will be published as several reports. As part of the research we also gathered first-hand testimony from older people…
+
 ### Tok Pasifika Project Adviser — Pacific Community — closes 2027-01-17
 https://reliefweb.int/node/4237645  
 Terms: data-me  
@@ -4419,20 +4697,50 @@ https://reliefweb.int/node/4235942
 Terms: data-me  
 ## **About One Acre Fund** Founded in 2006, One Acre Fund equips 5.5 million smallholder farmers to make their farms more productive. Across nine countries that together are home to two-thirds of Africa's farmers, we provide high-quality farm supplies, tree seedlings, accessible credit, modern agronomic training, and a wide range of other agricultural services. On average, this model enables any farmer to increase their income and assets on supported land by more than 35 percent, while permanently improving their resilience. This is all made possible by our team of 9,000+ full-time staff, draw…
 
+### Consultancy Services to Raise Company Staff Awareness on the Inclusion of Persons with Disabilities in the Workplace — European Committee for Agricultural Training — closes 2027-01-18
+https://reliefweb.int/node/4243331  
+Terms: migration-data, data-me  
+## **The full Request for Proposals (RFP) document is available at the following link:** [https://bit.ly/4lT76qy](https://bit.ly/4lT76qy) ## About the Organisation CEFA (The European Committee for Training and Agriculture) is an Italian Non-Governmental Organization established in 1972 and active in 10 countries in Africa, Latin America and Eastern Europe. CEFA’s medium- and long-term interventions in the agricultural, environmental and human rights sectors are focused on the sustainable development of communities, achieved by involving local counterparts and by promoting the active participat…
+
+### Finance Manager (United States) — CIVICUS — closes 2027-01-18
+https://reliefweb.int/node/4242906  
+Terms: migration-data, data-me  
+**About CIVICUS** CIVICUS exists to defend people power. As a growing global alliance of over 17,000 members in over 180 countries, we work together to monitor violations of basic civic freedoms, call out the perpetrators of violations and strengthen the power of people to organise by supporting a more accountable, effective and innovative civil society. We strive to promote excluded voices, especially from the global south. **About the Role** The Finance Manager (US) is a strategic business partner responsible for supporting the effective financial management, compliance, and sustainability o…
+
 ### ITT FY27-0230 Background Screening and Digital Right to Work — Plan International — closes 2027-01-18
 https://reliefweb.int/node/4240575  
 Terms: migration-data, data-me  
 Plan International is an independent development and humanitarian organisation that advances children’s rights and equality for girls. We believe in the power and potential of every child but know this is often suppressed by poverty, violence, exclusion and discrimination. And it is girls who are most affected. Working together with children, young people, supporters and partners, we strive for a just world, tackling the root causes of the challenges girls and vulnerable children face. We support children’s rights from birth until they reach adulthood and we enable children to prepare for and …
+
+### Global Head Programme Implementation Support — Christian Blind Mission — closes 2027-01-18
+https://reliefweb.int/node/4242811  
+Terms: data-me  
+## **About CBM** CBM (registered as CBM Christoffel-Blindenmission Christian Blind Mission e.V.) is an international development organisation committed to improving the quality of life of persons with disabilities in the persons communities of the world. Based on our Christian values and more than 100 years of professional expertise, we address poverty as a cause and a consequence of disability. We work in partnership to create an inclusive society for all. **About the role:** We are looking for an experienced and strategic leader to join CBM as Global Head of Programme Implementation Support.…
 
 ### Human-AI Collaboration Designer — Habitat for Humanity — closes 2027-01-18
 https://reliefweb.int/node/4238574  
 Terms: data-me  
 **Opportunity Type:** Regular **Summary:** Habitat for Humanity International works toward a world where everyone has a decent place to live. Achieving that vision requires both direct support to families and changes in the housing systems that shape whether low-income households can access affordable, appropriate, and resilient housing. Within Habitat, the Terwilliger Center for Innovation in Shelter (TCIS) leads market systems and innovation efforts that influence private-sector, public-sector, and civil-society actors to improve housing outcomes at scale. TCIS identifies constraints within …
 
+### National Evaluation Team for the Endline Evaluation of the Rural Women Cultivating Change (RWCC) Project — Seed Change — closes 2027-01-20
+https://reliefweb.int/node/4243350  
+Terms: migration-data, data-me  
+## **Summary of the assignment** SeedChange seeks to engage a national evaluation team in Ethiopia, Kenya, and Tanzania to conduct the country-level endline evaluation of the Rural Women Cultivating Change (RWCC) project. The evaluation team will collect and analyse quantitative and qualitative data, validate findings with project participants, implementing partners and other stakeholders, and produce a country evaluation report and accompanying datasets. The evaluation will be conducted concurrently in the three project countries (Ethiopia, Kenya and Tanzania), with a separate national evalua…
+
 ### Rwanda District Senior Supervisor (Fixed-Term) — One Acre Fund — closes 2027-01-20
 https://reliefweb.int/node/4236107  
 Terms: migration-data, data-me  
 ## About One Acre Fund Founded in 2006, One Acre Fund equips 5.5 million smallholder farmers to make their farms more productive. Across nine countries that together are home to two-thirds of Africa's farmers, we provide high-quality farm supplies, tree seedlings, accessible credit, modern agronomic training, and a wide range of other agricultural services. On average, this model enables any farmer to increase their income and assets on supported land by more than 35 percent, while permanently improving their resilience. This is all made possible by our team of 9,000+ full-time staff, drawn fr…
+
+### Tax Site Specialist — International Rescue Committee — closes 2027-01-21
+https://reliefweb.int/node/4243893  
+Terms: migration-data, data-me  
+The International Rescue Committee (IRC) responds to the world's worst humanitarian crises, helping to restore health, safety, education, economic wellbeing, and power to people devastated by conflict and disaster. Founded in 1933 at the call of Albert Einstein, the IRC is one of the world's largest international humanitarian non-governmental organizations (INGO), at work in more than 40 countries and 29 U.S. cities helping people to survive, reclaim control of their future and strengthen their communities. A force for humanity, IRC employees deliver lasting impact by restoring safety, dignity…
+
+### Syria : Economic Opportunities Technical Coordinator – Damascus — Agency for Technical Cooperation and Development — closes 2027-01-21
+https://reliefweb.int/node/4228694  
+Terms: displacement  
+**Fixed term | 6 months | ASAP** ## Acted ***Who we are*** Acted works with 19 million people across 43 countries at the intersection of humanitarian, development, climate and environmental programming. We draw on deep contextual knowledge and embrace emerging technologies to save lives, alleviate suffering, and protect and restore our planet. Working in collaboration with a growing ecosystem of local, national and international partners, we pursue one shared objective: a 3Zero World – Zero Exclusion, Zero Carbon and Zero Poverty. ***Who we are looking for*** You bring the core competencies re…
 
 ### Malawi Case Investigation & Compliance Specialist (Fixed-Term) — One Acre Fund — closes 2027-01-22
 https://reliefweb.int/node/4242447  
@@ -4443,6 +4751,16 @@ Terms: migration-data, data-me
 https://reliefweb.int/node/4242847  
 Terms: migration, migration-data  
 ## Join us in Creating an Inclusive World! **Position Title**: ICS Administrator – Endpoint Management **Location**: Bangladesh, Nepal, Laos, Indonesia or Philippines **Reports to**: Global Head of IT & Communication Systems (ICS) **Application Deadline**: This vacancy will remain open until a suitable candidate has been found **Contract Type**: Permanent contract, full-time (100% FTE) ## ? About CBM Global CBM Global works alongside people with disabilities in low- and middle-income countries to fight poverty and exclusion and transform lives. Check out our [website](https://cbm-global.org/) …
+
+### Fisheries Scientist (Age-Based Fisheries Science) — Pacific Community — closes 2027-01-24
+https://reliefweb.int/node/4243152  
+Terms: migration-data, data-me  
+**Description** The **Pacific Community** (SPC) is the principal scientific and technical organisation in the Pacific region, supporting development since 1947. We are an international development organisation owned and governed by our 27 country and territory members. In pursuit of sustainable development to benefit Pacific people, our unique organisation works across more than 25 sectors. We are known for our knowledge and innovation in such areas as fisheries science, public health surveillance, geoscience, and conservation of plant genetic resources for food and agriculture. The **Fisherie…
+
+### Statistics Governance Adviser — Pacific Community — closes 2027-01-24
+https://reliefweb.int/node/4243149  
+Terms: migration-data, data-me  
+**Description** The **Pacific Community** (SPC) is the principal scientific and technical organisation in the Pacific region, supporting development since 1947. We are an international development organisation owned and governed by our 27 country and territory members. In pursuit of sustainable development to benefit Pacific people, our unique organisation works across more than 25 sectors. We are known for our knowledge and innovation in such areas as fisheries science, public health surveillance, geoscience, and conservation of plant genetic resources for food and agriculture. The **Statisti…
 
 ### Pacific Island Fisheries Professional (ECo) — Pacific Community — closes 2027-01-24
 https://reliefweb.int/node/4242317  
@@ -4458,6 +4776,11 @@ Terms: migration-data, data-me
 https://reliefweb.int/node/4241672  
 Terms: migration-data, data-me  
 **Description** The **Pacific Community** (SPC) is the principal scientific and technical organisation in the Pacific region, supporting development since 1947. We are an international development organisation owned and governed by our 27 country and territory members. In pursuit of sustainable development to benefit Pacific people, our unique organisation works across more than 25 sectors. We are known for our knowledge and innovation in such areas as fisheries science, public health surveillance, geoscience, and conservation of plant genetic resources for food and agriculture. The **Fisherie…
+
+### COLOMBIA - CONVOCATORIA PARA EL APOYO FINANCIERO A DOS PROYECTOS DE INVESTIGACIÓN EN ASUNTOS AMBIENTALES CON ENFOQUE DE GÉNERO EN LA AMAZONÍA — COOPI - Cooperazione Internazionale — closes 2027-01-24
+https://reliefweb.int/node/4243593  
+Terms: data-me  
+**Comunicación oficial** Desde el Programa Amazonia+, financiado por la Unión Europea e implementado por la Agencia Italiana de Cooperación para el Desarrollo AICS, FIAP Cooperación Española, y Expertise France EF, se ha seleccionado un consorcio de socios implementadores de apoyo para AICS, liderado por COOPI – Cooperazione Internazionale, junto a la Universidad Nacional Abierta y a distancia -UNAD - (Colombia) y la Universidad San Francisco de Quito - USFQ - (Ecuador). En este contexto se lanza la presente convocatoria correspondiente a los **Términos de Referencia para el apoyo financiero a…
 
 ### Medical coordinator (F/M) - Sudan — Médecins du Monde — closes 2027-01-26
 https://reliefweb.int/node/4235576  
@@ -4494,6 +4817,11 @@ https://reliefweb.int/node/4236977
 Terms: displacement, data-me  
 ## About us **Desired start date: 15/01/2027** **Duration of the mission: 12 months** **Location : Juba** **SOLIDARITES INTERNATIONAL (SI)** is an international humanitarian aid association which, since more than 40 years, has been providing assistance to populations affected by armed conflicts and natural disasters by meeting their basic needs for food, water and shelter. Particularly committed to the fight against diseases linked to unsafe water, the leading cause of death in the world, SI's interventions provide expertise in the field of access to drinking water, sanitation and hygiene prom…
 
+### Gerente Regional convenio AECID Escuelas Seguras en El Salvador — Plan International — closes 2027-01-28
+https://reliefweb.int/node/4243526  
+Terms: data-me  
+**Plan International España** busca una persona para coordinar la ejecución técnica y de calidad de un Convenio humanitario regional financiado por la AECID, de 48 meses de duración, **en Guatemala, Honduras y El Salvador**. El Convenio trabaja con escuelas y comunidades, con un enfoque de género transformador, en cuatro ámbitos:• Educación en emergencias • Protección de la infancia en emergencias • Prevención de la violencia de género en el entorno escolar • Reducción del riesgo de desastres El Convenio se ejecuta bajo la dirección de Plan International España y la Oficina Regional de Plan In…
+
 ### SUDAN - FIELD COORDINATOR (M/F) - TAWILA — Solidarités International — closes 2027-01-28
 https://reliefweb.int/node/4237539  
 Terms: data-me  
@@ -4519,11 +4847,6 @@ https://reliefweb.int/node/4236262
 Terms: migration, migration-data, data-me  
 Do you want to join a committed, activist-driven organization and take meaningful action for social justice? For over 40 years, Médecins du Monde has been delivering healthcare to the most vulnerable, challenging barriers to access, and driving long-term change in health policies. In France and across nearly 30 countries, our work is built around six core missions: - Sexual and reproductive health and rights (including access to safe abortion) - Migration, exile, human rights and health - Harm reduction - Health and the environment - Healthcare systems - Humanitarian spaces **MdM in Yemen** Ye…
 
-### Deputy general coordinator in charge of programs (F/M) - Yemen — Médecins du Monde — closes 2027-01-29
-https://reliefweb.int/node/4236257  
-Terms: migration, migration-data, data-me  
-Do you want to join a committed, activist-driven organization and take meaningful action for social justice? For over 40 years, Médecins du Monde has been delivering healthcare to the most vulnerable, challenging barriers to access, and driving long-term change in health policies. In France and across nearly 30 countries, our work is built around six core missions: - Sexual and reproductive health and rights (including access to safe abortion) - Migration, exile, human rights and health - Harm reduction - Health and the environment - Healthcare systems - Humanitarian spaces **MdM in Yemen** Ye…
-
 ### Senior Director, Finance, Grants, and Compliance — Partners in Health — closes 2027-01-29
 https://reliefweb.int/node/4242659  
 Terms: migration-data, data-me  
@@ -4538,6 +4861,11 @@ Terms: migration, migration-data, data-me
 https://reliefweb.int/node/4240028  
 Terms: migration-data, data-me  
 **The Organization** ***About Corus:*** Corus International is the parent of a family of world-class social impact organizations that collaborate in the world's most vulnerable communities to deliver holistic and sustainable solutions to the interconnected challenges of poverty, access to healthcare, and climate change. Corus combines more than 150 years of experience from its nonprofit and for-profit affiliates - IMA World Health, Lutheran World Relief, CGA Technologies, Ground Up Investing, and LWR Farmers Market - to develop rural economies, eliminate extreme poverty, expand access to quali…
+
+### COATnet 2027 Action-oriented Research “Capitalising on Grassroots Knowledge and Data: Emerging Trends, Forms and Experiences of Human Trafficking ” — Caritas — closes 2027-01-31
+https://reliefweb.int/node/4243055  
+Terms: migration, migration-data, data-me  
+**COATnet (Christian Organisations Against Trafficking Network)** is seeking a **Research Consultant** for a **fully remote assignment running from the beginning of 2027 to the end of 2027**. The consultant will conduct an action-oriented research study on contemporary manifestations of human trafficking, with a specific emphasis on grassroots realities and survivor-informed perspectives in the countries where COATnet members operate (see below). The study will critically analyse the diverse and evolving forms of trafficking as they are experienced and identified at the community level, with p…
 
 ### Workday Integrations and Security Analyst — International Rescue Committee — closes 2027-01-31
 https://reliefweb.int/node/4240565  
@@ -4558,6 +4886,16 @@ Terms: migration, migration-data, displacement, data-me
 https://reliefweb.int/node/4236817  
 Terms: migration, migration-data, displacement, data-me  
 The International Rescue Committee (IRC) responds to the world’s worst humanitarian crises and helps people to survive and rebuild their lives. Founded in 1933 at the request of Albert Einstein, the IRC offers lifesaving care and life-changing assistance to refugees made to flee from war or disaster. At work today in over 40 countries and 28 U.S. cities, we restore safety, dignity and hope to millions who are uprooted and struggling to endure. The IRC leads the way from harm to home. This position sits within Marketing Technology, the team that builds and runs the systems IRC uses to raise fun…
+
+### Compliance and Finance Advisor — People in Need — closes 2027-01-31
+https://reliefweb.int/node/4243506  
+Terms: migration-data, data-me  
+**Contract Length:** 1 year with the possibility of extension **Country Programme**: Ethiopia **Base**: Addis Ababa, Ethiopia **Line Manager**: Country Director for Ethiopia ***People in Need (PIN)** is an international, non-profit organisation providing humanitarian assistance and development cooperation worldwide. PIN adopts a triple nexus approach, linking humanitarian, development and resilience programming, with a strong focus on systems strengthening, locally led action and support to civil society.* ## ***About the Ethiopia Programme of People in Need*** *Present in Ethiopia since 2003,…
+
+### Head of AI and Technology for HQ, based in Geneva — IMPACT Initiatives — closes 2027-01-31
+https://reliefweb.int/node/4243130  
+Terms: migration-data, data-me  
+## **PURPOSE** The Head of AI and Technology provides strategic leadership for IMPACT's AI adoption and digital transformation. As a member of the Senior Leadership Team, the Head of AI and Technology leads the AI Implementation Plan and the IT and digital function, and coordinates adoption across HQ and country teams. Few organisations sit as close to the evidence base of humanitarian action. Through REACH and its other initiatives, IMPACT produces the data and analysis that aid actors rely on to decide where assistance goes, who receives it, and how it is delivered. Getting AI right can have…
 
 ### Regional Sustainable Commodities Coordinator — Wildlife Conservation Society — closes 2027-01-31
 https://reliefweb.int/node/4242387  
@@ -4789,6 +5127,11 @@ https://reliefweb.int/node/4232577
 Terms: migration-data, displacement, data-me  
 **Fixed term contract: 12 months from 15/03/2017** **PUI all around the world** **With its 40 years of experience, Première Urgence Internationale :** - Supports close to **6** millions beneficiaries - With more than **100** millions € yearly budget - Present in **22** countries, on **5** continents Thanks to the work and commitment of : - More than **2000** national staffs - Around **200** expatriates from 45 different nationalities - And **90** employees at HQ PUI works in 10 areas of intervention and distinguishes itself by the implementation of an integrated approach in its response. This …
 
+### Programme Coordinator - Chișinău, MOLDOVA (H/F/X) — Croix-Rouge Française — closes 2027-01-31
+https://reliefweb.int/node/4243831  
+Terms: displacement  
+**Working environment:** The French Red Cross (FRC) has been active in Moldova since 2022 through its delegation office located in Romania, within the frame of its regional response to the Ukrainian crisis impacting the neighbouring countries. Until recently the FRC focused its support to the Moldovan Red Cross Society (MRCS) on the strengthening of First Aid activities, including commercial First Aid, mobilising neighbouring technical expertise from both the Romanian and Ukrainian Red Cross National Societies, as well as guidance from the Global First Aid Reference Centre (GFARC) hosted by th…
+
 ### Youth Education Specialist — International Rescue Committee — closes 2027-01-31
 https://reliefweb.int/node/4240568  
 Terms: displacement  
@@ -4808,6 +5151,16 @@ Terms: displacement
 https://reliefweb.int/node/4238303  
 Terms: displacement, data-me  
 **This position is open to candidates with existing work authorization in the location where the position is advertised.** **BACKGROUND** The International Rescue Committee (IRC) responds to the world’s worst humanitarian crises and helps people to survive and rebuild their lives. Founded in 1933 at the request of Albert Einstein, the IRC offers lifesaving care and life-changing assistance to refugees forced to flee from war or disaster. At work today in over 40 countries, we restore safety, dignity and hope to millions who are uprooted and struggling to endure. The mission of the IRC is to he…
+
+### Chargé·e de gestion financière des programmes - H/F — Plan International — closes 2027-01-31
+https://reliefweb.int/node/4243230  
+Terms: data-me  
+Nos actions en faveur des enfants et des jeunes ne seraient rien sans l’engagement de nos équipes. Chaque membre de notre ONG, qu’elle et il soit salarié·e, bénévole ou stagiaire, contribue quotidiennement à la réalisation de nos projets. Rejoindre l’ONG Plan International France, c’est donner un sens à sa vie professionnelle en s’engageant dans la solidarité internationale et en adhérent aux valeurs de transparence, de respect, de durabilité, de communauté et d’inclusion. Notre ONG est fière d’œuvrer pour un monde meilleur dans lequel les droits des enfants, et en particulier des filles, sont…
+
+### CONSULTOR(A) TECNICO(A) EMT — International Rescue Committee — closes 2027-01-31
+https://reliefweb.int/node/4243029  
+Terms: data-me  
+**Cargo:** Consultor/a Técnico/a EMT (consultoría individual) **Duración:** 07 de diciembre de 2026 al 07 de mayo de 2027 **Ubicación:** Trabajo remoto con hasta dos misiones presenciales a Venezuela (Caracas,Miranda y La Guaira), en coordinación con OPS/OMS, IRC y sus socios. **Reporta a:** Asesor/a Técnico/a Regional de Salud, IRC América Latina y el Caribe **Se coordina con:** Equipo de salud de IRC Venezuela; Coordinadora de Emergencia IRC; Dirección Ejecutiva y responsables técnicos del IRC y su socio; puntos focales de mentoría de la OPS/OMS; CICOM y MPPS (a través de IRC) **Idiomas:** E…
 
 ### Open Call for Syrian Experts — Siren Associates — closes 2027-01-31
 https://reliefweb.int/node/4242622  
@@ -4833,6 +5186,16 @@ Terms: data-me
 https://reliefweb.int/node/4236636  
 Terms: data-me  
 ***This is a hybrid position open to internal and external candidates based in countries where IRC operates who have the right to work in their location. Successful candidates will be hired on a local employment contract and according to local salary scale.*** ***This role is open to candidates located and with the right to work in Nigeria, Chad, and Cameroon.*** **Présentation du poste** Airbel est le laboratoire d'innovation de l'IRC. Nous travaillons aux côtés des personnes touchées par les conflits et les crises pour concevoir des services plus utiles, plus dignes et plus durables. Ce post…
+
+### Consultancy: Governance and Distributed Network Advisory Services (For Companies) — Heifer International — closes 2027-02-01
+https://reliefweb.int/node/4243381  
+Terms: migration-data, data-me  
+**Request for Proposals: Governance and Distributed Network Advisory Services - For individual consultants** **Please submit your proposals directly to RFP@HEIFER.ORG by February 3rd, 2027 4:00 P.M. Central time following submission requirements listed below. Use the email subject “RFP #20271204PD Governance and Distributed Network Advisory Services — Your Company/Individual Name”. Applications received in other channels will not be considered.** **Please visit Heifer’s Procurement website** [**https://www.heifer.org/about-us/inside-heifer/procurement-and-contracting-services**](https://www.he…
+
+### Consultancy: Governance and Distributed Network Advisory Services (For Companies) — Heifer International — closes 2027-02-01
+https://reliefweb.int/node/4243380  
+Terms: migration-data, data-me  
+**Request for Proposals: Governance and Distributed Network Advisory Services - For companies** **Please submit your proposals directly to RFP@HEIFER.ORG by February 1st, 2027 4:00 P.M. Central time following submission requirements listed below. Use the email subject “RFP #20271204PD Governance and Distributed Network Advisory Services — Your Company/Individual Name”. Applications received in other channels will not be considered.** **Please visit Heifer’s Procurement website** [**https://www.heifer.org/about-us/inside-heifer/procurement-and-contracting-services**](https://www.heifer.org/abou…
 
 ### Uganda Field Operations Lead (Fixed-Term) — One Acre Fund — closes 2027-02-01
 https://reliefweb.int/node/4237265  
@@ -4879,6 +5242,11 @@ https://reliefweb.int/node/4237331
 Terms: migration, migration-data, data-me  
 For more than 40 years, Médecins du Monde (MdM), a campaigning medical organisation committed to international solidarity, has been caring for the most vulnerable populations here and abroad. It has continued to bear witness to obstacles that exist in accessing healthcare and has secured sustainable improvements in health-for-all policies. Those working for this independent organisation do not solely dispense care and treatment but condemn violations of human dignity and rights and fight to improve matters for populations living in precarious situations. MdM France currently works in 30 countr…
 
+### Ocean Flagship Coordinator — Pacific Community — closes 2027-02-07
+https://reliefweb.int/node/4243901  
+Terms: migration-data  
+## Description The **Pacific Community (SPC)** is the principal scientific and technical organisation in the Pacific region, supporting development since 1947. We are an international development organisation owned and governed by our 27 country and territory members. In pursuit of sustainable development to benefit Pacific people, our organisation works across more than 25 sectors. We are known for our knowledge and innovation in such areas as fisheries science, education, public health, geoscience, and conservation of plant genetic resources for food and agriculture. The **Executive** is mad…
+
 ### Nigeria IT Operations and Tech Innovation Lead — One Acre Fund — closes 2027-02-09
 https://reliefweb.int/node/4240815  
 Terms: migration-data, data-me  
@@ -4923,6 +5291,11 @@ Terms: migration-data, data-me
 https://reliefweb.int/node/4240917  
 Terms: displacement, data-me  
 **Desired start date : 01/02/2027** **Duration of the mission : 6 months** **Location : Ulang** ## ABOUT US **SOLIDARITES INTERNATIONAL (SI)** is an international humanitarian aid association which, since more than 40 years, has been providing assistance to populations affected by armed conflicts and natural disasters by meeting their basic needs for food, water and shelter. Particularly committed to the fight against diseases linked to unsafe water, the leading cause of death in the world, SI's interventions provide expertise in the field of access to drinking water, sanitation and hygiene pr…
+
+### Mozambique - Head of Finance and Administrative department (M/F) - PEMBA — Solidarités International — closes 2027-02-11
+https://reliefweb.int/node/4236056  
+Terms: displacement, data-me  
+## About us **Desired start date: 03/01/2027** **Duration of the mission: 6 months** **Location: Pemba** **SOLIDARITES INTERNATIONAL (SI)** is an international humanitarian aid association which, since more than 40 years, has been providing assistance to populations affected by armed conflicts and natural disasters by meeting their basic needs for food, water and shelter. Particularly committed to the fight against diseases linked to unsafe water, the leading cause of death in the world, SI's interventions provide expertise in the field of access to drinking water, sanitation and hygiene promo…
 
 ### Nigeria Learning and Development Coordinator — One Acre Fund — closes 2027-02-14
 https://reliefweb.int/node/4240832  
@@ -4999,6 +5372,11 @@ https://reliefweb.int/node/4242450
 Terms: migration-data, data-me  
 ## **About One Acre Fund** Founded in 2006, One Acre Fund equips 5.5 million smallholder farmers to make their farms more productive. Across nine countries that together are home to two-thirds of Africa's farmers, we provide high-quality farm supplies, tree seedlings, accessible credit, modern agronomic training, and a wide range of other agricultural services. On average, this model enables any farmer to increase their income and assets on supported land by more than 35 percent, while permanently improving their resilience. This is all made possible by our team of 9,000+ full-time staff, draw…
 
+### SUDAN - HEAD OF EMERGENCY DEPARTMENT (M/F) - GENEINA — Solidarités International — closes 2027-02-24
+https://reliefweb.int/node/4243030  
+Terms: data-me  
+**Desired start date :** 15/1/2027 **Duration of the mission :** 6 months **Location:** Geneina ## ABOUT US **SOLIDARITES INTERNATIONAL (SI)** is an international humanitarian aid association which, since more than 40 years, has been providing assistance to populations affected by armed conflicts and natural disasters by meeting their basic needs for food, water and shelter. Particularly committed to the fight against diseases linked to unsafe water, the leading cause of death in the world, SI's interventions provide expertise in the field of access to drinking water, sanitation and hygiene pr…
+
 ### SUDAN - LOGISTICS HEAD OF DEPARTMENT (M/F) - KHARTOUM — Solidarités International — closes 2027-02-25
 https://reliefweb.int/node/4241780  
 Terms: data-me  
@@ -5033,6 +5411,26 @@ Terms: migration, migration-data
 https://reliefweb.int/node/4240799  
 Terms: migration, migration-data, data-me  
 **Application deadline:** Applications are accepted on an ongoing basis. ***This position is open to candidates with existing work authorization in the location where the position is advertised. Successful candidates will be hired on a local employment contract and according to local salary scale.*** **Application deadline:** Applications are accepted on an ongoing basis. ***This position is open to candidates with existing work authorization in the location where the position is advertised.*** **Job Background / Overview:** The International Rescue Committee (IRC) responds to the world's wors…
+
+### Children's Staff Attorney — International Rescue Committee — closes 2027-02-28
+https://reliefweb.int/node/4242286  
+Terms: migration-data, displacement, data-me  
+**Application deadline:** Applications are accepted on an ongoing basis. ***This position is open to candidates with existing work authorization in the location where the position is advertised. Successful candidates will be hired on a local employment contract and according to local salary scale.*** ***This position is represented by the OPEIU union and subject to the terms and conditions of a collective bargaining agreement.*** **IRC BACKGROUND:** The International Rescue Committee (IRC) helps people whose lives and livelihoods are shattered by conflict and disaster to survive, recover, and …
+
+### Program Manager, Education — International Rescue Committee — closes 2027-02-28
+https://reliefweb.int/node/4243348  
+Terms: migration-data, displacement, data-me  
+**Application deadline:** Applications are accepted on an ongoing basis. ***This position is open to candidates with existing work authorization in the location where the position is advertised. Successful candidates will be hired on a local employment contract and according to local salary scale.*** **Job Overview:** The Program Manager, Education ensures the New Jersey Office for Refugees (NJOR) portfolio of Education programs is best in class through responsibilities in three main areas: sub-award management, technical support, and business development. The Program Manager oversees the deve…
+
+### Director, Humanitarian Capital Mobilization — International Rescue Committee — closes 2027-02-28
+https://reliefweb.int/node/4242023  
+Terms: migration-data, data-me  
+**Application deadline:** Applications are accepted on an ongoing basis. ***This position is open to candidates with existing work authorization in the location where the position is advertised. Successful candidates will be hired on a local employment contract and according to local salary scale.*** **Job Overview** IRC has set a target of reaching 40 million clients annually by 2033. Growing private fundraising is central to achieving that goal as government funding for humanitarian work becomes increasingly unstable. IRC's Mass Market fundraising program – anchored by face-to-face (F2F) don…
+
+### Crisis & Safety Coordinator — International Rescue Committee — closes 2027-02-28
+https://reliefweb.int/node/4243120  
+Terms: migration-data, displacement, data-me  
+**IRC Background:** Founded in 1933, the IRC is a leading nonsectarian, voluntary organization providing relief, protection and resettlement services for refugees and victims of oppression or violent conflict. One aspect of the IRC is to provide assistance to refugees resettling in the United States. The IRC opened an office in Phoenix, Arizona in 1994 to provide reception and placement services to newly arrived refugees. The office resettles refugees and provides numerous program services to assist refugees from their arrival through citizenship. **Job Overview:** The IRC is committed to impr…
 
 ### Agronomist Consultant, High Value Crop (HVC) Production — One Acre Fund — closes 2027-02-28
 https://reliefweb.int/node/4242798  
@@ -5249,10 +5647,35 @@ https://reliefweb.int/node/4242635
 Terms: migration, migration-data, data-me  
 Vous souhaitez intégrer une association militante et agir concrètement pour plus de justice sociale ? Médecins du Monde agit depuis plus de 40 ans pour soigner les populations les plus vulnérables, dénoncer les entraves à l’accès aux soins et faire évoluer durablement les politiques de santé. En France et dans près de 30 pays, nos actions s’articulent autour de six combats politiques : - Droits et santé sexuels et reproductifs (dont le droit à l’avortement) - Migration, exil, droits et santé - Réduction des risques - Santé environnement - Droits et système de santé - Espaces humanitaires **Méd…
 
+### Finance coordinator (F/M) - Nigeria — Médecins du Monde — closes 2027-03-15
+https://reliefweb.int/node/4242804  
+Terms: migration, migration-data, data-me  
+Do you want to join a committed, activist-driven organization and take meaningful action for social justice? For over 40 years, Médecins du Monde has been delivering healthcare to the most vulnerable, challenging barriers to access, and driving long-term change in health policies. In France and across nearly 30 countries, our work is built around six core missions: - Sexual and reproductive health and rights (including access to safe abortion) - Migration, exile, human rights and health - Harm reduction - Health and the environment - Healthcare systems - Humanitarian spaces ## MdM in Nigeria M…
+
+### Tupande Zone Supervisor - Kabenes Zone — One Acre Fund — closes 2027-03-15
+https://reliefweb.int/node/4243043  
+Terms: migration-data, data-me  
+## About One Acre Fund Founded in 2006, One Acre Fund equips 5.5 million smallholder farmers to make their farms more productive. Across nine countries that together are home to two-thirds of Africa's farmers, we provide high-quality farm supplies, tree seedlings, accessible credit, modern agronomic training, and a wide range of other agricultural services. On average, this model enables any farmer to increase their income and assets on supported land by more than 35 percent, while permanently improving their resilience. This is all made possible by our team of 9,000+ full-time staff, drawn fr…
+
+### Project Manager — CORUS International — closes 2027-03-15
+https://reliefweb.int/node/4242862  
+Terms: migration-data, displacement, data-me  
+**Job Brief** The Project Manager (PM) is responsible for managing the project activities of the mission to support young refugees, returnees, and members of host communities in their education, training, and socio-professional integration. The PM consults with programmatic leadership and the client’s project management units, and may supervise junior staff. About the project: The Government of Burundi, with funding from the World Bank’s International Development Association, intends to select an NGO to implement activities supporting young refugees, returnees, and members of host communities …
+
 ### Marketing Coordinator — Intiwawa en acción — closes 2027-03-15
 https://reliefweb.int/node/4237373  
 Terms: migration-data  
 **Marketing & Communications Coordinator** Location: Arequipa, Peru Start date: March 2027 (flexible) Duration: min. 6 months Position: volunteer/intern As the **Marketing & Communications Coordinator** you will be responsible for the authentic representation of Intiwawa for the public in various media channels. In this position, you create marketing materials for Intiwawa and its projects, such as social media posts, newsletters, blog articles, photo and video marketing content, as well as manage our website and social media platforms. You will report to the General Director and work closely …
+
+### Head of Mission - Yemen — INTERSOS — closes 2027-03-16
+https://reliefweb.int/node/4243079  
+Terms: displacement, data-me  
+INTERSOS is an independent humanitarian organization that assists the victims of natural disasters, armed conflicts and exclusion. Its activities are based on the principles of solidarity, justice, human dignity, equality of rights and opportunities, respect for diversity and coexistence, paying special attention to the most vulnerable people. ## **Terms of reference** **Job Title:** Head of Mission **Code:** SR-35-10204 **Duty station:** Aden / Sanaa with visits to the projects' sites **Starting date:** 25/04/2027 **Contract duration:** 6 months (renewable) **Reporting to:** Regional Director…
+
+### Tupande Soko Avocado Oil Maintenance Senior Supervisor (Fixed-Term) — One Acre Fund — closes 2027-03-16
+https://reliefweb.int/node/4243201  
+Terms: data-me  
+## About One Acre Fund Founded in 2006, One Acre Fund equips 5.5 million smallholder farmers to make their farms more productive. Across nine countries that together are home to two-thirds of Africa's farmers, we provide high-quality farm supplies, tree seedlings, accessible credit, modern agronomic training, and a wide range of other agricultural services. On average, this model enables any farmer to increase their income and assets on supported land by more than 35 percent, while permanently improving their resilience. This is all made possible by our team of 9,000+ full-time staff, drawn fr…
 
 ### Dublin Regulation Expert - Germany — European Union Agency for Asylum — closes 2027-03-28
 https://reliefweb.int/node/4076200  
@@ -5264,15 +5687,15 @@ https://reliefweb.int/node/4073754
 Terms: displacement  
 The **European Union Agency for Asylum (EUAA)** has issued a **Call for Expressions of Interest (CEI)** to establish a list of remunerated external experts. These external experts are envisaged to be deployed to EUAA Asylum Support Teams as part of EUAA's operations in different EU member States. The CEI includes **19 profiles** in the field of **asylum and reception** and it is open for applications until 28 March 2027. External Experts are selected and deployed through a CEI. We are actively seeking a range of Profiles, including Asylum Experts, Legal Experts and Reception Experts. The Remun…
 
+### Cooordinateur Logistique Madagascar H/F — Secours Islamique France — closes 2027-03-31
+https://reliefweb.int/node/4243058  
+Terms: data-me  
+Créé en 1991, SIF est une organisation non gouvernementale (ONG) internationale de secours d'urgence et de développement. Le SIF agit dans une stricte neutralité, sans distinction d’origine, de genre ni de religion et se consacre à atténuer les souffrances des populations les plus démunies dans le monde. Ce poste s’adresse aux candidats souhaitant effectuer une mission internationale et nécessite une disponibilité pour une affectation hors de leur pays d’origine. ## Mission : Sous la responsabilité hiérarchique du.de la Chef.fe de Mission, vous serez chargé.e de manager logisticien national, l…
+
 ### Expresión de Interés para Organizaciones Nacionales — Danish Refugee Council — closes 2027-03-31
 https://reliefweb.int/node/4229160  
 Terms: data-me  
 Estimadas organizaciones, El Consejo Danés para los Refugiados (DRC) inició sus operaciones en Venezuela en 2019 y actualmente implementa programas en los estados Apure, Caracas, La Guaira, Miranda, Sucre y Zulia, desarrollando intervenciones en las áreas de Protección, Seguridad Alimentaria y Medios de Vida, Agua, Saneamiento, Higiene e Infraestructura (WASHI), Preparación y Prevención ante Desastres (DP) y Respuesta a Emergencia, tanto mediante implementación directa como a través de organizaciones socias. Con miras a continuar ampliando nuestra programación en Venezuela, tanto en la respues…
-
-### COORDINATEUR LOGISTIQUE MADAGASCAR H/F — Secours Islamique France — closes 2027-03-31
-https://reliefweb.int/node/4144576  
-Terms: data-me  
-Créé en 1991, le Secours Islamique France (SIF) est une organisation non gouvernementale (ONG) internationale de secours d'urgence et de développement. Le SIF agit dans une stricte neutralité, sans distinction d’origine, de genre ni de religion et se consacre à atténuer les souffrances des populations les plus démunies dans le monde. ## Mission : Sous la responsabilité hiérarchique du.de la Chef.fe de Mission, vous serez chargé.e de manager logisticien national, logisticiens base, responsable approvisionnement, logisticien volant. Vous travaillerez également en collaboration avec les Coordinat…
 
 ### Country Director — Zakat Foundation of America — closes 2027-04-10
 https://reliefweb.int/node/4240997  
@@ -5339,10 +5762,20 @@ https://reliefweb.int/node/4238131
 Terms: migration-data, displacement, data-me  
 **Terms of Reference for External Auditor for JRS Project** **Dear Sir/Madam,** The Jesuit Refugee Service (JRS) South Sudan is an international Catholic organization with a mission to accompany, serve, and advocate on behalf of refugees and other forcibly displaced persons, that they may heal, learn, and determine their own future. Our work expresses the commitment of the Society of Jesus (the Jesuits) to stand with refugees around the world. As non-profit organization JRS is operating in three locations: Western Equatoria, Upperline (Maban/Renk) and Country office in Juba. Our main programs …
 
+### Water Sanitation and Hygiene (WASH) Technical Support Consultant — CTG (Committed To Good) — closes 2027-12-03
+https://reliefweb.int/node/4243794  
+Terms: migration-data, displacement, data-me  
+## Overview of position - Our client has established partnership agreements with the Government of Germany under the *Regional WASH Programme for Refugees, IDPs and Host Communities in East Africa (R-WASH)*, the Government of the Netherlands through the *PROSPECTS Partnership*, and the Grundfos Foundation under the *Inclusive Learning Opportunities for Refugees and Internally Displaced People in Benishangul-Gumuz, Ethiopia* initiative. These programmes are being implemented in the Afar, Somali, Gambella, and Benishangul-Gumuz regions. Programme implementation is progressing across different st…
+
 ### Strengthening Inclusive Education Preparedness, Community Engagement, and Teacher Capacity for the Transition of SEND Learners to Designated Secondary — Adventist Development and Relief Agency International — closes 2027-12-06
 https://reliefweb.int/node/4240503  
 Terms: migration-data, data-me  
 The Adventist Development and Relief Agency (ADRA) is a global humanitarian organization with a mission to work with people in poverty and distress to create just and positive change. ADRA Somalia belongs to the worldwide network, comprised of more than 130 supporting and implementing country offices. ADRA Somalia is seeking to recruit a consultant to undertake the following assignment: **Strengthening Inclusive Education Preparedness, Community Engagement, and Teacher Capacity for the Transition of SEND Learners to Designated Secondary Schools in Kismayo, Jubaland.** 1. **Background and Conte…
+
+### Programme Development and Quality Manager — Danish Refugee Council — closes 2027-12-06
+https://reliefweb.int/node/4243313  
+Terms: displacement, data-me  
+**About the job** The Programme Development and Quality Manager is responsible for the coordination and management of key program processes, particularly in proposal development, ensuring timely reporting to donors, ensuring communication tools and strategies are in place and providing leadership to PDQ team. The PDQ Manager contributes to increased quality by ensuring program coherence, adherence to program standards and appropriate learning from lessons learnt across the country program. **Your main duties and responsibilities will be:** - *Programme development and technical support*; Work …
 
 ### Director, UNRWA Representative Office, Washington, DC, D1 — UN Relief and Works Agency for Palestine Refugees in the Near East — closes 2027-12-06
 https://reliefweb.int/node/4238068  
